@@ -1,7 +1,7 @@
 titre: Choisir avec une condition
 genre: liens
 
-ressource: MDN, Prendre des décisions dans le code — conditions | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Conditionals | français | cours | CC BY-SA
+ressource: MDN, Prendre des décisions dans le code : conditions | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Conditionals | français | cours | CC BY-SA
 ressource: MDN, Contrôle du flux d'instructions et gestion des erreurs | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Control_flow_and_error_handling | français | cours | CC BY-SA
 ressource: Wikilivres, Structures de contrôle | https://fr.wikibooks.org/wiki/Programmation_JavaScript/Structures_de_contr%C3%B4le | français | cours | CC BY-SA
 ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/javascript/exercises/leap | français | exercice | MIT

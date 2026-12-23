@@ -1,7 +1,7 @@
 titre: Écrire ses fonctions
 genre: liens
 
-ressource: MDN, Fonctions — des blocs de code réutilisables | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Functions | français | cours | CC BY-SA
+ressource: MDN, Fonctions : des blocs de code réutilisables | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Functions | français | cours | CC BY-SA
 ressource: MDN, Construire vos propres fonctions | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Build_your_own_function | français | cours | CC BY-SA
 ressource: MDN, Valeurs de retour des fonctions | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Return_values | français | cours | CC BY-SA
 ressource: MDN, Fonctions | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Functions | français | cours | CC BY-SA

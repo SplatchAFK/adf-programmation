@@ -1,7 +1,7 @@
 titre: Travailler avec du texte
 genre: liens
 
-ressource: MDN, Gérer du texte — les chaînes de caractères en JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Strings | français | cours | CC BY-SA
+ressource: MDN, Gérer du texte : les chaînes de caractères en JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Strings | français | cours | CC BY-SA
 ressource: MDN, Méthodes utiles pour les chaînes de caractères | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Useful_string_methods | français | cours | CC BY-SA
 ressource: Exercism, Two Fer | https://exercism.org/fr/tracks/javascript/exercises/two-fer | français | exercice | MIT
 ressource: Exercism, Inverse une chaîne de caractères | https://exercism.org/fr/tracks/javascript/exercises/reverse-string | français | exercice | MIT

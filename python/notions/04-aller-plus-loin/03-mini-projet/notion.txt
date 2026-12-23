@@ -8,4 +8,4 @@ ressource: Wikilivres, Applications web | https://fr.wikibooks.org/wiki/Programm
 ressource: A Byte of Python, Problem Solving | https://python.swaroopch.com/problem_solving.html | anglais | cours | CC BY-SA
 ressource: Software Carpentry, Command-Line Programs | https://swcarpentry.github.io/python-novice-inflammation/12-cmdline.html | anglais | cours | CC BY
 ressource: Exercism, Tournoi | https://exercism.org/fr/tracks/python/exercises/tournament | français | exercice | MIT
-ressource: Documentation de Python, turtle — Tortue graphique | https://docs.python.org/fr/3.11/library/turtle.html | français | référence | PSF
+ressource: Documentation de Python, turtle : Tortue graphique | https://docs.python.org/fr/3.11/library/turtle.html | français | référence | PSF
