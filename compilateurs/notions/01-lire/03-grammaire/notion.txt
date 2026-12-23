@@ -5,5 +5,5 @@ ressource: Wikibooks, Syntax Analysis | https://en.wikibooks.org/wiki/Compiler_C
 ressource: Wikipédia, Grammaire formelle | https://fr.wikipedia.org/wiki/Grammaire_formelle | français | article | CC BY-SA
 ressource: Wikipédia, Forme de Backus-Naur | https://fr.wikipedia.org/wiki/Forme_de_Backus-Naur | français | article | CC BY-SA
 ressource: Wikipédia, Grammaire non contextuelle | https://fr.wikipedia.org/wiki/Grammaire_non_contextuelle | français | article | CC BY-SA
-ressource: Wikipedia, Backus–Naur form | https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form | anglais | article | CC BY-SA
+ressource: Wikipedia, Backus-Naur form | https://en.wikipedia.org/wiki/Backus-Naur_form | anglais | article | CC BY-SA
 ressource: Wikipedia, Context-free grammar | https://en.wikipedia.org/wiki/Context-free_grammar | anglais | article | CC BY-SA

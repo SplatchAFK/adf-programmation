@@ -8,4 +8,4 @@ ressource: Wikipédia, Portée (informatique) | https://fr.wikipedia.org/wiki/Po
 ressource: Wikipédia, Inférence de types | https://fr.wikipedia.org/wiki/Inf%C3%A9rence_de_types | français | article | CC BY-SA
 ressource: Wikipedia, Symbol table | https://en.wikipedia.org/wiki/Symbol_table | anglais | article | CC BY-SA
 ressource: Wikipedia, Type system | https://en.wikipedia.org/wiki/Type_system | anglais | article | CC BY-SA
-ressource: Wikipedia, Hindley–Milner type system | https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Hindley-Milner type system | https://en.wikipedia.org/wiki/Hindley-Milner_type_system | anglais | article | CC BY-SA

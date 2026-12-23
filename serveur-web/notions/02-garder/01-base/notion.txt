@@ -6,5 +6,5 @@ ressource: MDN, Express Tutorial Part 3: Using a Database (with Mongoose) | http
 ressource: Documentation de Go, Tutorial: Accessing a relational database | https://go.dev/doc/tutorial/database-access | anglais | cours | CC BY
 ressource: Wikipédia, Mapping objet-relationnel | https://fr.wikipedia.org/wiki/Mapping_objet-relationnel | français | article | CC BY-SA
 ressource: Wikipédia, CRUD | https://fr.wikipedia.org/wiki/CRUD | français | article | CC BY-SA
-ressource: Wikipedia, Object–relational mapping | https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping | anglais | article | CC BY-SA
+ressource: Wikipedia, Object-relational mapping | https://en.wikipedia.org/wiki/Object-relational_mapping | anglais | article | CC BY-SA
 ressource: OWASP Cheat Sheets, Query Parameterization Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html | anglais | référence | CC BY-SA
