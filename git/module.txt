@@ -1,0 +1,12 @@
+id: git
+genre: cursus
+nom: Git
+description: La mémoire de ton code. Tu peux tout essayer, puis revenir en arrière.
+version: 0.1.0
+base: 0.1.0
+groupe: debuter | Débuter
+groupe: enregistrer | Enregistrer
+groupe: historique | Relire
+groupe: annuler | Annuler
+groupe: branches | Les branches
+groupe: partager | Partager

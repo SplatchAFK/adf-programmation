@@ -1,0 +1,21 @@
+titre: Trier un tableau
+genre: liens
+
+ressource: Programming Fundamentals, Sorting Arrays | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/06%3A_Arrays_and_Lists/6.07:_Sorting_Arrays | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Bubble sort | https://rosettacode.org/wiki/Sorting_algorithms/Bubble_sort | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Insertion sort | https://rosettacode.org/wiki/Sorting_algorithms/Insertion_sort | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Selection sort | https://rosettacode.org/wiki/Sorting_algorithms/Selection_sort | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Sort an integer array | https://rosettacode.org/wiki/Sort_an_integer_array | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Sorting an array in C? | https://stackoverflow.com/questions/3893937 | anglais | question | CC BY-SA
+ressource: Stack Overflow, C library function to perform sort | https://stackoverflow.com/questions/1787996 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Need help using qsort with an array of structs | https://stackoverflow.com/questions/6105513 | anglais | question | CC BY-SA
+ressource: Wikipédia, Algorithme de tri | https://fr.wikipedia.org/wiki/Algorithme_de_tri | français | article | CC BY-SA
+ressource: Wikipédia, Tri à bulles | https://fr.wikipedia.org/wiki/Tri_%C3%A0_bulles | français | article | CC BY-SA
+ressource: Wikipédia, Tri par insertion | https://fr.wikipedia.org/wiki/Tri_par_insertion | français | article | CC BY-SA
+ressource: Wikipédia, Tri par sélection | https://fr.wikipedia.org/wiki/Tri_par_s%C3%A9lection | français | article | CC BY-SA
+ressource: Wikipedia, Sorting algorithm | https://en.wikipedia.org/wiki/Sorting_algorithm | anglais | article | CC BY-SA
+ressource: Wikipedia, qsort | https://en.wikipedia.org/wiki/Qsort | anglais | article | CC BY-SA
+ressource: Manuel de la glibc, Defining the Comparison Function | https://sourceware.org/glibc/manual/latest/html_node/Comparison-Functions.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Array Sort Function | https://sourceware.org/glibc/manual/latest/html_node/Array-Sort-Function.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Searching and Sorting Example | https://sourceware.org/glibc/manual/latest/html_node/Search_002fSort-Example.html | anglais | référence | GNU FDL
+ressource: cppreference, qsort | https://en.cppreference.com/c/algorithm/qsort | anglais | référence | CC BY-SA

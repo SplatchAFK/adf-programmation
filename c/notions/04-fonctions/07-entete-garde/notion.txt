@@ -1,0 +1,16 @@
+titre: Les fichiers d'en-tête et leur garde
+genre: liens
+
+ressource: Zeste de Savoir, Les fichiers d'en-têtes | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4297_decouper-son-projet/#4-12897_les-fichiers-den-tetes | français | cours | CC BY-SA
+ressource: OpenClassrooms, Utilisez les directives du préprocesseur | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7673041-utilisez-les-directives-du-preprocesseur | français | cours | CC BY-SA
+ressource: Wikiversité, Créer un header | https://fr.wikiversity.org/wiki/Langage_C/D%C3%A9couper_son_projet#Cr%C3%A9er_un_header! | français | cours | CC BY-SA
+ressource: Wikilivres, Protection contre les inclusions multiples | https://fr.wikibooks.org/wiki/Programmation_C/Pr%C3%A9processeur#Protection_contre_les_inclusions_multiples | français | cours | CC BY-SA
+ressource: Wikibooks, Preprocessor, headers | https://en.wikibooks.org/wiki/C_Programming/Preprocessor_directives_and_macros#Headers | anglais | cours | CC BY-SA
+ressource: Stack Overflow, Why are #ifndef and #define used in C++ header files? | https://stackoverflow.com/questions/1653958 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Creating your own header file in C | https://stackoverflow.com/questions/7109964 | anglais | question | CC BY-SA
+ressource: Wikipédia, Include guard | https://fr.wikipedia.org/wiki/Include_guard | français | article | CC BY-SA
+ressource: Wikipedia, Include guard | https://en.wikipedia.org/wiki/Include_guard | anglais | article | CC BY-SA
+ressource: Wikipedia, Pragma once | https://en.wikipedia.org/wiki/Pragma_once | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Header Files | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Header-Files.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Once-Only Headers | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Once_002dOnly-Headers.html | anglais | référence | GNU FDL
+ressource: cppreference, Source file inclusion | https://en.cppreference.com/c/preprocessor/include | anglais | référence | CC BY-SA

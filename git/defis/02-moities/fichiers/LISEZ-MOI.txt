@@ -1,0 +1,3 @@
+Le fichier depot.bundle est un dépôt Git entier, rangé dans un seul fichier.
+Pour l'ouvrir : git clone depot.bundle depot
+Le drapeau est coupé en deux. Commence par lire carnet.txt.

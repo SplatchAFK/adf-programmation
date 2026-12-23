@@ -1,0 +1,8 @@
+titre: Deux moitiés
+niveau: 2
+consigne: Le drapeau est coupé en deux. Une moitié est sur une autre branche, l'autre sur une étiquette. Assemble-les dans cet ordre.
+piece: memoire
+apres: git/defi-recette
+notion: git/creer-branche
+notion: git/lire-historique
+empreinte: 9b33fad186ad13de1c48a977716b2401b5808fcf9e8d9a0fcfffe6558fb0f4ef

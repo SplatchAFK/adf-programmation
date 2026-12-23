@@ -1,0 +1,18 @@
+titre: Le pointeur générique void *
+genre: liens
+
+ressource: Zeste de Savoir, Pointeurs génériques et affichage | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4277_les-pointeurs/#4-pointeurs-generiques-et-affichage | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Les fonctions memset, memcpy, memmove et memcmp | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/notions-avancees/la-representation-des-types/#5-les-fonctions-memset-memcpy-memmove-et-memcmp | français | cours | CC BY-SA
+ressource: Wikilivres, Le pointeur void * | https://fr.wikibooks.org/wiki/Programmation_C/Pointeurs#Le_pointeur_void_* | français | cours | CC BY-SA
+ressource: Rosetta Code, Generic swap | https://rosettacode.org/wiki/Generic_swap | anglais | exemples | GNU FDL
+ressource: Stack Overflow, What does void* mean and how to use it? | https://stackoverflow.com/questions/11626786 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Concept of void pointer in C programming | https://stackoverflow.com/questions/692564 | anglais | question | CC BY-SA
+ressource: Stack Overflow, When to use a void pointer? | https://stackoverflow.com/questions/1025579 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What's the difference between a null pointer and a void pointer? | https://stackoverflow.com/questions/3581585 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Pointer arithmetic for void pointer in C | https://stackoverflow.com/questions/3523145 | anglais | question | CC BY-SA
+ressource: Wikipédia, Généricité | https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ricit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Void type | https://en.wikipedia.org/wiki/Void_type | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, void Pointers | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Void-Pointers.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, The Void Type | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/The-Void-Type.html | anglais | référence | GNU FDL
+ressource: cppreference, Pointer declaration, pointers to void | https://en.cppreference.com/c/language/pointer | anglais | référence | CC BY-SA
+ressource: cppreference, memcpy | https://en.cppreference.com/c/string/byte/memcpy | anglais | référence | CC BY-SA

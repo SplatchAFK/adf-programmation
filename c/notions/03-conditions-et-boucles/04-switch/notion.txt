@@ -1,0 +1,16 @@
+titre: switch et ses pièges
+genre: liens
+
+ressource: Zeste de Savoir, L'instruction switch | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4294_les-selections/#2-12883_linstruction-switch | français | cours | CC BY-SA
+ressource: OpenClassrooms, Structurez votre code avec les conditions | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/14612-structurez-votre-code-avec-les-conditions | français | cours | CC BY-SA
+ressource: Wikilivres, Test switch | https://fr.wikibooks.org/wiki/Programmation_C/Tests#Test_switch | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Case Control Structure | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/04%3A_Conditions/4.09:_Case_Control_Structure | anglais | cours | CC BY-SA
+ressource: Wikibooks, Control, the switch-case statement | https://en.wikibooks.org/wiki/C_Programming/Control#The_switch%E2%80%93case_statement | anglais | cours | CC BY-SA
+ressource: Stack Overflow, What if I don't write default in switch case? | https://stackoverflow.com/questions/8021321 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Why Switch/Case and not If/Else If? | https://stackoverflow.com/questions/1028437 | anglais | question | CC BY-SA
+ressource: Stack Overflow, C Switch-case curly braces after every case | https://stackoverflow.com/questions/4241545 | anglais | question | CC BY-SA
+ressource: Wikipedia, Switch statement | https://en.wikipedia.org/wiki/Switch_statement | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, switch Statement | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/switch-Statement.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Example of switch | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/switch-Example.html | anglais | référence | GNU FDL
+ressource: cppreference, switch statement | https://en.cppreference.com/c/language/switch | anglais | référence | CC BY-SA
+ressource: cppreference, fallthrough | https://en.cppreference.com/c/language/attributes/fallthrough | anglais | référence | CC BY-SA

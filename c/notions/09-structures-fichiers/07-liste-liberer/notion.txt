@@ -1,0 +1,14 @@
+titre: La liste chaînée : retirer et libérer
+genre: liens
+
+ressource: OpenClassrooms, Stockez les données avec les listes chaînées | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/19733-stockez-les-donnees-avec-les-listes-chainees | français | cours | CC BY-SA
+ressource: Wikibooks, free with recursive data structures | https://en.wikibooks.org/wiki/C_Programming/Memory_management#free_with_recursive_data_structures | anglais | cours | CC BY-SA
+ressource: Learn C, Linked lists | https://www.learn-c.org/en/Linked_lists | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Singly-linked list, element removal | https://rosettacode.org/wiki/Singly-linked_list/Element_removal | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Singly-linked list, reversal | https://rosettacode.org/wiki/Singly-linked_list/Reversal | anglais | exemples | GNU FDL
+ressource: Stack Overflow, C: How to free nodes in the linked list? | https://stackoverflow.com/questions/6417158 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Using pointers to remove item from singly-linked list | https://stackoverflow.com/questions/12914917 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How to reverse a singly linked list using only two pointers? | https://stackoverflow.com/questions/1801549 | anglais | question | CC BY-SA
+ressource: Wikipédia, Liste chaînée | https://fr.wikipedia.org/wiki/Liste_cha%C3%AEn%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Linked list | https://en.wikipedia.org/wiki/Linked_list | anglais | article | CC BY-SA
+ressource: cppreference, free | https://en.cppreference.com/c/memory/free | anglais | référence | CC BY-SA

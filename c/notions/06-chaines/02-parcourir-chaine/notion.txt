@@ -1,0 +1,18 @@
+titre: Parcourir une chaîne
+genre: liens
+
+ressource: Zeste de Savoir, Les classes de caractères | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4283_les-chaines-de-caracteres/#5-les-classes-de-caracteres | français | cours | CC BY-SA
+ressource: Wikilivres, Longueur d'une chaîne | https://fr.wikibooks.org/wiki/Programmation_C/Cha%C3%AEnes_de_caract%C3%A8res#Longueur_d'une_cha%C3%AEne | français | cours | CC BY-SA
+ressource: OpenClassrooms, Manipulez du texte avec les chaînes de caractères | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7672681-manipulez-du-texte-avec-les-chaines-de-caracteres | français | cours | CC BY-SA
+ressource: Wikibooks, String manipulation, strlen | https://en.wikibooks.org/wiki/C_Programming/String_manipulation#The_strlen_function | anglais | cours | CC BY-SA
+ressource: Zeste de Savoir, Exercices sur les chaînes | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4283_les-chaines-de-caracteres/#6-14215_exercices | français | exercice | CC BY-SA
+ressource: Programming Fundamentals, Practice: Strings and Files | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/07%3A_Strings_and_Files/7.12:_Practice-_Strings_and_Files | anglais | exercice | CC BY-SA
+ressource: Rosetta Code, Reverse a string | https://rosettacode.org/wiki/Reverse_a_string | anglais | exemples | GNU FDL
+ressource: Rosetta Code, String case | https://rosettacode.org/wiki/String_case | anglais | exemples | GNU FDL
+ressource: Stack Overflow, How to iterate over a string in C? | https://stackoverflow.com/questions/3213827 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Will strlen be calculated multiple times if used in a loop condition? | https://stackoverflow.com/questions/11365039 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Sizeof vs Strlen | https://stackoverflow.com/questions/9937181 | anglais | question | CC BY-SA
+ressource: Manuel GNU du C, Strings | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Strings.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Classification of Characters | https://sourceware.org/glibc/manual/latest/html_node/Classification-of-Characters.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Case Conversion | https://sourceware.org/glibc/manual/latest/html_node/Case-Conversion.html | anglais | référence | GNU FDL
+ressource: cppreference, strlen | https://en.cppreference.com/c/string/byte/strlen | anglais | référence | CC BY-SA

@@ -1,0 +1,18 @@
+titre: Annuler une erreur sans danger
+genre: liens
+
+ressource: OpenClassrooms, Pratiquez et corrigez vos erreurs sur un dépôt local | https://openclassrooms.com/fr/courses/7162856-gerez-du-code-avec-git-et-github/7165663-pratiquez-et-corrigez-vos-erreurs-sur-un-depot-local | français | cours | CC BY-SA
+ressource: OpenClassrooms, Corrigez un commit raté | https://openclassrooms.com/fr/courses/7162856-gerez-du-code-avec-git-et-github/7165653-corrigez-un-commit-rate | français | cours | CC BY-SA
+ressource: Wikilivres, Annuler une soumission | https://fr.wikibooks.org/wiki/Git/Recettes#Annuler_une_soumission | français | cours | CC BY-SA
+ressource: Wikibooks, Reverting a commit | https://en.wikibooks.org/wiki/Git/Introduction#Reverting_a_commit | anglais | cours | CC BY-SA
+ressource: Git Katas, Restore | https://github.com/eficode-academy/git-katas/tree/master/restore | anglais | exercice | MIT
+ressource: Git Katas, Basic revert | https://github.com/eficode-academy/git-katas/tree/master/basic-revert | anglais | exercice | MIT
+ressource: Git Katas, Reset | https://github.com/eficode-academy/git-katas/tree/master/reset | anglais | exercice | MIT
+ressource: CodeRefinery, Undoing and recovering | https://coderefinery.github.io/git-intro/recovering/ | anglais | exercice | CC BY
+ressource: tldr, git restore | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-restore.md | français | exemples | CC BY
+ressource: tldr, git revert | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-revert.md | français | exemples | CC BY
+ressource: Git Flight Rules, Je veux supprimer ou retirer mon dernier commit | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#je-veux-supprimer-ou-retirer-mon-dernier-commit | français | question | CC BY-SA
+ressource: Git Flight Rules, J'ai commis une erreur dans un message de commit | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#jai-commis-une-erreur-dans-un-message-de-commit | français | question | CC BY-SA
+ressource: Documentation de Git, git restore | https://git-scm.com/docs/git-restore/fr | français | référence | GPL
+ressource: Documentation de Git, git revert | https://git-scm.com/docs/git-revert/fr | français | référence | GPL
+ressource: Documentation de Git, git reset | https://git-scm.com/docs/git-reset/fr | français | référence | GPL

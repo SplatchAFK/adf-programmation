@@ -1,0 +1,1 @@
+Le programme compile, mais il se trompe. Il devrait afficher le drapeau, du premier au dernier signe, décalé de la moyenne de 4 et 6.

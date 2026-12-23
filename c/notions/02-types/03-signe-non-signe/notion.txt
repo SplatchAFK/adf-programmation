@@ -1,0 +1,16 @@
+titre: Signé et non signé
+genre: liens
+
+ressource: Zeste de Savoir, La représentation des entiers | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/notions-avancees/la-representation-des-types/#1-la-representation-des-entiers | français | cours | CC BY-SA
+ressource: Wikilivres, Représentation des entiers signés | https://fr.wikibooks.org/wiki/Programmation_C/Types_de_base#Repr%C3%A9sentation_des_entiers_sign%C3%A9s | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Integer Data Type | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/02%3A_Data_and_Operators/2.08:_Integer_Data_Type | anglais | cours | CC BY-SA
+ressource: Stack Overflow, Signed to unsigned conversion in C - is it always safe? | https://stackoverflow.com/questions/50605 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Difference between signed / unsigned char | https://stackoverflow.com/questions/4337217 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Type for array indices: signed/unsigned integer avantages | https://stackoverflow.com/questions/26650863 | anglais | question | CC BY-SA
+ressource: Wikipédia, Complément à deux | https://fr.wikipedia.org/wiki/Compl%C3%A9ment_%C3%A0_deux | français | article | CC BY-SA
+ressource: Wikipedia, Signedness | https://en.wikipedia.org/wiki/Signedness | anglais | article | CC BY-SA
+ressource: Wikipedia, Two's complement | https://en.wikipedia.org/wiki/Two's_complement | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Signed and Unsigned Types | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Signed-and-Unsigned-Types.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Overflow with Unsigned Integers | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Unsigned-Overflow.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Integer Representations | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Integer-Representations.html | anglais | référence | GNU FDL
+ressource: cppreference, Arithmetic types | https://en.cppreference.com/c/language/arithmetic_types | anglais | référence | CC BY-SA

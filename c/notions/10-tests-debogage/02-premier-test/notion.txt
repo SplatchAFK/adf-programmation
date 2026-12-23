@@ -1,0 +1,15 @@
+titre: Écrire son premier test
+genre: liens
+
+ressource: Unity, Getting Started | https://github.com/ThrowTheSwitch/Unity/blob/master/docs/UnityGettingStartedGuide.md | anglais | cours | MIT
+ressource: Rosetta Code, Test a function | https://rosettacode.org/wiki/Test_a_function | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Unit Testing C Code | https://stackoverflow.com/questions/65820 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Unit Testing Frameworks for C:  Comparison | https://stackoverflow.com/questions/1468110 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Using C unit testing framework Check without Autotools? | https://stackoverflow.com/questions/14176180 | anglais | question | CC BY-SA
+ressource: Wikipédia, Test unitaire | https://fr.wikipedia.org/wiki/Test_unitaire | français | article | CC BY-SA
+ressource: Wikipédia, Test driven development | https://fr.wikipedia.org/wiki/Test_driven_development | français | article | CC BY-SA
+ressource: Wikipédia, Test (informatique) | https://fr.wikipedia.org/wiki/Test_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Unit testing | https://en.wikipedia.org/wiki/Unit_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Test-driven development | https://en.wikipedia.org/wiki/Test-driven_development | anglais | article | CC BY-SA
+ressource: Wikipedia, Test case | https://en.wikipedia.org/wiki/Test_case_(software) | anglais | article | CC BY-SA
+ressource: Unity, Simple unit testing for C | https://github.com/ThrowTheSwitch/Unity | anglais | outil | MIT

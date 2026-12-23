@@ -1,0 +1,21 @@
+titre: Regrouper avec struct
+genre: liens
+
+ressource: Zeste de Savoir, Structures, définition et utilisation | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4279_structures/#1-12828_definition-initialisation-et-utilisation | français | cours | CC BY-SA
+ressource: OpenClassrooms, Créez vos propres types de variables | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/16119-creez-vos-propres-types-de-variables | français | cours | CC BY-SA
+ressource: Wikiversité, Structures | https://fr.wikiversity.org/wiki/Langage_C/Structures | français | cours | CC BY-SA
+ressource: Wikilivres, Structures | https://fr.wikibooks.org/wiki/Programmation_C/Types_avanc%C3%A9s#Structures | français | cours | CC BY-SA
+ressource: Wikibooks, Complex types, structs | https://en.wikibooks.org/wiki/C_Programming/Complex_types#Structs | anglais | cours | CC BY-SA
+ressource: Learn C, Structures | https://www.learn-c.org/en/Structures | anglais | exercice | Apache 2.0
+ressource: Build Your Own Text Editor, Global state | https://viewsourcecode.org/snaptoken/kilo/03.rawInputAndOutput.html#global-state | anglais | exercice | CC BY
+ressource: Rosetta Code, Compound data type | https://rosettacode.org/wiki/Compound_data_type | anglais | exemples | GNU FDL
+ressource: Stack Overflow, How to initialize a struct in accordance with C programming language standards | https://stackoverflow.com/questions/330793 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Initializing a struct to 0 | https://stackoverflow.com/questions/11152160 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Assign one struct to another in C | https://stackoverflow.com/questions/2302351 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Return a `struct` from a function in C | https://stackoverflow.com/questions/9653072 | anglais | question | CC BY-SA
+ressource: Wikipedia, struct | https://en.wikipedia.org/wiki/Struct_(C_programming_language) | anglais | article | CC BY-SA
+ressource: Wikipedia, Record | https://en.wikipedia.org/wiki/Record_(computer_science) | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Structures | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Structures.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Referencing Structure Fields | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Referencing-Fields.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Structure Assignment | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Structure-Assignment.html | anglais | référence | GNU FDL
+ressource: cppreference, Struct declaration | https://en.cppreference.com/c/language/struct | anglais | référence | CC BY-SA

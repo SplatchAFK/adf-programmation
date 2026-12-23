@@ -1,0 +1,14 @@
+titre: La recherche par dichotomie
+genre: liens
+
+ressource: Programming Fundamentals, Searching Arrays | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/06%3A_Arrays_and_Lists/6.06:_Searching_Arrays | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Binary search | https://rosettacode.org/wiki/Binary_search | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Calculating midpoint index in binary search | https://stackoverflow.com/questions/21101110 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Is there a Binary Search method in the C standard library? | https://stackoverflow.com/questions/56966432 | anglais | question | CC BY-SA
+ressource: Stack Overflow, C: Two different binary search implementation, one stuck in infinite loop | https://stackoverflow.com/questions/24348613 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Is it possible to have only one comparison per iteration of a binary search algorithm? | https://stackoverflow.com/questions/3500167 | anglais | question | CC BY-SA
+ressource: Wikipédia, Recherche dichotomique | https://fr.wikipedia.org/wiki/Recherche_dichotomique | français | article | CC BY-SA
+ressource: Wikipedia, Binary search | https://en.wikipedia.org/wiki/Binary_search | anglais | article | CC BY-SA
+ressource: Manuel de la glibc, Array Search Function | https://sourceware.org/glibc/manual/latest/html_node/Array-Search-Function.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Searching and Sorting Example | https://sourceware.org/glibc/manual/latest/html_node/Search_002fSort-Example.html | anglais | référence | GNU FDL
+ressource: cppreference, bsearch | https://en.cppreference.com/c/algorithm/bsearch | anglais | référence | CC BY-SA

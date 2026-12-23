@@ -1,0 +1,14 @@
+titre: Vérifier une allocation
+genre: liens
+
+ressource: Zeste de Savoir, Malloc et consoeurs | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4285_lallocation-dynamique/#2-12857_malloc-et-consoeurs | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Gestion de ressources | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/5155_la-gestion-derreur-2/#1-14874_gestion-de-ressources | français | cours | CC BY-SA
+ressource: Wikilivres, Gestion d'erreur | https://fr.wikibooks.org/wiki/Programmation_C/Gestion_de_la_m%C3%A9moire#Gestion_d'erreur | français | cours | CC BY-SA
+ressource: Wikibooks, Memory management, error checking | https://en.wikibooks.org/wiki/C_Programming/Memory_management#Error_checking | anglais | cours | CC BY-SA
+ressource: Stack Overflow, Should we check if memory allocations fail? | https://stackoverflow.com/questions/7940279 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Always check malloc'ed memory? | https://stackoverflow.com/questions/1941323 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What's the point of malloc(0)? | https://stackoverflow.com/questions/2022335 | anglais | question | CC BY-SA
+ressource: Wikipédia, Allocation de mémoire | https://fr.wikipedia.org/wiki/Allocation_de_m%C3%A9moire | français | article | CC BY-SA
+ressource: Manuel de la glibc, Examples of malloc | https://sourceware.org/glibc/manual/latest/html_node/Malloc-Examples.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Basic Memory Allocation | https://sourceware.org/glibc/manual/latest/html_node/Basic-Allocation.html | anglais | référence | GNU FDL
+ressource: cppreference, malloc | https://en.cppreference.com/c/memory/malloc | anglais | référence | CC BY-SA

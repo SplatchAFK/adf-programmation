@@ -1,0 +1,17 @@
+titre: L'arithmétique des pointeurs
+genre: liens
+
+ressource: Zeste de Savoir, La vérité sur les tableaux | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4281_les-tableaux/#2-la-verite-sur-les-tableaux | français | cours | CC BY-SA
+ressource: Wikilivres, L'arithmétique des pointeurs | https://fr.wikibooks.org/wiki/Programmation_C/Pointeurs#L'arithm%C3%A9tique_des_pointeurs | français | cours | CC BY-SA
+ressource: Wikilivres, Arithmétique de base | https://fr.wikibooks.org/wiki/Programmation_C/Pointeurs#Arithm%C3%A9tique_de_base | français | cours | CC BY-SA
+ressource: Wikibooks, Pointers and arrays | https://en.wikibooks.org/wiki/C_Programming/Pointers_and_arrays#Pointers_and_arrays | anglais | cours | CC BY-SA
+ressource: Learn C, Pointer Arithmetics | https://www.learn-c.org/en/Pointer_Arithmetics | anglais | exercice | Apache 2.0
+ressource: Stack Overflow, Pointer Arithmetic | https://stackoverflow.com/questions/394767 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Different Pointer Arithmetic Results when Taking Address of Array | https://stackoverflow.com/questions/33775701 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Why isn't this pointer arithmetic allowed in C? | https://stackoverflow.com/questions/38842393 | anglais | question | CC BY-SA
+ressource: Stack Overflow, C - when to use pointer arithmetic, when to use array indexing? | https://stackoverflow.com/questions/11625194 | anglais | question | CC BY-SA
+ressource: Manuel GNU du C, Pointer Arithmetic | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Pointer-Arithmetic.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Pointer Increment and Decrement | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Pointer-Increment_002fDecrement.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Pointer Comparison | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Pointer-Comparison.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Drawbacks of Pointer Arithmetic | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Pointer-Arithmetic-Drawbacks.html | anglais | référence | GNU FDL
+ressource: cppreference, Arithmetic operators | https://en.cppreference.com/c/language/operator_arithmetic | anglais | référence | CC BY-SA

@@ -1,0 +1,18 @@
+titre: Découper en plusieurs fichiers
+genre: liens
+
+ressource: Zeste de Savoir, Partager des fonctions et variables | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4297_decouper-son-projet/#2-partager-des-fonctions-et-variables | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Fonctions et variables exclusives | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4297_decouper-son-projet/#3-fonctions-et-variables-exclusives | français | cours | CC BY-SA
+ressource: OpenClassrooms, Initiez-vous à la programmation modulaire | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7528516-initiez-vous-a-la-programmation-modulaire | français | cours | CC BY-SA
+ressource: Wikiversité, Découper son projet | https://fr.wikiversity.org/wiki/Langage_C/D%C3%A9couper_son_projet | français | cours | CC BY-SA
+ressource: Wikilivres, Classe extern | https://fr.wikibooks.org/wiki/Programmation_C/Classe_de_stockage#Classe_'extern' | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Modular Programming | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/03%3A_Functions/3.01:_Modular_Programming | anglais | cours | CC BY-SA
+ressource: Wikibooks, Basics of compilation, linking | https://en.wikibooks.org/wiki/C_Programming/Basics_of_compilation#Linking | anglais | cours | CC BY-SA
+ressource: Stack Overflow, How do I use extern to share variables between source files? | https://stackoverflow.com/questions/1433204 | anglais | question | CC BY-SA
+ressource: Stack Overflow, C error: undefined reference to function, but it IS defined | https://stackoverflow.com/questions/5559250 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How to correctly use the extern keyword in C | https://stackoverflow.com/questions/496448 | anglais | question | CC BY-SA
+ressource: Wikipédia, Édition de liens | https://fr.wikipedia.org/wiki/%C3%89dition_de_liens | français | article | CC BY-SA
+ressource: Wikipedia, Linker | https://en.wikipedia.org/wiki/Linker_(computing) | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Static Functions | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Static-Functions.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Extern Declarations | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Extern-Declarations.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Compilation | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Compilation.html | anglais | référence | GNU FDL

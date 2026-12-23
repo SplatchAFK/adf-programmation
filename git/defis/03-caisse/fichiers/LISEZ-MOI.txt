@@ -1,0 +1,4 @@
+Le fichier depot.bundle est un dépôt Git entier, rangé dans un seul fichier.
+Pour l'ouvrir : git clone depot.bundle depot
+Dans le dépôt, « sh verifier.sh » dit si les prix sont justes. Au début ils l'étaient, à la fin non.
+Le drapeau est flag_des_fous{nom de code}, avec le nom de code du premier commit qui rend le résultat faux.

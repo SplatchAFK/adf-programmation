@@ -1,0 +1,25 @@
+titre: Ouvrir, lire et fermer un fichier
+genre: liens
+
+ressource: Zeste de Savoir, Ouverture et fermeture d'un flux | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4911_les-fichiers/#3-14268_ouverture-et-fermeture-dun-flux | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Lecture depuis un flux de texte | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4911_les-fichiers/#5-lecture-depuis-un-flux-de-texte | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Détection d'erreurs et fin de fichier | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/les-fichiers-2/#1-detection-derreurs-et-fin-de-fichier | français | cours | CC BY-SA
+ressource: OpenClassrooms, Manipulez des fichiers à l'aide de fonctions | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/16421-manipulez-des-fichiers-a-l-aide-de-fonctions | français | cours | CC BY-SA
+ressource: Wikilivres, Fichiers, ouverture | https://fr.wikibooks.org/wiki/Programmation_C/Entr%C3%A9es/sorties#Ouverture | français | cours | CC BY-SA
+ressource: Programming Fundamentals, File Input and Output | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/07%3A_Strings_and_Files/7.04:_File_Input_and_Output | anglais | cours | CC BY-SA
+ressource: Programming Fundamentals, Loading an Array from a Text File | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/07%3A_Strings_and_Files/7.05:_Loading_an_Array_from_a_Text_File | anglais | cours | CC BY-SA
+ressource: Wikibooks, File IO, opening files | https://en.wikibooks.org/wiki/C_Programming/File_IO#Opening_Files | anglais | cours | CC BY-SA
+ressource: Wikibooks, File IO, EOF pitfall | https://en.wikibooks.org/wiki/C_Programming/File_IO#EOF_pitfall | anglais | cours | CC BY-SA
+ressource: Build Your Own Text Editor, A line viewer | https://viewsourcecode.org/snaptoken/kilo/04.aTextViewer.html#a-line-viewer | anglais | exercice | CC BY
+ressource: Rosetta Code, Read a file line by line | https://rosettacode.org/wiki/Read_a_file_line_by_line | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Read entire file | https://rosettacode.org/wiki/Read_entire_file | anglais | exemples | GNU FDL
+ressource: Stack Overflow, C read file line by line | https://stackoverflow.com/questions/3501338 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Why is “while( !feof(file) )” always wrong? | https://stackoverflow.com/questions/5431941 | anglais | question | CC BY-SA
+ressource: Stack Overflow, C: How to read an entire file into a buffer | https://stackoverflow.com/questions/14002954 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What happens if I don't call fclose() in a C program? | https://stackoverflow.com/questions/8175827 | anglais | question | CC BY-SA
+ressource: Wikipedia, C file input/output | https://en.wikipedia.org/wiki/C_file_input/output | anglais | article | CC BY-SA
+ressource: Manuel de la glibc, Opening Streams | https://sourceware.org/glibc/manual/latest/html_node/Opening-Streams.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Closing Streams | https://sourceware.org/glibc/manual/latest/html_node/Closing-Streams.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, End-Of-File and Errors | https://sourceware.org/glibc/manual/latest/html_node/EOF-and-Errors.html | anglais | référence | GNU FDL
+ressource: cppreference, fopen | https://en.cppreference.com/c/io/fopen | anglais | référence | CC BY-SA
+ressource: cppreference, fclose | https://en.cppreference.com/c/io/fclose | anglais | référence | CC BY-SA

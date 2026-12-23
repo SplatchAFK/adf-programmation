@@ -1,0 +1,14 @@
+titre: La conversion demandée (cast)
+genre: liens
+
+ressource: Zeste de Savoir, Les conversions | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4535_les-operations-mathematiques/#5-les-conversions | français | cours | CC BY-SA
+ressource: OpenClassrooms, Faites des calculs avec des variables | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7669936-faites-des-calculs-avec-des-variables | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Data Type Conversions | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/02%3A_Data_and_Operators/2.19:_Data_Type_Conversions | anglais | cours | CC BY-SA
+ressource: Wikibooks, Simple math, cast operators | https://en.wikibooks.org/wiki/C_Programming/Simple_math#Cast_operators | anglais | cours | CC BY-SA
+ressource: Stack Overflow, Cast to int vs floor | https://stackoverflow.com/questions/3300290 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Should I cast the result of malloc (in C)? | https://stackoverflow.com/questions/605845 | anglais | question | CC BY-SA
+ressource: Wikipédia, Conversion de type | https://fr.wikipedia.org/wiki/Conversion_de_type | français | article | CC BY-SA
+ressource: Wikipedia, Type conversion | https://en.wikipedia.org/wiki/Type_conversion | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Explicit Type Conversion | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Explicit-Type-Conversion.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Assignment Type Conversions | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Assignment-Type-Conversions.html | anglais | référence | GNU FDL
+ressource: cppreference, Cast operator | https://en.cppreference.com/c/language/cast | anglais | référence | CC BY-SA

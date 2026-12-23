@@ -1,0 +1,17 @@
+titre: Libérer avec free
+genre: liens
+
+ressource: Zeste de Savoir, Malloc et consoeurs | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4285_lallocation-dynamique/#2-12857_malloc-et-consoeurs | français | cours | CC BY-SA
+ressource: Wikilivres, free, libération de mémoire | https://fr.wikibooks.org/wiki/Programmation_C/Gestion_de_la_m%C3%A9moire#free:_lib%C3%A9ration_de_m%C3%A9moire | français | cours | CC BY-SA
+ressource: OpenClassrooms, Créez des variables grâce à l'allocation dynamique | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/16595-creez-des-variables-grace-a-l-allocation-dynamique | français | cours | CC BY-SA
+ressource: Wikibooks, Memory management, free | https://en.wikibooks.org/wiki/C_Programming/Memory_management#The_free_function | anglais | cours | CC BY-SA
+ressource: Zeste de Savoir, TP : un allocateur, libérer de la mémoire | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/notions-avancees/t-p-un-allocateur-statique-de-memoire/#4-deuxieme-etape-liberer-de-la-memoire | français | exercice | CC BY-SA
+ressource: Learn C, Dynamic allocation | https://www.learn-c.org/en/Dynamic_allocation | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Memory allocation | https://rosettacode.org/wiki/Memory_allocation | anglais | exemples | GNU FDL
+ressource: Stack Overflow, How does free know how much to free? | https://stackoverflow.com/questions/1518711 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What REALLY happens when you don't free after malloc before program termination? | https://stackoverflow.com/questions/654754 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Does free(ptr) where ptr is NULL corrupt memory? | https://stackoverflow.com/questions/1938735 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Is it good practice to free a NULL pointer in C? | https://stackoverflow.com/questions/6084218 | anglais | question | CC BY-SA
+ressource: Wikipedia, C dynamic memory allocation | https://en.wikipedia.org/wiki/C_dynamic_memory_allocation | anglais | article | CC BY-SA
+ressource: Manuel de la glibc, Freeing Memory Allocated with malloc | https://sourceware.org/glibc/manual/latest/html_node/Freeing-after-Malloc.html | anglais | référence | GNU FDL
+ressource: cppreference, free | https://en.cppreference.com/c/memory/free | anglais | référence | CC BY-SA

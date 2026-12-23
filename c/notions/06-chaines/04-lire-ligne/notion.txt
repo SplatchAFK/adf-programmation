@@ -1,0 +1,16 @@
+titre: Lire une ligne sans déborder
+genre: liens
+
+ressource: Zeste de Savoir, Afficher et récupérer une chaîne de caractères | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4283_les-chaines-de-caracteres/#3-12849_afficher-et-recuperer-une-chaine-de-caracteres | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Lecture depuis un flux de texte | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4911_les-fichiers/#5-lecture-depuis-un-flux-de-texte | français | cours | CC BY-SA
+ressource: OpenClassrooms, Sécurisez la saisie de texte | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/16993-securisez-la-saisie-de-texte | français | cours | CC BY-SA
+ressource: Rosetta Code, Input loop | https://rosettacode.org/wiki/Input_loop | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Read a file line by line | https://rosettacode.org/wiki/Read_a_file_line_by_line | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Why is the gets function so dangerous that it should not be used? | https://stackoverflow.com/questions/1694036 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Removing trailing newline character from fgets() input | https://stackoverflow.com/questions/2693776 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How do I read a string entered by the user in C? | https://stackoverflow.com/questions/4023895 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What can I use for input conversion instead of scanf? | https://stackoverflow.com/questions/58403537 | anglais | question | CC BY-SA
+ressource: Wikipédia, Dépassement de tampon | https://fr.wikipedia.org/wiki/D%C3%A9passement_de_tampon | français | article | CC BY-SA
+ressource: Wikipedia, Buffer overflow | https://en.wikipedia.org/wiki/Buffer_overflow | anglais | article | CC BY-SA
+ressource: Manuel de la glibc, Line-Oriented Input | https://sourceware.org/glibc/manual/latest/html_node/Line-Input.html | anglais | référence | GNU FDL
+ressource: cppreference, fgets | https://en.cppreference.com/c/io/fgets | anglais | référence | CC BY-SA

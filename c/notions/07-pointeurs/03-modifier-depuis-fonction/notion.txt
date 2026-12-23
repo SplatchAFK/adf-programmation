@@ -1,0 +1,17 @@
+titre: Modifier une variable depuis une fonction
+genre: liens
+
+ressource: Zeste de Savoir, Utilisation des pointeurs | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4277_les-pointeurs/#3-utilisation | français | cours | CC BY-SA
+ressource: OpenClassrooms, Envoyez des pointeurs | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7672401-envoyez-des-pointeurs | français | cours | CC BY-SA
+ressource: Wikilivres, Passer des paramètres par adresse | https://fr.wikibooks.org/wiki/Programmation_C/Pointeurs#Utilisation_des_pointeurs_pour_passer_des_param%C3%A8tres_par_adresse | français | cours | CC BY-SA
+ressource: Wikibooks, Pointers in function arguments | https://en.wikibooks.org/wiki/C_Programming/Pointers_and_arrays#Pointers_in_function_arguments | anglais | cours | CC BY-SA
+ressource: Programming Fundamentals, Call by Value vs. Call by Reference | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/03%3A_Functions/3.05:_Call_by_Value_vs._Call_by_Reference | anglais | cours | CC BY-SA
+ressource: Zeste de Savoir, Exercice sur les pointeurs | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4277_les-pointeurs/#5-12827_exercice | français | exercice | CC BY-SA
+ressource: Learn C, Function arguments by reference | https://www.learn-c.org/en/Function_arguments_by_reference | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Generic swap | https://rosettacode.org/wiki/Generic_swap | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Pass by reference in C | https://stackoverflow.com/questions/1919718 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Changing address contained by pointer using function | https://stackoverflow.com/questions/13431108 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Is there a built-in way to swap two variables in C? | https://stackoverflow.com/questions/2637856 | anglais | question | CC BY-SA
+ressource: Wikipédia, Paramètre (programmation informatique) | https://fr.wikipedia.org/wiki/Param%C3%A8tre_(programmation_informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Evaluation strategy | https://en.wikipedia.org/wiki/Evaluation_strategy | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Function Call Semantics | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Call-Semantics.html | anglais | référence | GNU FDL

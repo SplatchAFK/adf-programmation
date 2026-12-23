@@ -1,0 +1,13 @@
+titre: Résoudre un conflit
+genre: liens
+
+ressource: GitHub, Conflits de fusion | https://docs.github.com/fr/pull-requests/reference/merge-conflicts | français | cours | CC BY
+ressource: GitHub, Résolution d'un conflit en ligne de commande | https://docs.github.com/fr/pull-requests/how-tos/merge-and-close-pull-requests/resolving-a-merge-conflict-using-the-command-line | français | cours | CC BY
+ressource: Software Carpentry, Conflicts | https://swcarpentry.github.io/git-novice/09-conflict.html | anglais | cours | CC BY
+ressource: Wikibooks, Handling a Merge Conflict | https://en.wikibooks.org/wiki/Git/Branching_%26_merging#Handling_a_Merge_Conflict | anglais | cours | CC BY-SA
+ressource: Git Katas, Merge conflict | https://github.com/eficode-academy/git-katas/tree/master/merge-conflict | anglais | exercice | MIT
+ressource: CodeRefinery, Branching and merging | https://coderefinery.github.io/git-intro/branches/ | anglais | exercice | CC BY
+ressource: tldr, git mergetool | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-mergetool.md | français | exemples | CC BY
+ressource: Git Flight Rules, Il y a eu des conflits | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#il-y-a-eu-des-conflits | français | question | CC BY-SA
+ressource: Wikipedia, Edit conflict | https://en.wikipedia.org/wiki/Edit_conflict | anglais | article | CC BY-SA
+ressource: Documentation de Git, git merge | https://git-scm.com/docs/git-merge/fr | français | référence | GPL

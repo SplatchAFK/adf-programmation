@@ -1,0 +1,15 @@
+titre: Installer et régler Git
+genre: liens
+
+ressource: OpenClassrooms, Installez Git sur votre ordinateur | https://openclassrooms.com/fr/courses/7162856-gerez-du-code-avec-git-et-github/7165721-installez-git-sur-votre-ordinateur | français | cours | CC BY-SA
+ressource: Wikilivres, Avant de commencer | https://fr.wikibooks.org/wiki/Git/Avant_de_commencer | français | cours | CC BY-SA
+ressource: GitHub, Configurer Git | https://docs.github.com/fr/get-started/git-basics/set-up-git | français | cours | CC BY
+ressource: GitHub, Définition de votre nom d'utilisateur dans Git | https://docs.github.com/fr/get-started/git-basics/setting-your-username-in-git | français | cours | CC BY
+ressource: Software Carpentry, Setting Up Git | https://swcarpentry.github.io/git-novice/02-setup.html | anglais | cours | CC BY
+ressource: Library Carpentry, Setting up Git | https://librarycarpentry.github.io/lc-git/02-getting-started.html#setting-up-git | anglais | cours | CC BY
+ressource: Wikibooks, Obtaining Git | https://en.wikibooks.org/wiki/Git/Obtaining_Git | anglais | cours | CC BY-SA
+ressource: CodeRefinery, Configuring Git command line and editor | https://coderefinery.github.io/git-intro/configuration/ | anglais | exercice | CC BY
+ressource: Git Katas, Configure Git | https://github.com/eficode-academy/git-katas/tree/master/configure-git | anglais | exercice | MIT
+ressource: tldr, git config | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-config.md | français | exemples | CC BY
+ressource: Git Flight Rules, Je veux définir un utilisateur global | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#je-veux-définir-un-utilisateur-global | français | question | CC BY-SA
+ressource: Documentation de Git, git config | https://git-scm.com/docs/git-config/fr | français | référence | GPL

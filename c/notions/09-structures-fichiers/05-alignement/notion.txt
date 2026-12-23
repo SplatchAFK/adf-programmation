@@ -1,0 +1,16 @@
+titre: L'alignement en mémoire
+genre: liens
+
+ressource: Zeste de Savoir, Structures, un peu de mémoire | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4279_structures/#5-12830_un-peu-de-memoire | français | cours | CC BY-SA
+ressource: Wikilivres, Alignement et bourrage | https://fr.wikibooks.org/wiki/Programmation_C/Types_avanc%C3%A9s#Alignement_et_bourrage_(padding) | français | cours | CC BY-SA
+ressource: Wikibooks, Complex types, alignment | https://en.wikibooks.org/wiki/C_Programming/Complex_types#Alignment | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Memory layout of a data structure | https://rosettacode.org/wiki/Memory_layout_of_a_data_structure | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Why isn't sizeof for a struct equal to the sum of sizeof of each member? | https://stackoverflow.com/questions/119123 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Structure padding and packing | https://stackoverflow.com/questions/4306186 | anglais | question | CC BY-SA
+ressource: Stack Overflow, structure padding on 64bit machine | https://stackoverflow.com/questions/38788137 | anglais | question | CC BY-SA
+ressource: Wikipédia, Alignement en mémoire | https://fr.wikipedia.org/wiki/Alignement_en_m%C3%A9moire | français | article | CC BY-SA
+ressource: Wikipedia, Data structure alignment | https://en.wikipedia.org/wiki/Data_structure_alignment | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Structure Layout | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Structure-Layout.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Type Alignment | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Type-Alignment.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Packed Structures | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Packed-Structures.html | anglais | référence | GNU FDL
+ressource: cppreference, Objects and alignment | https://en.cppreference.com/c/language/object | anglais | référence | CC BY-SA

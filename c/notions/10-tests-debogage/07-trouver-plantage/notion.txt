@@ -1,0 +1,18 @@
+titre: Trouver l'endroit d'un plantage
+genre: liens
+
+ressource: Zeste de Savoir, Les fonctions strerror et perror | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/5155_la-gestion-derreur-2/#4-14972_les-fonctions-strerror-et-perror | français | cours | CC BY-SA
+ressource: Rosetta Code, Stack traces | https://rosettacode.org/wiki/Stack_traces | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Determine the line of code that causes a segmentation fault? | https://stackoverflow.com/questions/2876357 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What is a segmentation fault? | https://stackoverflow.com/questions/2346806 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What is "Segmentation fault (core dumped)?" | https://stackoverflow.com/questions/19641597 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How to generate core dump file in Ubuntu | https://stackoverflow.com/questions/6152232 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What is a bus error? Is it different from a segmentation fault? | https://stackoverflow.com/questions/212466 | anglais | question | CC BY-SA
+ressource: Wikipédia, Erreur de segmentation | https://fr.wikipedia.org/wiki/Erreur_de_segmentation | français | article | CC BY-SA
+ressource: Wikipédia, Core dump | https://fr.wikipedia.org/wiki/Core_dump | français | article | CC BY-SA
+ressource: Wikipedia, Segmentation fault | https://en.wikipedia.org/wiki/Segmentation_fault | anglais | article | CC BY-SA
+ressource: Wikipedia, Stack trace | https://en.wikipedia.org/wiki/Stack_trace | anglais | article | CC BY-SA
+ressource: Wikipedia, Core dump | https://en.wikipedia.org/wiki/Core_dump | anglais | article | CC BY-SA
+ressource: Manuel de la glibc, Program Error Signals | https://sourceware.org/glibc/manual/latest/html_node/Program-Error-Signals.html | anglais | référence | GNU FDL
+ressource: Manuel de GDB, Backtraces | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Backtrace.html | anglais | référence | GNU FDL
+ressource: Manuel de GDB, How to Produce a Core File from Your Program | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Core-File-Generation.html | anglais | référence | GNU FDL

@@ -1,0 +1,12 @@
+titre: Les entiers de taille fixe (stdint.h)
+genre: liens
+
+ressource: Wikilivres, Portabilité apportée par C99 | https://fr.wikibooks.org/wiki/Programmation_C/Types_de_base#Portabilit%C3%A9_apport%C3%A9e_par_C99 | français | cours | CC BY-SA
+ressource: Stack Overflow, What is the advantage of uint8_t over unsigned char? | https://stackoverflow.com/questions/1725855 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Is there any reason not to use fixed width integer types (e.g. uint8_t)? | https://stackoverflow.com/questions/13413521 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Difference between uint8_t, uint_fast8_t and uint_least8_t | https://stackoverflow.com/questions/35055042 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Reasons to use (or not) stdint | https://stackoverflow.com/questions/9834747 | anglais | question | CC BY-SA
+ressource: Wikipédia, Stdint.h | https://fr.wikipedia.org/wiki/Stdint.h | français | article | CC BY-SA
+ressource: Wikipedia, C data types | https://en.wikipedia.org/wiki/C_data_types | anglais | article | CC BY-SA
+ressource: Manuel de la glibc, Integers | https://sourceware.org/glibc/manual/latest/html_node/Integers.html | anglais | référence | GNU FDL
+ressource: cppreference, Fixed width integer types | https://en.cppreference.com/c/types/integer | anglais | référence | CC BY-SA

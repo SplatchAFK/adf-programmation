@@ -1,0 +1,2 @@
+Pour construire le coffre : cc -std=c17 coffre.c -o coffre
+Puis essaie un code : ./coffre 1234

@@ -1,0 +1,14 @@
+titre: Créer un dépôt
+genre: liens
+
+ressource: OpenClassrooms, Travaillez depuis votre dépôt local Git | https://openclassrooms.com/fr/courses/7162856-gerez-du-code-avec-git-et-github/7165726-travaillez-depuis-votre-depot-local-git | français | cours | CC BY-SA
+ressource: Wikilivres, Création de votre dépôt local | https://fr.wikibooks.org/wiki/Git/Création_de_votre_dépôt_local | français | cours | CC BY-SA
+ressource: Software Carpentry, Creating a Repository | https://swcarpentry.github.io/git-novice/03-create.html | anglais | cours | CC BY
+ressource: Library Carpentry, Creating a repository | https://librarycarpentry.github.io/lc-git/02-getting-started.html#creating-a-repository | anglais | cours | CC BY
+ressource: Wikibooks, Creating a git repository | https://en.wikibooks.org/wiki/Git/Introduction#Creating_a_git_repository | anglais | cours | CC BY-SA
+ressource: CodeRefinery, How to turn your project to a Git repo | https://coderefinery.github.io/git-intro/sharing/ | anglais | exercice | CC BY
+ressource: tldr, git init | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-init.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Git | https://learnxinyminutes.com/fr/git/ | français | exemples | CC BY-SA
+ressource: Git Flight Rules, Je veux initialiser un dépôt local | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#je-veux-initialiser-un-dépôt-local | français | question | CC BY-SA
+ressource: Wikipédia, Dépôt | https://fr.wikipedia.org/wiki/Dépôt_(informatique) | français | article | CC BY-SA
+ressource: Documentation de Git, git init | https://git-scm.com/docs/git-init/fr | français | référence | GPL

@@ -1,0 +1,16 @@
+titre: Pointeur vers une structure et ->
+genre: liens
+
+ressource: Zeste de Savoir, Structures et pointeurs | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4279_structures/#2-structures-et-pointeurs | français | cours | CC BY-SA
+ressource: Wikilivres, Pointeurs vers structures | https://fr.wikibooks.org/wiki/Programmation_C/Types_avanc%C3%A9s#Pointeurs_vers_structures | français | cours | CC BY-SA
+ressource: Wikiversité, Pointeur et structure | https://fr.wikiversity.org/wiki/Langage_C/Pointeurs#Pointeur_et_structure | français | cours | CC BY-SA
+ressource: OpenClassrooms, Créez vos propres types de variables | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/16119-creez-vos-propres-types-de-variables | français | cours | CC BY-SA
+ressource: James Routley, Écrire une table de hachage en C | https://github.com/jamesroutley/write-a-hash-table/blob/master/.translations/fr/README.md | français | cours | MIT
+ressource: Wikibooks, Complex types, accessing members | https://en.wikibooks.org/wiki/C_Programming/Complex_types#Accessing_members | anglais | cours | CC BY-SA
+ressource: Learn C, Function arguments by reference | https://www.learn-c.org/en/Function_arguments_by_reference | anglais | exercice | Apache 2.0
+ressource: Stack Overflow, Arrow operator (->) usage in C | https://stackoverflow.com/questions/2575048 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Why does the arrow (->) operator in C exist? | https://stackoverflow.com/questions/13366083 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Arrow Operator vs. Dot Operator | https://stackoverflow.com/questions/10036381 | anglais | question | CC BY-SA
+ressource: Manuel GNU du C, Referencing Structure Fields | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Referencing-Fields.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Structures as Parameters | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Structs-as-Parameters.html | anglais | référence | GNU FDL
+ressource: cppreference, Member access operators | https://en.cppreference.com/c/language/operator_member_access | anglais | référence | CC BY-SA

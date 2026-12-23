@@ -1,0 +1,16 @@
+titre: Les conversions automatiques
+genre: liens
+
+ressource: Zeste de Savoir, Le type d'une opération | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4535_les-operations-mathematiques/#4-le-type-dune-operation | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Les conversions | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4535_les-operations-mathematiques/#5-les-conversions | français | cours | CC BY-SA
+ressource: Wikilivres, Conversion automatique | https://fr.wikibooks.org/wiki/Programmation_C/Op%C3%A9rateurs#Conversion_automatique | français | cours | CC BY-SA
+ressource: Wikilivres, Promotion entière | https://fr.wikibooks.org/wiki/Programmation_C/Op%C3%A9rateurs#Promotion_enti%C3%A8re | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Data Type Conversions | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/02%3A_Data_and_Operators/2.19:_Data_Type_Conversions | anglais | cours | CC BY-SA
+ressource: Stack Overflow, Implicit type promotion rules | https://stackoverflow.com/questions/46073295 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Signed to unsigned conversion in C - is it always safe? | https://stackoverflow.com/questions/50605 | anglais | question | CC BY-SA
+ressource: Wikipédia, Conversion de type | https://fr.wikipedia.org/wiki/Conversion_de_type | français | article | CC BY-SA
+ressource: Wikipedia, Type conversion | https://en.wikipedia.org/wiki/Type_conversion | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Operand Promotions | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Operand-Promotions.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Common Type | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Common-Type.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Mixed-Mode Arithmetic | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Mixed-Mode.html | anglais | référence | GNU FDL
+ressource: cppreference, Implicit conversions | https://en.cppreference.com/c/language/conversion | anglais | référence | CC BY-SA

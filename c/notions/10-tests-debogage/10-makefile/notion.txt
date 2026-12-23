@@ -1,0 +1,24 @@
+titre: Automatiser avec un Makefile
+genre: liens
+
+ressource: Wikilivres, Make | https://fr.wikibooks.org/wiki/Programmation/Make | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, Make | https://learnxinyminutes.com/fr/make/ | français | cours | CC BY-SA
+ressource: Software Carpentry, Introduction | https://swcarpentry.github.io/make-novice/01-intro.html | anglais | cours | CC BY
+ressource: Software Carpentry, Makefiles | https://swcarpentry.github.io/make-novice/02-makefiles.html | anglais | cours | CC BY
+ressource: Software Carpentry, Automatic Variables | https://swcarpentry.github.io/make-novice/03-variables.html | anglais | cours | CC BY
+ressource: Software Carpentry, Dependencies on Data and Code | https://swcarpentry.github.io/make-novice/04-dependencies.html | anglais | cours | CC BY
+ressource: Software Carpentry, Pattern Rules | https://swcarpentry.github.io/make-novice/05-patterns.html | anglais | cours | CC BY
+ressource: Makefile Tutorial | https://makefiletutorial.com/ | anglais | cours | MIT
+ressource: Wikibooks, Make | https://en.wikibooks.org/wiki/Make | anglais | cours | CC BY-SA
+ressource: Build Your Own Text Editor, Compiling with make | https://viewsourcecode.org/snaptoken/kilo/01.setup.html#compiling-with-make | anglais | exercice | CC BY
+ressource: Stack Overflow, How do I make a simple makefile for gcc on Linux? | https://stackoverflow.com/questions/1484817 | anglais | question | CC BY-SA
+ressource: Stack Overflow, makefile:4: *** missing separator. Stop | https://stackoverflow.com/questions/16931770 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Makefile to compile multiple C programs? | https://stackoverflow.com/questions/5950395 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How do I make Makefile to recompile only changed files? | https://stackoverflow.com/questions/7815400 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How can I create a Makefile for C projects with SRC, OBJ, and BIN subdirectories? | https://stackoverflow.com/questions/7004702 | anglais | question | CC BY-SA
+ressource: Wikipédia, Make | https://fr.wikipedia.org/wiki/Make | français | article | CC BY-SA
+ressource: Wikipedia, Make | https://en.wikipedia.org/wiki/Make_(software) | anglais | article | CC BY-SA
+ressource: Manuel de GNU Make, A Simple Makefile | https://www.gnu.org/software/make/manual/html_node/Simple-Makefile.html | anglais | référence | GNU FDL
+ressource: Manuel de GNU Make, How make Processes a Makefile | https://www.gnu.org/software/make/manual/html_node/How-Make-Works.html | anglais | référence | GNU FDL
+ressource: Manuel de GNU Make, Phony Targets | https://www.gnu.org/software/make/manual/html_node/Phony-Targets.html | anglais | référence | GNU FDL
+ressource: Manuel de GNU Make, Automatic Variables | https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html | anglais | référence | GNU FDL

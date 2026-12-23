@@ -1,0 +1,20 @@
+titre: Ton premier programme
+genre: liens
+
+ressource: Zeste de Savoir, Premier programme | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/premiers-pas/la-compilation/#1-premier-programme | français | cours | CC BY-SA
+ressource: OpenClassrooms, Écrivez votre premier programme | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7669321-ecrivez-votre-premier-programme | français | cours | CC BY-SA
+ressource: Wikiversité, Rencontre avec le C | https://fr.wikiversity.org/wiki/Langage_C/Rencontre_avec_le_C | français | cours | CC BY-SA
+ressource: Wikiversité, Introduction au C | https://fr.wikiversity.org/wiki/Langage_C/Introduction_au_C | français | cours | CC BY-SA
+ressource: Wikilivres, Bases du langage, « Bonjour ! » | https://fr.wikibooks.org/wiki/Programmation_C/Bases_du_langage#Bonjour_! | français | cours | CC BY-SA
+ressource: Framabook, Le C en 20 heures (livre complet) | https://archives.framabook.org/le-c-en-20-heures-2/ | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Hello World | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/01%3A_Introduction_to_Programming/1.10:_Hello_World | anglais | cours | CC BY-SA
+ressource: Wikibooks, Basics of compilation | https://en.wikibooks.org/wiki/C_Programming/Basics_of_compilation | anglais | cours | CC BY-SA
+ressource: Learn C, Hello, World! | https://www.learn-c.org/en/Hello%2C_World%21 | anglais | exercice | Apache 2.0
+ressource: Build Your Own Text Editor, 184 étapes | https://viewsourcecode.org/snaptoken/kilo/ | anglais | exercice | CC BY
+ressource: Rosetta Code, Hello world/Text | https://rosettacode.org/wiki/Hello_world/Text | anglais | exemples | GNU FDL
+ressource: Stack Overflow, What should main() return in C and C++? | https://stackoverflow.com/questions/204476 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What are the valid signatures for C's main() function? | https://stackoverflow.com/questions/2108192 | anglais | question | CC BY-SA
+ressource: Wikipédia, Hello world | https://fr.wikipedia.org/wiki/Hello_world | français | article | CC BY-SA
+ressource: Manuel GNU du C, Complete Program Example | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Complete-Example.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Complete Program, Line by Line | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Complete-Line_002dby_002dLine.html | anglais | référence | GNU FDL
+ressource: cppreference, Main function | https://en.cppreference.com/c/language/main_function | anglais | référence | CC BY-SA

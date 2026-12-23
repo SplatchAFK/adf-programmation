@@ -1,0 +1,3 @@
+Pour lire le message : cc -std=c17 lire.c -o lire, puis ./lire < capte.txt
+La clé écrite dans lire.c est fausse : cinq zéros.
+On sait une chose : le message commence par un drapeau.

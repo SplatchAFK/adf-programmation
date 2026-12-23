@@ -1,0 +1,15 @@
+titre: Les avertissements du compilateur
+genre: liens
+
+ressource: Zeste de Savoir, Erreur lors de la compilation | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/premiers-pas/la-compilation/#2-erreur-lors-de-la-compilation | français | cours | CC BY-SA
+ressource: Stack Overflow, Why should I always enable compiler warnings? | https://stackoverflow.com/questions/57842756 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Message "warning: implicit declaration of function" | https://stackoverflow.com/questions/8440816 | anglais | question | CC BY-SA
+ressource: Wikipédia, Lint (logiciel) | https://fr.wikipedia.org/wiki/Lint_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Analyse statique de programmes | https://fr.wikipedia.org/wiki/Analyse_statique_de_programmes | français | article | CC BY-SA
+ressource: Wikipedia, Lint | https://en.wikipedia.org/wiki/Lint_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Static program analysis | https://en.wikipedia.org/wiki/Static_program_analysis | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Compiler Diagnostics | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Diagnostics.html | anglais | référence | GNU FDL
+ressource: Manuel de GCC, Options to Request or Suppress Warnings | https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html | anglais | référence | GNU FDL
+ressource: Manuel de GCC, Options That Control Static Analysis | https://gcc.gnu.org/onlinedocs/gcc/Static-Analyzer-Options.html | anglais | référence | GNU FDL
+ressource: Documentation de Clang, Diagnostic flags in Clang | https://clang.llvm.org/docs/DiagnosticsReference.html | anglais | référence | Apache 2.0
+ressource: Compiler Explorer | https://godbolt.org/ | anglais | outil | BSD

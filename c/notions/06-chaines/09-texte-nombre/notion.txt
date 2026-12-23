@@ -1,0 +1,16 @@
+titre: Convertir un texte en nombre et détecter l'erreur
+genre: liens
+
+ressource: Zeste de Savoir, Lire et écrire depuis et dans une chaîne de caractères | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4283_les-chaines-de-caracteres/#4-lire-et-ecrire-depuis-et-dans-une-chaine-de-caracteres | français | cours | CC BY-SA
+ressource: OpenClassrooms, Sécurisez la saisie de texte | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/16993-securisez-la-saisie-de-texte | français | cours | CC BY-SA
+ressource: Rosetta Code, Determine if a string is numeric | https://rosettacode.org/wiki/Determine_if_a_string_is_numeric | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Correct usage of strtol | https://stackoverflow.com/questions/14176123 | anglais | question | CC BY-SA
+ressource: Stack Overflow, atol() v/s. strtol() | https://stackoverflow.com/questions/3792663 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Detecting strtol failure | https://stackoverflow.com/questions/26080829 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How can I convert a string to integer in C? | https://stackoverflow.com/questions/7021725 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Difference between scanf() and strtol() / strtod() in parsing numbers | https://stackoverflow.com/questions/1425730 | anglais | question | CC BY-SA
+ressource: Manuel de la glibc, Parsing of Integers | https://sourceware.org/glibc/manual/latest/html_node/Parsing-of-Integers.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Parsing of Floats | https://sourceware.org/glibc/manual/latest/html_node/Parsing-of-Floats.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Checking for Errors | https://sourceware.org/glibc/manual/latest/html_node/Checking-for-Errors.html | anglais | référence | GNU FDL
+ressource: cppreference, strtol | https://en.cppreference.com/c/string/byte/strtol | anglais | référence | CC BY-SA
+ressource: cppreference, strtod | https://en.cppreference.com/c/string/byte/strtof | anglais | référence | CC BY-SA

@@ -1,0 +1,13 @@
+titre: Le code de retour
+genre: liens
+
+ressource: Zeste de Savoir, Un exemple d'utilisation des valeurs de retour | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/la-gestion-derreurs-1/#3-13168_un-exemple-dutilisation-des-valeurs-de-retour | français | cours | CC BY-SA
+ressource: Wikilivres, La fonction main, valeur de retour | https://fr.wikibooks.org/wiki/Programmation_C/Fonctions_et_proc%C3%A9dures#Valeur_de_retour | français | cours | CC BY-SA
+ressource: Rosetta Code, Program termination | https://rosettacode.org/wiki/Program_termination | anglais | exemples | GNU FDL
+ressource: Stack Overflow, What should main() return in C and C++? | https://stackoverflow.com/questions/204476 | anglais | question | CC BY-SA
+ressource: Wikipedia, Exit status | https://en.wikipedia.org/wiki/Exit_status | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Returning Values from main | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Values-from-main.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Exit Status | https://sourceware.org/glibc/manual/latest/html_node/Exit-Status.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Program Termination | https://sourceware.org/glibc/manual/latest/html_node/Program-Termination.html | anglais | référence | GNU FDL
+ressource: cppreference, Main function | https://en.cppreference.com/c/language/main_function | anglais | référence | CC BY-SA
+ressource: cppreference, exit | https://en.cppreference.com/c/program/exit | anglais | référence | CC BY-SA

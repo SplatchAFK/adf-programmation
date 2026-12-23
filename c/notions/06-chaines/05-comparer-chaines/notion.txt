@@ -1,0 +1,18 @@
+titre: Comparer deux chaînes
+genre: liens
+
+ressource: Wikilivres, Comparaison de chaînes | https://fr.wikibooks.org/wiki/Programmation_C/Cha%C3%AEnes_de_caract%C3%A8res#Comparaison_de_cha%C3%AEnes | français | cours | CC BY-SA
+ressource: OpenClassrooms, Manipulez du texte avec les chaînes de caractères | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7672681-manipulez-du-texte-avec-les-chaines-de-caracteres | français | cours | CC BY-SA
+ressource: Programming Fundamentals, String Functions | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/07%3A_Strings_and_Files/7.02:_String_Functions | anglais | cours | CC BY-SA
+ressource: Wikibooks, String manipulation, strcmp | https://en.wikibooks.org/wiki/C_Programming/String_manipulation#The_strcmp_function | anglais | cours | CC BY-SA
+ressource: Zeste de Savoir, TP : l'en-tête string.h | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/tp-len-tete-string-h/#1-preparation | français | exercice | CC BY-SA
+ressource: Learn C, Strings | https://www.learn-c.org/en/Strings | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, String comparison | https://rosettacode.org/wiki/String_comparison | anglais | exemples | GNU FDL
+ressource: Stack Overflow, How do I properly compare strings in C? | https://stackoverflow.com/questions/8004237 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How to compare strings in an "if" statement? | https://stackoverflow.com/questions/8222495 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How can I compare strings in C using a `switch` statement? | https://stackoverflow.com/questions/4014827 | anglais | question | CC BY-SA
+ressource: Wikipédia, Ordre lexicographique | https://fr.wikipedia.org/wiki/Ordre_lexicographique | français | article | CC BY-SA
+ressource: Wikipedia, Lexicographic order | https://en.wikipedia.org/wiki/Lexicographic_order | anglais | article | CC BY-SA
+ressource: Manuel de la glibc, String/Array Comparison | https://sourceware.org/glibc/manual/latest/html_node/String_002fArray-Comparison.html | anglais | référence | GNU FDL
+ressource: cppreference, strcmp | https://en.cppreference.com/c/string/byte/strcmp | anglais | référence | CC BY-SA
+ressource: cppreference, strncmp | https://en.cppreference.com/c/string/byte/strncmp | anglais | référence | CC BY-SA

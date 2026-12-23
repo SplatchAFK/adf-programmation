@@ -1,0 +1,19 @@
+titre: Paramètres et valeur de retour
+genre: liens
+
+ressource: Zeste de Savoir, Définir et utiliser une fonction | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4296_les-fonctions/#2-12891_definir-et-utiliser-une-fonction | français | cours | CC BY-SA
+ressource: OpenClassrooms, Découpez votre programme en fonctions | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/14997-decoupez-votre-programme-en-fonctions | français | cours | CC BY-SA
+ressource: Wikiversité, Fonctions | https://fr.wikiversity.org/wiki/Langage_C/Fonctions | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Parameters and Arguments | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/03%3A_Functions/3.04:_Parameters_and_Arguments | anglais | cours | CC BY-SA
+ressource: Programming Fundamentals, Return Statement | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/03%3A_Functions/3.06:_Return_Statement | anglais | cours | CC BY-SA
+ressource: Zeste de Savoir, Exercices sur les fonctions | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4296_les-fonctions/#5-12894_exercices | français | exercice | CC BY-SA
+ressource: Programming Fundamentals, Practice: Functions | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/03%3A_Functions/3.17:_Practice-_Functions | anglais | exercice | CC BY-SA
+ressource: Learn C, Functions | https://www.learn-c.org/en/Functions | anglais | exercice | Apache 2.0
+ressource: Stack Overflow, "Parameter" vs "Argument" | https://stackoverflow.com/questions/1788923 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Why does flowing off the end of a non-void function without returning a value not produce a compiler error? | https://stackoverflow.com/questions/1610030 | anglais | question | CC BY-SA
+ressource: Wikipédia, Paramètre (programmation informatique) | https://fr.wikipedia.org/wiki/Param%C3%A8tre_(programmation_informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Parameter | https://en.wikipedia.org/wiki/Parameter_(computer_programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Return statement | https://en.wikipedia.org/wiki/Return_statement | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Function Parameter Variables | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Parameter-Variables.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, return Statement | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/return-Statement.html | anglais | référence | GNU FDL
+ressource: cppreference, return statement | https://en.cppreference.com/c/language/return | anglais | référence | CC BY-SA

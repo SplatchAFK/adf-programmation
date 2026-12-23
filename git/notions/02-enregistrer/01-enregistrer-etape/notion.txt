@@ -1,0 +1,20 @@
+titre: Enregistrer une étape (add et commit)
+genre: liens
+
+ressource: Wikilivres, Premiers pas | https://fr.wikibooks.org/wiki/Git/Premiers_pas | français | cours | CC BY-SA
+ressource: Wikilivres, Écrire des messages de commit | https://fr.wikibooks.org/wiki/Git/Écrire_des_messages_de_commit | français | cours | CC BY-SA
+ressource: Git Magic, Astuces de base | https://crypto.stanford.edu/~blynn/gitmagic/intl/fr/ch02.html | français | cours | GPL
+ressource: Software Carpentry, Tracking Changes | https://swcarpentry.github.io/git-novice/04-changes.html | anglais | cours | CC BY
+ressource: Library Carpentry, Two steps: Adding and committing | https://librarycarpentry.github.io/lc-git/02-getting-started.html#two-steps-adding-and-committing | anglais | cours | CC BY
+ressource: Wikibooks, Adding and committing files | https://en.wikibooks.org/wiki/Git/Introduction#Adding_and_committing_files | anglais | cours | CC BY-SA
+ressource: Learn Git Branching, Séquence d'introduction | https://learngitbranching.js.org/?locale=fr_FR | français | exercice | MIT
+ressource: Git Katas, Basic commits | https://github.com/eficode-academy/git-katas/tree/master/basic-commits | anglais | exercice | MIT
+ressource: Git Katas, Basic staging | https://github.com/eficode-academy/git-katas/tree/master/basic-staging | anglais | exercice | MIT
+ressource: CodeRefinery, Recording changes | https://coderefinery.github.io/git-intro/commits/ | anglais | exercice | CC BY
+ressource: tldr, git add | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-add.md | français | exemples | CC BY
+ressource: tldr, git commit | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-commit.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Git | https://learnxinyminutes.com/fr/git/ | français | exemples | CC BY-SA
+ressource: Git Flight Rules, Qu'est-ce que je viens de commiter ? | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#quest-ce-que-je-viens-de-commiter- | français | question | CC BY-SA
+ressource: Wikipédia, Commit | https://fr.wikipedia.org/wiki/Commit | français | article | CC BY-SA
+ressource: Documentation de Git, git add | https://git-scm.com/docs/git-add/fr | français | référence | GPL
+ressource: Documentation de Git, git commit | https://git-scm.com/docs/git-commit/fr | français | référence | GPL

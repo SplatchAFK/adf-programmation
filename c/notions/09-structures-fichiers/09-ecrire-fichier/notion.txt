@@ -1,0 +1,20 @@
+titre: Écrire dans un fichier et vérifier
+genre: liens
+
+ressource: Zeste de Savoir, Écriture vers un flux de texte | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4911_les-fichiers/#4-ecriture-vers-un-flux-de-texte | français | cours | CC BY-SA
+ressource: Zeste de Savoir, La temporisation | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/les-fichiers-2/#3-la-temporisation | français | cours | CC BY-SA
+ressource: OpenClassrooms, Manipulez des fichiers à l'aide de fonctions | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/16421-manipulez-des-fichiers-a-l-aide-de-fonctions | français | cours | CC BY-SA
+ressource: Wikilivres, Gestion des erreurs | https://fr.wikibooks.org/wiki/Programmation_C/Entr%C3%A9es/sorties#Gestion_des_erreurs | français | cours | CC BY-SA
+ressource: Wikibooks, File IO, writing to files | https://en.wikibooks.org/wiki/C_Programming/File_IO#Writing_to_files | anglais | cours | CC BY-SA
+ressource: Build Your Own Text Editor, Save to disk | https://viewsourcecode.org/snaptoken/kilo/05.aTextEditor.html#save-to-disk | anglais | exercice | CC BY
+ressource: Rosetta Code, Write entire file | https://rosettacode.org/wiki/Write_entire_file | anglais | exemples | GNU FDL
+ressource: Rosetta Code, File input/output | https://rosettacode.org/wiki/File_input/output | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Append a record to the end of a text file | https://rosettacode.org/wiki/Append_a_record_to_the_end_of_a_text_file | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Write to .txt file? | https://stackoverflow.com/questions/11573974 | anglais | question | CC BY-SA
+ressource: Stack Overflow, fclose return value check | https://stackoverflow.com/questions/1954273 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Difference between r+ and w+ in fopen() | https://stackoverflow.com/questions/21113919 | anglais | question | CC BY-SA
+ressource: Stack Overflow, When should I use perror("...") and fprintf(stderr, "...")? | https://stackoverflow.com/questions/12102332 | anglais | question | CC BY-SA
+ressource: Manuel de la glibc, Simple Output by Characters or Lines | https://sourceware.org/glibc/manual/latest/html_node/Simple-Output.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Stream Buffering | https://sourceware.org/glibc/manual/latest/html_node/Stream-Buffering.html | anglais | référence | GNU FDL
+ressource: cppreference, fprintf | https://en.cppreference.com/c/io/fprintf | anglais | référence | CC BY-SA
+ressource: cppreference, fclose | https://en.cppreference.com/c/io/fclose | anglais | référence | CC BY-SA

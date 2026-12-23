@@ -1,0 +1,18 @@
+titre: Travailler sur une branche
+genre: liens
+
+ressource: OpenClassrooms, Appréhendez le système de branches | https://openclassrooms.com/fr/courses/7162856-gerez-du-code-avec-git-et-github/7475886-apprehendez-le-systeme-de-branches | français | cours | CC BY-SA
+ressource: Wikilivres, Gestion des branches | https://fr.wikibooks.org/wiki/Git/Branches | français | cours | CC BY-SA
+ressource: Git Magic, La magie des branches | https://crypto.stanford.edu/~blynn/gitmagic/intl/fr/ch04.html | français | cours | GPL
+ressource: Wikibooks, Branching | https://en.wikibooks.org/wiki/Git/Branching_%26_merging#Branching | anglais | cours | CC BY-SA
+ressource: Learn Git Branching, Séquence d'introduction, les branches | https://learngitbranching.js.org/?locale=fr_FR | français | exercice | MIT
+ressource: Git Katas, Basic branching | https://github.com/eficode-academy/git-katas/tree/master/basic-branching | anglais | exercice | MIT
+ressource: CodeRefinery, Branching and merging | https://coderefinery.github.io/git-intro/branches/ | anglais | exercice | CC BY
+ressource: tldr, git branch | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-branch.md | français | exemples | CC BY
+ressource: tldr, git switch | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-switch.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Git | https://learnxinyminutes.com/fr/git/ | français | exemples | CC BY-SA
+ressource: Git Flight Rules, Je veux lister toutes les branches | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#je-veux-lister-toutes-les-branches | français | question | CC BY-SA
+ressource: Wikipédia, Branche | https://fr.wikipedia.org/wiki/Branche_(gestion_de_configuration) | français | article | CC BY-SA
+ressource: Wikipedia, Branching (version control) | https://en.wikipedia.org/wiki/Branching_(version_control) | anglais | article | CC BY-SA
+ressource: Documentation de Git, git branch | https://git-scm.com/docs/git-branch/fr | français | référence | GPL
+ressource: Documentation de Git, git switch | https://git-scm.com/docs/git-switch/fr | français | référence | GPL

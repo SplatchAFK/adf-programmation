@@ -1,0 +1,16 @@
+id: c
+genre: cursus
+nom: Le langage C
+description: Les meilleurs liens libres pour apprendre le C, notion par notion.
+version: 0.1.0
+base: 0.1.0
+groupe: bases | Les bases
+groupe: types | Types et conversions
+groupe: conditions-et-boucles | Conditions et boucles
+groupe: fonctions | Fonctions
+groupe: tableaux | Tableaux
+groupe: chaines | Chaînes de caractères
+groupe: pointeurs | Pointeurs
+groupe: memoire | Mémoire
+groupe: structures-fichiers | Structures et fichiers
+groupe: tests-debogage | Tests et débogage

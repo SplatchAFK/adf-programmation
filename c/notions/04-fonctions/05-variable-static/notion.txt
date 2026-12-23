@@ -1,0 +1,13 @@
+titre: Les variables static dans une fonction
+genre: liens
+
+ressource: Zeste de Savoir, Variables globales et classes de stockage | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4296_les-fonctions/#4-14064_variables-globales-et-classes-de-stockage | français | cours | CC BY-SA
+ressource: Wikilivres, Classe static | https://fr.wikibooks.org/wiki/Programmation_C/Classe_de_stockage#Classe_'static' | français | cours | CC BY-SA
+ressource: Wikibooks, Variables, static | https://en.wikibooks.org/wiki/C_Programming/Variables#static | anglais | cours | CC BY-SA
+ressource: Learn C, Static | https://www.learn-c.org/en/Static | anglais | exercice | Apache 2.0
+ressource: Stack Overflow, What does "static" mean in C? | https://stackoverflow.com/questions/572547 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Recursion and static variables | https://stackoverflow.com/questions/45445745 | anglais | question | CC BY-SA
+ressource: Wikipédia, Variable statique | https://fr.wikipedia.org/wiki/Variable_statique | français | article | CC BY-SA
+ressource: Wikipedia, Static variable | https://en.wikipedia.org/wiki/Static_variable | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Static Local Variables | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Static-Local-Variables.html | anglais | référence | GNU FDL
+ressource: cppreference, Storage-class specifiers | https://en.cppreference.com/c/language/storage_duration | anglais | référence | CC BY-SA

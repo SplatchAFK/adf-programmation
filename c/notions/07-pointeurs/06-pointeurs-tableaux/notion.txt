@@ -1,0 +1,18 @@
+titre: Pointeurs et tableaux
+genre: liens
+
+ressource: Zeste de Savoir, La vérité sur les tableaux | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4281_les-tableaux/#2-la-verite-sur-les-tableaux | français | cours | CC BY-SA
+ressource: Wikiversité, Pointeurs et tableaux | https://fr.wikiversity.org/wiki/Langage_C/Pointeurs#Pointeurs_et_tableaux | français | cours | CC BY-SA
+ressource: Wikilivres, Conversion des noms de tableaux en pointeurs | https://fr.wikibooks.org/wiki/Programmation_C/Tableaux#Conversion_des_noms_de_tableaux_en_pointeurs | français | cours | CC BY-SA
+ressource: OpenClassrooms, Créez des variables de type tableaux | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7672506-creez-des-variables-de-type-tableaux | français | cours | CC BY-SA
+ressource: Wikibooks, Pointers and arrays | https://en.wikibooks.org/wiki/C_Programming/Pointers_and_arrays#Pointers_and_arrays | anglais | cours | CC BY-SA
+ressource: Learn C, Arrays and Pointers | https://www.learn-c.org/en/Arrays_and_Pointers | anglais | exercice | Apache 2.0
+ressource: Stack Overflow, Is an array name a pointer? | https://stackoverflow.com/questions/1641957 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Are arrays Pointers? | https://stackoverflow.com/questions/3959705 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What is array-to-pointer conversion aka. decay? | https://stackoverflow.com/questions/1461432 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Accessing array values via pointer arithmetic vs. subscripting in C | https://stackoverflow.com/questions/233148 | anglais | question | CC BY-SA
+ressource: Stack Overflow, C for loop through array with pointers | https://stackoverflow.com/questions/13434177 | anglais | question | CC BY-SA
+ressource: Manuel GNU du C, Pointers and Arrays | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Pointers-and-Arrays.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Pointer Arithmetic at Low-Level | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Low_002dLevel-Pointer-Arithmetic.html | anglais | référence | GNU FDL
+ressource: cppreference, Array declaration | https://en.cppreference.com/c/language/array | anglais | référence | CC BY-SA
+ressource: cppreference, Pointer declaration | https://en.cppreference.com/c/language/pointer | anglais | référence | CC BY-SA

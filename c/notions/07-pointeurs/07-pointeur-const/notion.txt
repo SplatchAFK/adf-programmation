@@ -1,0 +1,14 @@
+titre: Pointeur et const
+genre: liens
+
+ressource: Wikilivres, Qualificateur const | https://fr.wikibooks.org/wiki/Programmation_C/Classe_de_stockage#Qualificateur_'const' | français | cours | CC BY-SA
+ressource: Stack Overflow, What is the difference between const int*, const int * const, and int * const? | https://stackoverflow.com/questions/1143262 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What is the difference between char * const and const char *? | https://stackoverflow.com/questions/890535 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Difference between char* and const char*? | https://stackoverflow.com/questions/9834067 | anglais | question | CC BY-SA
+ressource: Stack Overflow, const int *p vs. int const *p - Is const after the type acceptable? | https://stackoverflow.com/questions/988069 | anglais | question | CC BY-SA
+ressource: Stack Overflow, 'const int' vs. 'int const' as function parameters in C++ and C | https://stackoverflow.com/questions/162480 | anglais | question | CC BY-SA
+ressource: Wikipedia, const | https://en.wikipedia.org/wiki/Const | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, const Variables and Fields | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/const.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Pointer Type Designators | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Pointer-Type-Designators.html | anglais | référence | GNU FDL
+ressource: cppreference, const type qualifier | https://en.cppreference.com/c/language/const | anglais | référence | CC BY-SA
+ressource: cppreference, Pointer declaration | https://en.cppreference.com/c/language/pointer | anglais | référence | CC BY-SA

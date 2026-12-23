@@ -1,0 +1,18 @@
+titre: Donner un tableau à une fonction
+genre: liens
+
+ressource: Wikilivres, Cas des paramètres de fonctions | https://fr.wikibooks.org/wiki/Programmation_C/Tableaux#Cas_des_param%C3%A8tres_de_fonctions | français | cours | CC BY-SA
+ressource: OpenClassrooms, Créez des variables de type tableaux | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7672506-creez-des-variables-de-type-tableaux | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Arrays and Functions | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/06%3A_Arrays_and_Lists/6.04:_Arrays_and_Functions | anglais | cours | CC BY-SA
+ressource: Programming Fundamentals, Math Statistics with Arrays | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/06%3A_Arrays_and_Lists/6.05:_Math_Statistics_with_Arrays | anglais | cours | CC BY-SA
+ressource: Learn C, Function arguments by reference | https://www.learn-c.org/en/Function_arguments_by_reference | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Sum and product of an array | https://rosettacode.org/wiki/Sum_and_product_of_an_array | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Greatest element of a list | https://rosettacode.org/wiki/Greatest_element_of_a_list | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Passing an array as an argument to a function in C | https://stackoverflow.com/questions/6567742 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Pass array to function | https://stackoverflow.com/questions/29984844 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Pointer to array as function parameter | https://stackoverflow.com/questions/9743829 | anglais | question | CC BY-SA
+ressource: Manuel GNU du C, Arrays as Parameters | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Arrays-as-Parameters.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Array Parameters Are Pointers | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Array-Params-are-Ptrs.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Passing Array Arguments | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Passing-Array-Args.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Calling the Array Example | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Array-Example-Call.html | anglais | référence | GNU FDL
+ressource: cppreference, Function declarations | https://en.cppreference.com/c/language/function_declaration | anglais | référence | CC BY-SA

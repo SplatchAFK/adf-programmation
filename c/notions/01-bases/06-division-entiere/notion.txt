@@ -1,0 +1,15 @@
+titre: La division entière et le reste
+genre: liens
+
+ressource: Zeste de Savoir, Les opérations mathématiques de base | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4535_les-operations-mathematiques/#1-13293_les-operations-mathematiques-de-base | français | cours | CC BY-SA
+ressource: OpenClassrooms, Faites des calculs avec des variables | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7669936-faites-des-calculs-avec-des-variables | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Integer Division and Modulus | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/02%3A_Data_and_Operators/2.16:_Integer_Division_and_Modulus | anglais | cours | CC BY-SA
+ressource: Wikibooks, Simple math | https://en.wikibooks.org/wiki/C_Programming/Simple_math#Multiplicative_and_additive_operators | anglais | cours | CC BY-SA
+ressource: Zeste de Savoir, Exercices sur les opérations | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4535_les-operations-mathematiques/#6-13298_exercices | français | exercice | CC BY-SA
+ressource: Rosetta Code, Arithmetic/Integer | https://rosettacode.org/wiki/Arithmetic/Integer | anglais | exemples | GNU FDL
+ressource: Stack Overflow, What is the behavior of integer division? | https://stackoverflow.com/questions/3602827 | anglais | question | CC BY-SA
+ressource: Wikipédia, Division euclidienne | https://fr.wikipedia.org/wiki/Division_euclidienne | français | article | CC BY-SA
+ressource: Wikipedia, Modulo | https://en.wikipedia.org/wiki/Modulo | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Division and Remainder | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Division-and-Remainder.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Integer Division | https://sourceware.org/glibc/manual/latest/html_node/Integer-Division.html | anglais | référence | GNU FDL
+ressource: cppreference, Arithmetic operators | https://en.cppreference.com/c/language/operator_arithmetic | anglais | référence | CC BY-SA

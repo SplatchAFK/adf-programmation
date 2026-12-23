@@ -1,0 +1,13 @@
+titre: Rendre une adresse locale : le piège
+genre: liens
+
+ressource: Zeste de Savoir, La notion d'objet | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4285_lallocation-dynamique/#1-14293_la-notion-dobjet | français | cours | CC BY-SA
+ressource: Stack Overflow, Return address of local variable in C | https://stackoverflow.com/questions/8743411 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Can a local variable's memory be accessed outside its scope? | https://stackoverflow.com/questions/6441218 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How to access a local variable from a different function using pointers? | https://stackoverflow.com/questions/4570366 | anglais | question | CC BY-SA
+ressource: Wikipédia, Dangling pointer | https://fr.wikipedia.org/wiki/Dangling_pointer | français | article | CC BY-SA
+ressource: Wikipedia, Dangling pointer | https://en.wikipedia.org/wiki/Dangling_pointer | anglais | article | CC BY-SA
+ressource: Wikipedia, Stack-based memory allocation | https://en.wikipedia.org/wiki/Stack-based_memory_allocation | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Dereferencing Null or Invalid Pointers | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Invalid-Dereference.html | anglais | référence | GNU FDL
+ressource: Manuel de GCC, Options to Request or Suppress Warnings, -Wreturn-local-addr | https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html | anglais | référence | GNU FDL
+ressource: cppreference, Lifetime | https://en.cppreference.com/c/language/lifetime | anglais | référence | CC BY-SA

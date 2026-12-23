@@ -1,0 +1,18 @@
+titre: Le pointeur nul
+genre: liens
+
+ressource: Zeste de Savoir, Déclaration et initialisation | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4277_les-pointeurs/#2-declaration-et-initialisation | français | cours | CC BY-SA
+ressource: OpenClassrooms, Créez et initialisez des pointeurs | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7672176-creez-et-initialisez-des-pointeurs | français | cours | CC BY-SA
+ressource: Rosetta Code, Null object | https://rosettacode.org/wiki/Null_object | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Checking for NULL pointer in C/C++ | https://stackoverflow.com/questions/3825668 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What is the difference between NULL, '\0' and 0? | https://stackoverflow.com/questions/1296843 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What exactly is meant by "dereferencing a NULL pointer"? | https://stackoverflow.com/questions/4007268 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Why is address zero used for the null pointer? | https://stackoverflow.com/questions/2759845 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What happens in OS when we dereference a NULL pointer in C? | https://stackoverflow.com/questions/12645647 | anglais | question | CC BY-SA
+ressource: Wikipédia, Erreur de segmentation | https://fr.wikipedia.org/wiki/Erreur_de_segmentation | français | article | CC BY-SA
+ressource: Wikipedia, Null pointer | https://en.wikipedia.org/wiki/Null_pointer | anglais | article | CC BY-SA
+ressource: Wikipedia, Segmentation fault | https://en.wikipedia.org/wiki/Segmentation_fault | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Null Pointers | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Null-Pointers.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Dereferencing Null or Invalid Pointers | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Invalid-Dereference.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Null Pointer Constant | https://sourceware.org/glibc/manual/latest/html_node/Null-Pointer-Constant.html | anglais | référence | GNU FDL
+ressource: cppreference, NULL | https://en.cppreference.com/c/types/NULL | anglais | référence | CC BY-SA

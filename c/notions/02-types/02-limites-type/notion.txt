@@ -1,0 +1,14 @@
+titre: Les limites d'un type
+genre: liens
+
+ressource: Zeste de Savoir, Les limites des types | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/notions-avancees/les-limites-des-types/#1-les-limites-des-types | français | cours | CC BY-SA
+ressource: Wikiversité, Capacité d'un type | https://fr.wikiversity.org/wiki/Langage_C/Variables#Capacit%C3%A9_d%E2%80%99un_type | français | cours | CC BY-SA
+ressource: Wikilivres, Types de base, entiers | https://fr.wikibooks.org/wiki/Programmation_C/Types_de_base#Entiers | français | cours | CC BY-SA
+ressource: Stack Overflow, How to portably find out min(INT_MAX, abs(INT_MIN))? | https://stackoverflow.com/questions/29808397 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Why do we define INT_MIN as -INT_MAX - 1? | https://stackoverflow.com/questions/26003893 | anglais | question | CC BY-SA
+ressource: Wikipédia, Limits.h | https://fr.wikipedia.org/wiki/Limits.h | français | article | CC BY-SA
+ressource: Wikipedia, C data types | https://en.wikipedia.org/wiki/C_data_types | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Maximum and Minimum Values | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Maximum-and-Minimum-Values.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Range of an Integer Type | https://sourceware.org/glibc/manual/latest/html_node/Range-of-Type.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Width of an Integer Type | https://sourceware.org/glibc/manual/latest/html_node/Width-of-Type.html | anglais | référence | GNU FDL
+ressource: cppreference, Numeric limits | https://en.cppreference.com/c/types/limits | anglais | référence | CC BY-SA

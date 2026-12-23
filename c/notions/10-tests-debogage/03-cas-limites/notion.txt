@@ -1,0 +1,15 @@
+titre: Choisir les cas limites
+genre: liens
+
+ressource: Zeste de Savoir, Les dépassements de capacité | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/notions-avancees/les-limites-des-types/#2-les-depassements-de-capacite | français | cours | CC BY-SA
+ressource: Stack Overflow, How do you spot or avoid committing off-by-one errors? | https://stackoverflow.com/questions/67271114 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How do I detect unsigned integer overflow? | https://stackoverflow.com/questions/199333 | anglais | question | CC BY-SA
+ressource: Zeste de Savoir, Mais pourquoi ça bug ? | https://zestedesavoir.com/articles/2263/mais-pourquoi-ca-bug/ | français | article | CC BY
+ressource: Wikipédia, Test (informatique) | https://fr.wikipedia.org/wiki/Test_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Erreur off-by-one | https://fr.wikipedia.org/wiki/Erreur_off-by-one | français | article | CC BY-SA
+ressource: Wikipedia, Boundary-value analysis | https://en.wikipedia.org/wiki/Boundary-value_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Equivalence partitioning | https://en.wikipedia.org/wiki/Equivalence_partitioning | anglais | article | CC BY-SA
+ressource: Wikipedia, Edge case | https://en.wikipedia.org/wiki/Edge_case | anglais | article | CC BY-SA
+ressource: Wikipedia, Off-by-one error | https://en.wikipedia.org/wiki/Off-by-one_error | anglais | article | CC BY-SA
+ressource: Wikipedia, Fuzzing | https://en.wikipedia.org/wiki/Fuzzing | anglais | article | CC BY-SA
+ressource: cppreference, Numeric limits | https://en.cppreference.com/c/types/limits | anglais | référence | CC BY-SA

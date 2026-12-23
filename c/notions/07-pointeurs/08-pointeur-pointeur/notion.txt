@@ -1,0 +1,15 @@
+titre: Le pointeur vers un pointeur
+genre: liens
+
+ressource: Wikilivres, Tableaux dynamiques à deux dimensions | https://fr.wikibooks.org/wiki/Programmation_C/Pointeurs#Tableaux_dynamiques_%C3%A0_deux_dimensions | français | cours | CC BY-SA
+ressource: Wikibooks, Examples of pointer constructs | https://en.wikibooks.org/wiki/C_Programming/Pointers_and_arrays#Examples_of_pointer_constructs | anglais | cours | CC BY-SA
+ressource: Stack Overflow, Why use double indirection? or Why use pointers to pointers? | https://stackoverflow.com/questions/5580761 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Pointer to pointer clarification | https://stackoverflow.com/questions/21604946 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Changing address contained by pointer using function | https://stackoverflow.com/questions/13431108 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What is the reason for using a double pointer when adding a node in a linked list? | https://stackoverflow.com/questions/7271647 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Is 2d array a double pointer? | https://stackoverflow.com/questions/7586702 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Pointer to Pointer with argv | https://stackoverflow.com/questions/7631282 | anglais | question | CC BY-SA
+ressource: Wikipedia, Pointer, multiple indirection | https://en.wikipedia.org/wiki/Pointer_(computer_programming)#Multiple_indirection | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Pointer-Variable Declarations | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Pointer-Declarations.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Command-line Parameters | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Command_002dLine-Parameters.html | anglais | référence | GNU FDL
+ressource: cppreference, Pointer declaration | https://en.cppreference.com/c/language/pointer | anglais | référence | CC BY-SA

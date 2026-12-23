@@ -1,0 +1,18 @@
+titre: Les variables
+genre: liens
+
+ressource: Zeste de Savoir, Qu'est-ce qu'une variable ? | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4286_les-variables/#1-12905_quest-ce-quune-variable | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Affecter une valeur à une variable | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4286_les-variables/#4-affecter-une-valeur-a-une-variable | français | cours | CC BY-SA
+ressource: OpenClassrooms, Déclarez des variables | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7669586-declarez-des-variables | français | cours | CC BY-SA
+ressource: Wikiversité, Variables | https://fr.wikiversity.org/wiki/Langage_C/Variables | français | cours | CC BY-SA
+ressource: Wikilivres, Déclarations de variables | https://fr.wikibooks.org/wiki/Programmation_C/Bases_du_langage#D%C3%A9clarations_de_variables | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Constants and Variables | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/02%3A_Data_and_Operators/2.01:_Constants_and_Variables | anglais | cours | CC BY-SA
+ressource: Programming Fundamentals, Assignment | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/02%3A_Data_and_Operators/2.14:_Assignment | anglais | cours | CC BY-SA
+ressource: Wikibooks, Variables | https://en.wikibooks.org/wiki/C_Programming/Variables | anglais | cours | CC BY-SA
+ressource: Learn C, Variables and Types | https://www.learn-c.org/en/Variables_and_Types | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Variables | https://rosettacode.org/wiki/Variables | anglais | exemples | GNU FDL
+ressource: Stack Overflow, What is the difference between a definition and a declaration? | https://stackoverflow.com/questions/1410563 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What happens to a declared, uninitialized variable in C? Does it have a value? | https://stackoverflow.com/questions/1597405 | anglais | question | CC BY-SA
+ressource: Wikipédia, Variable (informatique) | https://fr.wikipedia.org/wiki/Variable_(informatique) | français | article | CC BY-SA
+ressource: Manuel GNU du C, Variables | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Variables.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Assignment Expressions | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Assignment-Expressions.html | anglais | référence | GNU FDL

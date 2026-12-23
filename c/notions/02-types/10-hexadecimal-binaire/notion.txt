@@ -1,0 +1,17 @@
+titre: Écrire en hexadécimal et en binaire
+genre: liens
+
+ressource: Zeste de Savoir, Les représentations octale et hexadécimale | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4286_les-variables/#5-les-representations-octale-et-hexadecimale | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Manipulation des bits | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/notions-avancees/manipulation-des-bits/ | français | cours | CC BY-SA
+ressource: Rosetta Code, Literals/Integer | https://rosettacode.org/wiki/Literals/Integer | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Non-decimal radices/Output | https://rosettacode.org/wiki/Non-decimal_radices/Output | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Is there a printf converter to print in binary format? | https://stackoverflow.com/questions/111928 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How to print hex from uint32_t? | https://stackoverflow.com/questions/43028865 | anglais | question | CC BY-SA
+ressource: Wikipédia, Système hexadécimal | https://fr.wikipedia.org/wiki/Syst%C3%A8me_hexad%C3%A9cimal | français | article | CC BY-SA
+ressource: Wikipédia, Système binaire | https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire | français | article | CC BY-SA
+ressource: Wikipedia, Hexadecimal | https://en.wikipedia.org/wiki/Hexadecimal | anglais | article | CC BY-SA
+ressource: Wikipedia, Binary number | https://en.wikipedia.org/wiki/Binary_number | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Integer Constants | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Integer-Constants.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Integer Conversions | https://sourceware.org/glibc/manual/latest/html_node/Integer-Conversions.html | anglais | référence | GNU FDL
+ressource: cppreference, Integer constant | https://en.cppreference.com/c/language/integer_constant | anglais | référence | CC BY-SA
+ressource: cppreference, printf | https://en.cppreference.com/c/io/fprintf | anglais | référence | CC BY-SA

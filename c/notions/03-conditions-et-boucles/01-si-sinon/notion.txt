@@ -1,0 +1,21 @@
+titre: Si et sinon
+genre: liens
+
+ressource: Zeste de Savoir, La structure if | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4294_les-selections/#1-12882_la-structure-if | français | cours | CC BY-SA
+ressource: OpenClassrooms, Structurez votre code avec les conditions | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/14612-structurez-votre-code-avec-les-conditions | français | cours | CC BY-SA
+ressource: Wikiversité, Conditions | https://fr.wikiversity.org/wiki/Langage_C/Conditions | français | cours | CC BY-SA
+ressource: Wikilivres, Test if | https://fr.wikibooks.org/wiki/Programmation_C/Tests#Test_if | français | cours | CC BY-SA
+ressource: Programming Fundamentals, If Then Else | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/04%3A_Conditions/4.03:_If_Then_Else | anglais | cours | CC BY-SA
+ressource: Programming Fundamentals, Assignment vs Equality | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/04%3A_Conditions/4.06:_Assignment_vs_Equality | anglais | cours | CC BY-SA
+ressource: Wikibooks, Control, the if-else statement | https://en.wikibooks.org/wiki/C_Programming/Control#Conditionals | anglais | cours | CC BY-SA
+ressource: Programming Fundamentals, Practice: Conditions | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/04%3A_Conditions/4.17:_Practice-_Conditions | anglais | exercice | CC BY-SA
+ressource: Learn C, Conditions | https://www.learn-c.org/en/Conditions | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Conditional structures | https://rosettacode.org/wiki/Conditional_structures | anglais | exemples | GNU FDL
+ressource: Stack Overflow, What is the benefit of terminating if … else if constructs with an else clause? | https://stackoverflow.com/questions/35053371 | anglais | question | CC BY-SA
+ressource: Stack Overflow, "if" block without curly braces makes subsequent "else if" nested | https://stackoverflow.com/questions/11734604 | anglais | question | CC BY-SA
+ressource: Stack Overflow, To "if, if, if" or to "if, else if, else if, else" | https://stackoverflow.com/questions/7414890 | anglais | question | CC BY-SA
+ressource: Wikipédia, Instruction conditionnelle | https://fr.wikipedia.org/wiki/Instruction_conditionnelle_(programmation) | français | article | CC BY-SA
+ressource: Wikipedia, Conditional | https://en.wikipedia.org/wiki/Conditional_(computer_programming) | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, if Statement | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/if-Statement.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, if-else Statement | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/if_002delse-Statement.html | anglais | référence | GNU FDL
+ressource: cppreference, if statement | https://en.cppreference.com/c/language/if | anglais | référence | CC BY-SA

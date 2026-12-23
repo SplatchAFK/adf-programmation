@@ -1,0 +1,8 @@
+titre: Un de trop
+niveau: 2
+consigne: message.c compile sans erreur, mais son message est illisible. Deux fautes de logique s'y cachent.
+piece: moteur
+apres: c/defi-phrase
+notion: c/erreur-unite
+notion: c/tableau-parcourir
+empreinte: 461ff92f57fef0c1ab41431aadd30e598ef9a6689c8dd8cf90f004f464ad74e3

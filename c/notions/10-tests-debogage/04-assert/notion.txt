@@ -1,0 +1,16 @@
+titre: assert
+genre: liens
+
+ressource: Zeste de Savoir, Les assertions | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/5155_la-gestion-derreur-2/#3-14950_les-assertions | français | cours | CC BY-SA
+ressource: Rosetta Code, Assertions | https://rosettacode.org/wiki/Assertions | anglais | exemples | GNU FDL
+ressource: Stack Overflow, What is the "assert" function? | https://stackoverflow.com/questions/1571340 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Is assert evil? | https://stackoverflow.com/questions/1854302 | anglais | question | CC BY-SA
+ressource: Stack Overflow, How can I completely disable calls to assert()? | https://stackoverflow.com/questions/5354314 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Static assert in C | https://stackoverflow.com/questions/3385515 | anglais | question | CC BY-SA
+ressource: Stack Overflow, What does assert(0) mean? | https://stackoverflow.com/questions/34236653 | anglais | question | CC BY-SA
+ressource: Wikipédia, Assertion | https://fr.wikipedia.org/wiki/Assertion | français | article | CC BY-SA
+ressource: Wikipedia, Assertion | https://en.wikipedia.org/wiki/Assertion_(software_development) | anglais | article | CC BY-SA
+ressource: Wikipedia, assert.h | https://en.wikipedia.org/wiki/Assert.h | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Static Assertions | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Static-Assertions.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Explicitly Checking Internal Consistency | https://sourceware.org/glibc/manual/latest/html_node/Consistency-Checking.html | anglais | référence | GNU FDL
+ressource: cppreference, assert | https://en.cppreference.com/c/error/assert | anglais | référence | CC BY-SA

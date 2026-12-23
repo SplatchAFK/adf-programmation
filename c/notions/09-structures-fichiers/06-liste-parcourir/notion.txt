@@ -1,0 +1,14 @@
+titre: La liste chaînée : ajouter et parcourir
+genre: liens
+
+ressource: OpenClassrooms, Stockez les données avec les listes chaînées | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/19733-stockez-les-donnees-avec-les-listes-chainees | français | cours | CC BY-SA
+ressource: Wikibooks, Complex types, self-referencing structs | https://en.wikibooks.org/wiki/C_Programming/Complex_types#Self_Referencing_Structs | anglais | cours | CC BY-SA
+ressource: Learn C, Linked lists | https://www.learn-c.org/en/Linked_lists | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Singly-linked list, element definition | https://rosettacode.org/wiki/Singly-linked_list/Element_definition | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Singly-linked list, element insertion | https://rosettacode.org/wiki/Singly-linked_list/Element_insertion | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Singly-linked list, traversal | https://rosettacode.org/wiki/Singly-linked_list/Traversal | anglais | exemples | GNU FDL
+ressource: Stack Overflow, What is the reason for using a double pointer when adding a node in a linked list? | https://stackoverflow.com/questions/7271647 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Does standard c library provides linked list etc. data structures? | https://stackoverflow.com/questions/14001652 | anglais | question | CC BY-SA
+ressource: Wikipédia, Liste chaînée | https://fr.wikipedia.org/wiki/Liste_cha%C3%AEn%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Linked list | https://en.wikipedia.org/wiki/Linked_list | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Incomplete Types | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Incomplete-Types.html | anglais | référence | GNU FDL

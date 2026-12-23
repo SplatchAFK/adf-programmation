@@ -1,0 +1,9 @@
+titre: La clé qui se répète
+niveau: 3
+consigne: capte.txt est un message chiffré : chaque nombre est un signe combiné par ^ avec une clé de cinq nombres, qui recommence sans arrêt. Retrouve la clé grâce à ce que tu sais déjà du message.
+piece: radio
+apres: c/defi-decale
+apres: c/defi-coffre
+notion: c/boucle-for
+notion: c/tableau-parcourir
+empreinte: 39ec02dbed6483874397f4bc2fe628b2690860ce3cbdc0e1f2b604020b6c6e11

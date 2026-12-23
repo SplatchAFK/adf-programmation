@@ -1,0 +1,15 @@
+titre: Les constantes nommées
+genre: liens
+
+ressource: Wikilivres, Qualificateur const | https://fr.wikibooks.org/wiki/Programmation_C/Classe_de_stockage#Qualificateur_'const' | français | cours | CC BY-SA
+ressource: Wikilivres, Déclarations de constantes | https://fr.wikibooks.org/wiki/Programmation_C/Pr%C3%A9processeur#D%C3%A9clarations_de_constantes | français | cours | CC BY-SA
+ressource: OpenClassrooms, Utilisez les directives du préprocesseur | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7673041-utilisez-les-directives-du-preprocesseur | français | cours | CC BY-SA
+ressource: Wikiversité, Variables, le mot-clé const | https://fr.wikiversity.org/wiki/Langage_C/Variables#const | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Constants and Variables | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/02%3A_Data_and_Operators/2.01:_Constants_and_Variables | anglais | cours | CC BY-SA
+ressource: Wikibooks, Variables, constants | https://en.wikibooks.org/wiki/C_Programming/Variables#Constants | anglais | cours | CC BY-SA
+ressource: Stack Overflow, "static const" vs "#define" vs "enum" | https://stackoverflow.com/questions/1674032 | anglais | question | CC BY-SA
+ressource: Wikipédia, Nombre magique | https://fr.wikipedia.org/wiki/Nombre_magique_(programmation) | français | article | CC BY-SA
+ressource: Wikipedia, Magic number | https://en.wikipedia.org/wiki/Magic_number_(programming) | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, const | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/const.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Object-like Macros | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Object_002dlike-Macros.html | anglais | référence | GNU FDL
+ressource: cppreference, const type qualifier | https://en.cppreference.com/c/language/const | anglais | référence | CC BY-SA

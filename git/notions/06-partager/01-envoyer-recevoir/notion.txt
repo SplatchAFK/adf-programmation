@@ -1,0 +1,19 @@
+titre: Envoyer et recevoir (push et pull)
+genre: liens
+
+ressource: OpenClassrooms, Travaillez avec un dépôt distant | https://openclassrooms.com/fr/courses/7162856-gerez-du-code-avec-git-et-github/7165692-travaillez-avec-un-depot-distant | français | cours | CC BY-SA
+ressource: Wikilivres, Synchroniser le dépôt local avec le dépôt distant | https://fr.wikibooks.org/wiki/Git/Synchroniser_le_dépôt_local_avec_le_dépôt_distant | français | cours | CC BY-SA
+ressource: GitHub, Poussée de commits vers un dépôt distant | https://docs.github.com/fr/get-started/using-git/pushing-commits-to-a-remote-repository | français | cours | CC BY
+ressource: GitHub, Obtention de modifications à partir d'un dépôt distant | https://docs.github.com/fr/get-started/using-git/getting-changes-from-a-remote-repository | français | cours | CC BY
+ressource: Software Carpentry, Remotes in GitHub | https://swcarpentry.github.io/git-novice/07-github.html | anglais | cours | CC BY
+ressource: Software Carpentry, Collaborating | https://swcarpentry.github.io/git-novice/08-collab.html | anglais | cours | CC BY
+ressource: Library Carpentry, Sharing your work | https://librarycarpentry.github.io/lc-git/03-sharing.html | anglais | cours | CC BY
+ressource: Learn Git Branching, Les dépôts distants, onglet Distant | https://learngitbranching.js.org/?locale=fr_FR | français | exercice | MIT
+ressource: First Contributions, Premières contributions | https://github.com/firstcontributions/first-contributions/blob/main/docs/translations/README.fr.md | français | exercice | MIT
+ressource: tldr, git push | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-push.md | français | exemples | CC BY
+ressource: tldr, git pull | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-pull.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Git | https://learnxinyminutes.com/fr/git/ | français | exemples | CC BY-SA
+ressource: Git Flight Rules, J'ai essayé de pousser un commit modifié, mais j'ai eu une erreur | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#jai-essayé-de-pousser-un-commit-modifié-vers-le-dépôt-distant-mais-jai-eu-un-message-derreur | français | question | CC BY-SA
+ressource: Wikipedia, Distributed version control | https://en.wikipedia.org/wiki/Distributed_version_control | anglais | article | CC BY-SA
+ressource: Documentation de Git, git push | https://git-scm.com/docs/git-push/fr | français | référence | GPL
+ressource: Documentation de Git, git pull | https://git-scm.com/docs/git-pull/fr | français | référence | GPL

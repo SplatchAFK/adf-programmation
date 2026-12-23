@@ -1,0 +1,3 @@
+Pour construire la serrure : cc -std=c17 serrure.c -o serrure
+Puis présente-toi : ./serrure Nour
+La règle : ne change pas le programme. Tout se joue dans ce que tu écris après son nom.

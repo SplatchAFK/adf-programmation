@@ -1,0 +1,20 @@
+titre: Déclarer et appeler une fonction
+genre: liens
+
+ressource: Zeste de Savoir, Qu'est-ce qu'une fonction ? | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4296_les-fonctions/#1-12890_quest-ce-quune-fonction | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Définir et utiliser une fonction | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1042_les-bases-du-langage-c/4296_les-fonctions/#2-12891_definir-et-utiliser-une-fonction | français | cours | CC BY-SA
+ressource: OpenClassrooms, Découpez votre programme en fonctions | https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/14997-decoupez-votre-programme-en-fonctions | français | cours | CC BY-SA
+ressource: Wikiversité, Fonctions | https://fr.wikiversity.org/wiki/Langage_C/Fonctions | français | cours | CC BY-SA
+ressource: Wikilivres, Fonctions, définition | https://fr.wikibooks.org/wiki/Programmation_C/Fonctions_et_proc%C3%A9dures#D%C3%A9finition | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Function Examples | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/03%3A_Functions/3.03:_Function_Examples | anglais | cours | CC BY-SA
+ressource: Programming Fundamentals, Void Data Type | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/03%3A_Functions/3.07:_Void_Data_Type | anglais | cours | CC BY-SA
+ressource: Wikibooks, Writing functions in C | https://en.wikibooks.org/wiki/C_Programming/Procedures_and_functions#Writing_functions_in_C | anglais | cours | CC BY-SA
+ressource: Learn C, Functions | https://www.learn-c.org/en/Functions | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Function definition | https://rosettacode.org/wiki/Function_definition | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Call a function | https://rosettacode.org/wiki/Call_a_function | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Returning from a void function | https://stackoverflow.com/questions/9003283 | anglais | question | CC BY-SA
+ressource: Wikipédia, Fonction (informatique) | https://fr.wikipedia.org/wiki/Fonction_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Function | https://en.wikipedia.org/wiki/Function_(computer_programming) | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Function Definitions | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Definitions.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Function Calls | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Calls.html | anglais | référence | GNU FDL
+ressource: cppreference, Function definitions | https://en.cppreference.com/c/language/function_definition | anglais | référence | CC BY-SA

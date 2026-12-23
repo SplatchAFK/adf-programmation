@@ -1,0 +1,19 @@
+titre: Les nombres à virgule et leur précision
+genre: liens
+
+ressource: Zeste de Savoir, La représentation des flottants | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/notions-avancees/la-representation-des-types/#2-la-representation-des-flottants | français | cours | CC BY-SA
+ressource: Wikilivres, Types de base, réels | https://fr.wikibooks.org/wiki/Programmation_C/Types_de_base#R%C3%A9els | français | cours | CC BY-SA
+ressource: Programming Fundamentals, Floating-Point Data Type | https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/02%3A_Data_and_Operators/2.09:_Floating-Point_Data_Type | anglais | cours | CC BY-SA
+ressource: The Floating-Point Guide, Basic Answers | https://floating-point-gui.de/basic/ | anglais | cours | CC BY
+ressource: The Floating-Point Guide, Rounding Errors | https://floating-point-gui.de/errors/rounding/ | anglais | cours | CC BY
+ressource: The Floating-Point Guide, Comparison | https://floating-point-gui.de/errors/comparison/ | anglais | cours | CC BY
+ressource: The Floating-Point Guide, Floating Point Numbers | https://floating-point-gui.de/formats/fp/ | anglais | cours | CC BY
+ressource: Rosetta Code, Extreme floating point values | https://rosettacode.org/wiki/Extreme_floating_point_values | anglais | exemples | GNU FDL
+ressource: Stack Overflow, Is floating-point math broken? | https://stackoverflow.com/questions/588004 | anglais | question | CC BY-SA
+ressource: Wikipédia, Virgule flottante | https://fr.wikipedia.org/wiki/Virgule_flottante | français | article | CC BY-SA
+ressource: Wikipédia, IEEE 754 | https://fr.wikipedia.org/wiki/IEEE_754 | français | article | CC BY-SA
+ressource: Wikipedia, Double-precision floating-point format | https://en.wikipedia.org/wiki/Double-precision_floating-point_format | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Floating Point in Depth | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Floating-Point-in-Depth.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Rounding | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Rounding.html | anglais | référence | GNU FDL
+ressource: Manuel de la glibc, Rounding Functions | https://sourceware.org/glibc/manual/latest/html_node/Rounding-Functions.html | anglais | référence | GNU FDL
+ressource: cppreference, round | https://en.cppreference.com/c/numeric/math/round | anglais | référence | CC BY-SA

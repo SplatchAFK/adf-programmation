@@ -1,0 +1,16 @@
+titre: Le comportement indéfini
+genre: liens
+
+ressource: Zeste de Savoir, Gérer les dépassements entiers | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/notions-avancees/les-limites-des-types/#3-gerer-les-depassements-entiers | français | cours | CC BY-SA
+ressource: Stack Overflow, Why are these constructs using pre and post-increment undefined behavior? | https://stackoverflow.com/questions/949433 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Does "Undefined Behavior" really permit *anything* to happen? | https://stackoverflow.com/questions/32132574 | anglais | question | CC BY-SA
+ressource: Stack Overflow, When is using an uninitialized variable undefined behavior? | https://stackoverflow.com/questions/11962457 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Why is unsigned integer overflow defined behavior but signed integer overflow isn't? | https://stackoverflow.com/questions/18195715 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Can code that will never be executed invoke undefined behavior? | https://stackoverflow.com/questions/18385020 | anglais | question | CC BY-SA
+ressource: Wikipedia, Undefined behavior | https://en.wikipedia.org/wiki/Undefined_behavior | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Signed Overflow | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Signed-Overflow.html | anglais | référence | GNU FDL
+ressource: Manuel GNU du C, Sequence Points | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Sequence-Points.html | anglais | référence | GNU FDL
+ressource: Documentation de Clang, UndefinedBehaviorSanitizer | https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html | anglais | référence | Apache 2.0
+ressource: cppreference, Undefined behavior | https://en.cppreference.com/c/language/behavior | anglais | référence | CC BY-SA
+ressource: cppreference, Order of evaluation | https://en.cppreference.com/c/language/eval_order | anglais | référence | CC BY-SA
+ressource: Compiler Explorer | https://godbolt.org/ | anglais | outil | BSD

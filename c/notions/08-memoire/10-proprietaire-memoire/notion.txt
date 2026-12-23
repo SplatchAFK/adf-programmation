@@ -1,0 +1,15 @@
+titre: À qui appartient cette mémoire ?
+genre: liens
+
+ressource: Zeste de Savoir, Gestion de ressources | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/5155_la-gestion-derreur-2/#1-14874_gestion-de-ressources | français | cours | CC BY-SA
+ressource: Wikilivres, Problèmes et erreurs classiques | https://fr.wikibooks.org/wiki/Programmation_C/Gestion_de_la_m%C3%A9moire#Probl%C3%A8mes_et_erreurs_classiques | français | cours | CC BY-SA
+ressource: James Routley, Écrire une table de hachage en C | https://github.com/jamesroutley/write-a-hash-table/blob/master/.translations/fr/README.md | français | cours | MIT
+ressource: Wikibooks, Write constructor/destructor functions | https://en.wikibooks.org/wiki/C_Programming/Memory_management#Write_constructor/destructor_functions | anglais | cours | CC BY-SA
+ressource: Wikibooks, free with recursive data structures | https://en.wikibooks.org/wiki/C_Programming/Memory_management#free_with_recursive_data_structures | anglais | cours | CC BY-SA
+ressource: Stack Overflow, Understanding memory ownership models in C | https://stackoverflow.com/questions/60046802 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Setting variable to NULL after free | https://stackoverflow.com/questions/1025589 | anglais | question | CC BY-SA
+ressource: Wikipédia, Ramasse-miettes (informatique) | https://fr.wikipedia.org/wiki/Ramasse-miettes_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Memory management | https://en.wikipedia.org/wiki/Memory_management | anglais | article | CC BY-SA
+ressource: Wikipedia, Resource leak | https://en.wikipedia.org/wiki/Resource_leak | anglais | article | CC BY-SA
+ressource: Wikipedia, Memory safety | https://en.wikipedia.org/wiki/Memory_safety | anglais | article | CC BY-SA
+ressource: Wikipedia, Opaque pointer | https://en.wikipedia.org/wiki/Opaque_pointer | anglais | article | CC BY-SA

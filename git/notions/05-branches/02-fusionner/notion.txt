@@ -1,0 +1,13 @@
+titre: Fusionner deux branches
+genre: liens
+
+ressource: Wikilivres, Fusionner la branche dans master | https://fr.wikibooks.org/wiki/Git/Branches#Fusionner_la_branche_dans_master_(merge) | français | cours | CC BY-SA
+ressource: Wikibooks, Merging | https://en.wikibooks.org/wiki/Git/Branching_%26_merging#Merging | anglais | cours | CC BY-SA
+ressource: Learn Git Branching, Séquence d'introduction, les fusions | https://learngitbranching.js.org/?locale=fr_FR | français | exercice | MIT
+ressource: Git Katas, Fast-forward merge | https://github.com/eficode-academy/git-katas/tree/master/ff-merge | anglais | exercice | MIT
+ressource: Git Katas, 3-way merge | https://github.com/eficode-academy/git-katas/tree/master/3-way-merge | anglais | exercice | MIT
+ressource: CodeRefinery, Merging changes and contributing to the project | https://coderefinery.github.io/git-intro/merging/ | anglais | exercice | CC BY
+ressource: tldr, git merge | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-merge.md | français | exemples | CC BY
+ressource: Git Flight Rules, J'ai besoin d'annuler la fusion | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#jai-besoin-dannuler-la-fusion | français | question | CC BY-SA
+ressource: Wikipedia, Merge (version control) | https://en.wikipedia.org/wiki/Merge_(version_control) | anglais | article | CC BY-SA
+ressource: Documentation de Git, git merge | https://git-scm.com/docs/git-merge/fr | français | référence | GPL

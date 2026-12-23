@@ -1,0 +1,16 @@
+titre: Lire un message d'erreur
+genre: liens
+
+ressource: Zeste de Savoir, Erreur lors de la compilation | https://zestedesavoir.com/tutoriels/755/le-langage-c-1/premiers-pas/la-compilation/#2-erreur-lors-de-la-compilation | français | cours | CC BY-SA
+ressource: Wikilivres, Bases du langage, compilation | https://fr.wikibooks.org/wiki/Programmation_C/Bases_du_langage#Compilation | français | cours | CC BY-SA
+ressource: Wikilivres, Bases du langage, éléments de syntaxe | https://fr.wikibooks.org/wiki/Programmation_C/Bases_du_langage#%C3%89l%C3%A9ments_de_syntaxe | français | cours | CC BY-SA
+ressource: Wikibooks, Basics of compilation, syntax checking | https://en.wikibooks.org/wiki/C_Programming/Basics_of_compilation#Syntax_checking | anglais | cours | CC BY-SA
+ressource: Stack Overflow, C error: undefined reference to function, but it IS defined | https://stackoverflow.com/questions/5559250 | anglais | question | CC BY-SA
+ressource: Stack Overflow, C linking error: undefined reference to 'main' | https://stackoverflow.com/questions/15905119 | anglais | question | CC BY-SA
+ressource: Stack Overflow, Message "warning: implicit declaration of function" | https://stackoverflow.com/questions/8440816 | anglais | question | CC BY-SA
+ressource: Wikipédia, Compilateur | https://fr.wikipedia.org/wiki/Compilateur | français | article | CC BY-SA
+ressource: Wikipedia, Compilation error | https://en.wikipedia.org/wiki/Compilation_error | anglais | article | CC BY-SA
+ressource: Manuel GNU du C, Compilation | https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Compilation.html | anglais | référence | GNU FDL
+ressource: Manuel de GCC, Options to Request or Suppress Warnings | https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html | anglais | référence | GNU FDL
+ressource: Manuel de GCC, Options to Control Diagnostic Messages Formatting | https://gcc.gnu.org/onlinedocs/gcc/Diagnostic-Message-Formatting-Options.html | anglais | référence | GNU FDL
+ressource: Compiler Explorer | https://godbolt.org/ | anglais | outil | BSD

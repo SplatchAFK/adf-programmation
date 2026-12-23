@@ -1,0 +1,15 @@
+titre: Lire l'historique (log)
+genre: liens
+
+ressource: Wikilivres, Visualiser le contenu de votre dépôt local | https://fr.wikibooks.org/wiki/Git/Visualiser_le_contenu_de_votre_dépôt_local | français | cours | CC BY-SA
+ressource: Wikilivres, Recherche dans l'historique | https://fr.wikibooks.org/wiki/Git/Premiers_pas#Recherche_dans_l'historique | français | cours | CC BY-SA
+ressource: Git Magic, Leçons d'histoire | https://crypto.stanford.edu/~blynn/gitmagic/intl/fr/ch05.html | français | cours | GPL
+ressource: Software Carpentry, Exploring History | https://swcarpentry.github.io/git-novice/05-history.html | anglais | cours | CC BY
+ressource: CodeRefinery, Inspecting history | https://coderefinery.github.io/git-intro/archaeology/ | anglais | exercice | CC BY
+ressource: Git Katas, Investigation | https://github.com/eficode-academy/git-katas/tree/master/investigation | anglais | exercice | MIT
+ressource: tldr, git log | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-log.md | français | exemples | CC BY
+ressource: tldr, git show | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-show.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Git | https://learnxinyminutes.com/fr/git/ | français | exemples | CC BY-SA
+ressource: Git Flight Rules, Je veux rechercher une chaîne de caractères dans un commit | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#je-veux-rechercher-une-chaîne-de-caractères-dans-un-commit | français | question | CC BY-SA
+ressource: Wikipedia, Commit (version control) | https://en.wikipedia.org/wiki/Commit_(version_control) | anglais | article | CC BY-SA
+ressource: Documentation de Git, git log | https://git-scm.com/docs/git-log/fr | français | référence | GPL
