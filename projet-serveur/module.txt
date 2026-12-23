@@ -1,0 +1,6 @@
+id: projet-serveur
+genre: projet
+nom: Refais un serveur web
+description: Un navigateur demande une page, ton programme répond. Écris ce qui se cache derrière chaque site.
+version: 0.1.0
+base: 0.1.0

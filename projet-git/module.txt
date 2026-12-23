@@ -1,0 +1,6 @@
+id: projet-git
+genre: projet
+nom: Refais Git
+description: Ton propre gestionnaire de versions : enregistrer, revenir en arrière, créer des branches et les fusionner.
+version: 0.1.0
+base: 0.1.0

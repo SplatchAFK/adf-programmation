@@ -1,0 +1,16 @@
+langages: tous
+variante: accueil index.html accueil.html maison.html debut.html
+variante: renvoi 301 302 307 308
+variante: absent perdu introuvable rien-ici page-inconnue
+variante: serveur phare comete boussole lanterne
+notion: reseau/http
+notion: reseau/page-web
+notion: failles-web/lire-requete
+notion: failles-web/fichiers
+notion: reseau/ports-tcp-udp
+notion: reseau/diagnostiquer
+ailleurs: 500 Lines or Less, A Simple Web Server | https://aosabook.org/en/500L/a-simple-web-server.html | anglais
+ailleurs: Ruslan's Blog, Let's Build A Web Server | https://ruslanspivak.com/lsbaws-part1/ | anglais
+ailleurs: Defn, Web application from scratch | https://defn.io/2018/02/25/web-app-from-scratch-01/ | anglais
+ailleurs: Build Your Own Web Server, en JavaScript | https://build-your-own.org/webserver/ | anglais
+ailleurs: Build your own x, la grande liste | https://github.com/codecrafters-io/build-your-own-x | anglais

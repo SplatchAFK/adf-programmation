@@ -1,0 +1,6 @@
+id: projet-terminal
+genre: projet
+nom: Refais un terminal
+description: Un petit terminal avec ses dossiers et ses fichiers, qui vivent entièrement dans la mémoire de ton programme.
+version: 0.1.0
+base: 0.1.0

@@ -1,0 +1,16 @@
+langages: tous
+variante: guillemet " ' `
+variante: erreur erreur oups refus panne
+variante: marque / + = *
+variante: maison /maison /atelier /bureau /cabane
+notion: shell/ou-suis-je
+notion: shell/changer-de-dossier
+notion: shell/noms-avec-espaces
+notion: shell/vers-un-fichier
+notion: algorithmes/arbres
+notion: algorithmes/recursivite
+ailleurs: Stephen Brennan, Write a Shell in C | https://brennan.io/2015/01/16/write-a-shell-in-c/ | anglais
+ailleurs: Indradhanush Gupta, Writing a Unix Shell | https://igupta.in/blog/writing-a-unix-shell-part-1/ | anglais
+ailleurs: Josh McGuigan, Build Your Own Shell using Rust | https://www.joshmcguigan.com/blog/build-your-own-shell-rust/ | anglais
+ailleurs: tokenrove, Build your own shell | https://github.com/tokenrove/build-your-own-shell | anglais
+ailleurs: Build your own x, la grande liste | https://github.com/codecrafters-io/build-your-own-x | anglais

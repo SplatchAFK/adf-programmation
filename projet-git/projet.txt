@@ -1,0 +1,15 @@
+langages: tous
+variante: branche main tronc racine base
+variante: facteur 31 33 37 41
+variante: depart 7 17 101 5381
+notion: git/pourquoi-git
+notion: git/enregistrer-etape
+notion: git/creer-branche
+notion: git/fusionner
+notion: git/conflit
+notion: algorithmes/graphes
+ailleurs: Thibault Polge, Write yourself a Git! | https://wyag.thb.lt/ | anglais
+ailleurs: Nikita Leshenko, ugit, Git Internals | https://www.leshenko.net/p/ugit/ | anglais
+ailleurs: Ben Hoyt, pygit | https://benhoyt.com/writings/pygit/ | anglais
+ailleurs: thoughtbot, Rebuilding Git in Ruby | https://thoughtbot.com/blog/rebuilding-git-in-ruby | anglais
+ailleurs: Build your own x, la grande liste | https://github.com/codecrafters-io/build-your-own-x | anglais
