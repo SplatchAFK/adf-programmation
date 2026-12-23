@@ -4,6 +4,7 @@ enum { MAX_NUMEROS = 1000, MAX_LIGNES = 1500, MAX_BRUT = 1100, MAX_CLAIR = 4000 
 
 typedef struct {
 	const char *famille;
+	const char *anglais;
 	int paquets[2];
 	int trous[2];
 	int abimes[2];
@@ -170,7 +171,7 @@ static void emission(const Recette *r)
 		abimer(ligne, hasard(0, dernier < 0 ? 9 : dernier + 2));
 		poser(hasard(0, nb_lignes), -1, ligne);
 	}
-	ecrire_cas(r->famille, dernier, nb_lignes && *lignes[nb_lignes - 1].texte && !hasard(0, 4));
+	ecrire_cas(dire(r->famille, r->anglais), dernier, nb_lignes && *lignes[nb_lignes - 1].texte && !hasard(0, 4));
 }
 
 static void exemples(void)
@@ -179,8 +180,8 @@ static void exemples(void)
 	char ligne[MAX_BRUT + 64];
 	const char *s = variante("separateur");
 	const char *fin = " ici le phare";
-	const Recette melange = {"exemple", {4, 6}, {1, 1}, {1, 2}, {1, 1}, {4, 14}, 15, 0};
-	const Recette muet = {"exemple", {0, 0}, {0, 0}, {3, 3}, {0, 0}, {4, 14}, 0, 0};
+	const Recette melange = {"exemple", "exemple", {4, 6}, {1, 1}, {1, 2}, {1, 1}, {4, 14}, 15, 0};
+	const Recette muet = {"exemple", "exemple", {0, 0}, {0, 0}, {3, 3}, {0, 0}, {4, 14}, 0, 0};
 	ecrire_paquet(ligne, 2, fin);
 	poser(0, 2, ligne);
 	sprintf(brut, "tu m'entends");
@@ -199,16 +200,16 @@ static void exemples(void)
 int main(int nombre, char **mots)
 {
 	static const Recette recettes[] = {
-		{"un seul paquet", {1, 1}, {0, 0}, {0, 0}, {0, 0}, {1, 40}, 0, 1},
-		{"dans le désordre", {2, 30}, {0, 0}, {0, 0}, {0, 0}, {1, 30}, 0, 0},
-		{"des répétitions", {1, 8}, {0, 0}, {0, 0}, {0, 0}, {3, 40}, 45, 1},
-		{"des paquets abîmés", {1, 12}, {0, 0}, {1, 10}, {0, 0}, {1, 30}, 0, 1},
-		{"des doublons", {1, 12}, {0, 0}, {0, 0}, {1, 8}, {1, 30}, 0, 0},
-		{"des trous", {1, 12}, {1, 6}, {0, 0}, {0, 0}, {1, 30}, 0, 0},
-		{"des contenus vides", {2, 12}, {0, 2}, {0, 0}, {0, 0}, {0, 2}, 0, 0},
-		{"rien de valable", {0, 0}, {0, 0}, {0, 8}, {0, 0}, {1, 20}, 0, 0},
-		{"des lignes longues", {1, 3}, {0, 1}, {0, 1}, {0, 1}, {300, 1000}, 2, 0},
-		{"tout mélangé", {5, 200}, {1, 20}, {1, 30}, {1, 20}, {0, 25}, 10, 0}
+		{"un seul paquet", "a single packet", {1, 1}, {0, 0}, {0, 0}, {0, 0}, {1, 40}, 0, 1},
+		{"dans le désordre", "out of order", {2, 30}, {0, 0}, {0, 0}, {0, 0}, {1, 30}, 0, 0},
+		{"des répétitions", "repetitions", {1, 8}, {0, 0}, {0, 0}, {0, 0}, {3, 40}, 45, 1},
+		{"des paquets abîmés", "damaged packets", {1, 12}, {0, 0}, {1, 10}, {0, 0}, {1, 30}, 0, 1},
+		{"des doublons", "duplicates", {1, 12}, {0, 0}, {0, 0}, {1, 8}, {1, 30}, 0, 0},
+		{"des trous", "gaps", {1, 12}, {1, 6}, {0, 0}, {0, 0}, {1, 30}, 0, 0},
+		{"des contenus vides", "empty contents", {2, 12}, {0, 2}, {0, 0}, {0, 0}, {0, 2}, 0, 0},
+		{"rien de valable", "nothing valid", {0, 0}, {0, 0}, {0, 8}, {0, 0}, {1, 20}, 0, 0},
+		{"des lignes longues", "long lines", {1, 3}, {0, 1}, {0, 1}, {0, 1}, {300, 1000}, 2, 0},
+		{"tout mélangé", "everything mixed", {5, 200}, {1, 20}, {1, 30}, {1, 20}, {0, 25}, 10, 0}
 	};
 	if (!commencer(nombre, mots))
 		exemples();

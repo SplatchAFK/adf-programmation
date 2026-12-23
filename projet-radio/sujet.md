@@ -35,7 +35,7 @@ La bonne somme : additionne le code de chaque caractère du contenu, tel que tu 
 4. Si un numéro manque avant le dernier paquet valable, écris {{trou}} à sa place.
 5. Affiche tout à la suite, puis un retour à la ligne.
 
-Si aucun paquet n'est valable, affiche silence et termine avec le code 1. Dans tous les autres cas, le code est 0.
+Si aucun paquet n'est valable, affiche le mot silence et termine avec le code 1. Dans tous les autres cas, le code est 0.
 
 # Les règles
 
