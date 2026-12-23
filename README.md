@@ -15,3 +15,9 @@ Une famille de modules de l'Atlas des fous : les langages et les outils pour éc
 | `projet-terminal` | Refais un terminal, un projet à coder |
 
 Les sources et les licences sont écrites dans le `README.md` et le `PROVENANCE.md` de chaque module.
+
+## Licence
+
+Copyright (C) 2026 Splatch. Ce dépôt est sous licence GNU GPL, version 3 : voir `LICENSE`.
+
+Les pages vers lesquelles mènent les liens ne sont pas à nous. Chacune garde sa licence.
