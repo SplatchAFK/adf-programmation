@@ -1,0 +1,10 @@
+titre: Savoir si c'est rapide ou lent
+genre: liens
+
+ressource: Zeste de Savoir, Les grenouilles partent en vacances | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/399_presentation-de-la-notion-de-complexite-algorithmique/2019_les-grenouilles-partent-en-vacances/ | français | cours | CC BY-SA
+ressource: Zeste de Savoir, La notion de complexité | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/399_presentation-de-la-notion-de-complexite-algorithmique/2020_la-notion-de-complexite/ | français | cours | CC BY-SA
+ressource: Zeste de Savoir, Un peu de pratique | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/399_presentation-de-la-notion-de-complexite-algorithmique/2021_un-peu-de-pratique/ | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, Notations Asymptotiques | https://learnxinyminutes.com/fr/asymptotic-notation/ | français | cours | CC BY-SA
+ressource: Wikipédia, Analyse de la complexité des algorithmes | https://fr.wikipedia.org/wiki/Analyse_de_la_complexit%C3%A9_des_algorithmes | français | article | CC BY-SA
+ressource: Wikipédia, Comparaison asymptotique | https://fr.wikipedia.org/wiki/Comparaison_asymptotique | français | article | CC BY-SA
+ressource: Wikipedia, Big O notation | https://en.wikipedia.org/wiki/Big_O_notation | anglais | article | CC BY-SA

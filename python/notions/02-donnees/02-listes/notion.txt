@@ -1,0 +1,12 @@
+titre: Ranger des valeurs dans une liste
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Listes | https://python.sdv.u-pariscite.fr/04_listes/ | français | cours | CC BY-SA
+ressource: Cours de Python, université Paris Cité, Plus sur les listes | https://python.sdv.u-pariscite.fr/12_plus_sur_les_listes/ | français | cours | CC BY-SA
+ressource: Wikilivres, Listes | https://fr.wikibooks.org/wiki/Programmation_Python/Listes | français | cours | CC BY-SA
+ressource: Software Carpentry, Storing Multiple Values in Lists | https://swcarpentry.github.io/python-novice-inflammation/04-lists.html | anglais | cours | CC BY
+ressource: Learn Python, Listes | https://www.learnpython.org/fr/Lists | français | exercice | Apache 2.0
+ressource: Learn Python, Compréhensions de listes | https://www.learnpython.org/fr/List_Comprehensions | français | exercice | Apache 2.0
+ressource: Exercism, Meilleurs scores | https://exercism.org/fr/tracks/python/exercises/high-scores | français | exercice | MIT
+ressource: Rosetta Code, Sort an integer array, Python | https://rosettacode.org/wiki/Sort_an_integer_array#Python | anglais | exemples | GNU FDL
+ressource: Documentation de Python, Compléments sur les listes | https://docs.python.org/fr/3.11/tutorial/datastructures.html#more-on-lists | français | référence | PSF

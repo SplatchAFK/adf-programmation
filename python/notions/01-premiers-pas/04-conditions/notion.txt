@@ -1,0 +1,11 @@
+titre: Choisir avec une condition
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Tests | https://python.sdv.u-pariscite.fr/06_tests/ | français | cours | CC BY-SA
+ressource: Wikilivres, Structures de contrôle | https://fr.wikibooks.org/wiki/Programmation_Python/Structures_de_contr%C3%B4le | français | cours | CC BY-SA
+ressource: A Byte of Python, Control flow | https://python.swaroopch.com/control_flow.html | anglais | cours | CC BY-SA
+ressource: Software Carpentry, Making Choices | https://swcarpentry.github.io/python-novice-inflammation/07-cond.html | anglais | cours | CC BY
+ressource: Learn Python, Conditions | https://www.learnpython.org/fr/Conditions | français | exercice | Apache 2.0
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/python/exercises/leap | français | exercice | MIT
+ressource: Rosetta Code, Conditional structures, Python | https://rosettacode.org/wiki/Conditional_structures#Python | anglais | exemples | GNU FDL
+ressource: Documentation de Python, L'instruction if | https://docs.python.org/fr/3.11/tutorial/controlflow.html#if-statements | français | référence | PSF

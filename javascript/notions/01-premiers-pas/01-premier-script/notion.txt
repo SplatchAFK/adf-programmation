@@ -1,0 +1,11 @@
+titre: Brancher un script sur une page
+genre: liens
+
+ressource: Wikilivres, Programmer en deux minutes | https://fr.wikibooks.org/wiki/Programmation_JavaScript/Programmer_en_deux_minutes | français | cours | CC BY-SA
+ressource: MDN, Qu'est-ce que le JavaScript ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/What_is_JavaScript | français | cours | CC BY-SA
+ressource: MDN, Notre premier code JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/A_first_splash | français | cours | CC BY-SA
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Programmation_JavaScript/Introduction | français | cours | CC BY-SA
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/javascript/exercises/hello-world | français | exercice | MIT
+ressource: Learn JavaScript, Hello, World! | https://www.learn-js.org/en/Hello%2C_World%21 | anglais | exercice | Apache 2.0
+ressource: Learn X in Y minutes, JavaScript | https://learnxinyminutes.com/fr/javascript/ | français | exemples | CC BY-SA
+ressource: Wikipédia, JavaScript | https://fr.wikipedia.org/wiki/JavaScript | français | article | CC BY-SA

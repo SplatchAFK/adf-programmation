@@ -1,0 +1,12 @@
+titre: Afficher et découper du texte
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Affichage | https://python.sdv.u-pariscite.fr/03_affichage/ | français | cours | CC BY-SA
+ressource: Cours de Python, université Paris Cité, Plus sur les chaînes de caractères | https://python.sdv.u-pariscite.fr/11_plus_sur_les_chaines_de_caracteres/ | français | cours | CC BY-SA
+ressource: Wikilivres, Chaines de caractères | https://fr.wikibooks.org/wiki/Programmation_Python/Chaines_de_caract%C3%A8res | français | cours | CC BY-SA
+ressource: Learn Python, Mise en forme de chaînes | https://www.learnpython.org/fr/String_Formatting | français | exercice | Apache 2.0
+ressource: Learn Python, Opérations de Base sur les Chaînes de Caractères | https://www.learnpython.org/fr/Basic_String_Operations | français | exercice | Apache 2.0
+ressource: Exercism, Two Fer | https://exercism.org/fr/tracks/python/exercises/two-fer | français | exercice | MIT
+ressource: Rosetta Code, String interpolation (included), Python | https://rosettacode.org/wiki/String_interpolation_(included)#Python | anglais | exemples | GNU FDL
+ressource: Documentation de Python, Text | https://docs.python.org/fr/3.11/tutorial/introduction.html#text | français | référence | PSF
+ressource: Documentation de Python, Les chaines de caractères formatées (f-strings) | https://docs.python.org/fr/3.11/tutorial/inputoutput.html#formatted-string-literals | français | référence | PSF

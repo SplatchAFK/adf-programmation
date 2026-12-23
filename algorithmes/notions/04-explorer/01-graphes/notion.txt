@@ -1,0 +1,11 @@
+titre: Se déplacer dans un graphe
+genre: liens
+
+ressource: CP-Algorithms, Breadth-first search | https://cp-algorithms.com/graph/breadth-first-search.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Depth First Search | https://cp-algorithms.com/graph/depth-first-search.html | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Graph | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/graph/README.fr-FR.md | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Breadth first search | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/graph/breadth-first-search | anglais | exemples | MIT
+ressource: Rosetta Code, Maze solving | https://rosettacode.org/wiki/Maze_solving | anglais | exemples | GNU FDL
+ressource: Wikipédia, Théorie des graphes | https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_graphes | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme de parcours en largeur | https://fr.wikipedia.org/wiki/Algorithme_de_parcours_en_largeur | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme de parcours en profondeur | https://fr.wikipedia.org/wiki/Algorithme_de_parcours_en_profondeur | français | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Écrire ses propres fonctions
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Fonctions | https://python.sdv.u-pariscite.fr/10_fonctions/ | français | cours | CC BY-SA
+ressource: Cours de Python, université Paris Cité, Plus sur les fonctions | https://python.sdv.u-pariscite.fr/13_plus_sur_les_fonctions/ | français | cours | CC BY-SA
+ressource: Wikilivres, Fonctions | https://fr.wikibooks.org/wiki/Programmation_Python/Fonctions | français | cours | CC BY-SA
+ressource: Software Carpentry, Creating Functions | https://swcarpentry.github.io/python-novice-inflammation/08-func.html | anglais | cours | CC BY
+ressource: A Byte of Python, Functions | https://python.swaroopch.com/functions.html | anglais | cours | CC BY-SA
+ressource: Learn Python, Fonctions | https://www.learnpython.org/fr/Functions | français | exercice | Apache 2.0
+ressource: Exercism, Différence de carrés | https://exercism.org/fr/tracks/python/exercises/difference-of-squares | français | exercice | MIT
+ressource: Rosetta Code, Function definition, Python | https://rosettacode.org/wiki/Function_definition#Python | anglais | exemples | GNU FDL
+ressource: Documentation de Python, Définir des fonctions | https://docs.python.org/fr/3.11/tutorial/controlflow.html#defining-functions | français | référence | PSF

@@ -1,0 +1,10 @@
+titre: Répéter avec une boucle
+genre: liens
+
+ressource: MDN, Les boucles dans le code | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Loops | français | cours | CC BY-SA
+ressource: MDN, Boucles et itérations | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Loops_and_iteration | français | cours | CC BY-SA
+ressource: Exercism, Conjecture de Collatz | https://exercism.org/fr/tracks/javascript/exercises/collatz-conjecture | français | exercice | MIT
+ressource: Learn JavaScript, Loops | https://www.learn-js.org/en/Loops | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Loops/For, JavaScript | https://rosettacode.org/wiki/Loops/For#JavaScript | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Loops/While, JavaScript | https://rosettacode.org/wiki/Loops/While#JavaScript | anglais | exemples | GNU FDL
+ressource: MDN, for...of | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Statements/for...of | français | référence | CC BY-SA

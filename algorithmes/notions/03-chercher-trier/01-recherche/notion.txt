@@ -1,0 +1,11 @@
+titre: Chercher dans une liste
+genre: liens
+
+ressource: Wikilivres, Recherche | https://fr.wikibooks.org/wiki/Algorithmique_imp%C3%A9rative/Recherche | français | cours | CC BY-SA
+ressource: CP-Algorithms, Binary search | https://cp-algorithms.com/num_methods/binary_search.html | anglais | cours | CC BY-SA
+ressource: Exercism, Recherche binaire | https://exercism.org/fr/tracks/python/exercises/binary-search | français | exercice | MIT
+ressource: JavaScript Algorithms, Linear search | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/search/linear-search | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Binary search | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/search/binary-search | anglais | exemples | MIT
+ressource: Rosetta Code, Binary search | https://rosettacode.org/wiki/Binary_search | anglais | exemples | GNU FDL
+ressource: Wikipédia, Recherche dichotomique | https://fr.wikipedia.org/wiki/Recherche_dichotomique | français | article | CC BY-SA
+ressource: Wikipédia, Recherche séquentielle | https://fr.wikipedia.org/wiki/Recherche_s%C3%A9quentielle | français | article | CC BY-SA

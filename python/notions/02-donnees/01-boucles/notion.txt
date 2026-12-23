@@ -1,0 +1,11 @@
+titre: Répéter avec une boucle
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Boucles et comparaisons | https://python.sdv.u-pariscite.fr/05_boucles_comparaisons/ | français | cours | CC BY-SA
+ressource: Wikilivres, Instructions répétitives | https://fr.wikibooks.org/wiki/Programmation_Python/Instructions_r%C3%A9p%C3%A9titives | français | cours | CC BY-SA
+ressource: Software Carpentry, Repeating Actions with Loops | https://swcarpentry.github.io/python-novice-inflammation/05-loop.html | anglais | cours | CC BY
+ressource: Learn Python, Boucles | https://www.learnpython.org/fr/Loops | français | exercice | Apache 2.0
+ressource: Exercism, Conjecture de Collatz | https://exercism.org/fr/tracks/python/exercises/collatz-conjecture | français | exercice | MIT
+ressource: Rosetta Code, Loops/For, Python | https://rosettacode.org/wiki/Loops/For#Python | anglais | exemples | GNU FDL
+ressource: Documentation de Python, L'instruction for | https://docs.python.org/fr/3.11/tutorial/controlflow.html#for-statements | français | référence | PSF
+ressource: Documentation de Python, La fonction range() | https://docs.python.org/fr/3.11/tutorial/controlflow.html#the-range-function | français | référence | PSF

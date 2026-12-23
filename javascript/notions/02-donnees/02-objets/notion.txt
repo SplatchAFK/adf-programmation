@@ -1,0 +1,11 @@
+titre: Décrire une chose avec un objet
+genre: liens
+
+ressource: Wikilivres, Notation JSON | https://fr.wikibooks.org/wiki/Programmation_JavaScript/Notation_JSON | français | cours | CC BY-SA
+ressource: MDN, Les bases de JavaScript, orienté objet | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Object_basics | français | cours | CC BY-SA
+ressource: MDN, Utiliser les objets | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Working_with_objects | français | cours | CC BY-SA
+ressource: MDN, Manipuler des données JSON | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/JSON | français | cours | CC BY-SA
+ressource: Exercism, ETL | https://exercism.org/fr/tracks/javascript/exercises/etl | français | exercice | MIT
+ressource: Learn JavaScript, Objects | https://www.learn-js.org/en/Objects | anglais | exercice | Apache 2.0
+ressource: Rosetta Code, Associative array/Creation, JavaScript | https://rosettacode.org/wiki/Associative_array/Creation#JavaScript | anglais | exemples | GNU FDL
+ressource: MDN, Object | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object | français | référence | CC BY-SA

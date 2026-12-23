@@ -1,0 +1,13 @@
+# Provenance
+
+La sélection et le classement des liens ont été faits pour ce projet. Aucun texte, exercice ou image des sites cités n'est recopié : seuls le titre des pages et leur adresse apparaissent.
+
+Dernière mise à jour : 23/12/2026. Licences lues sur ces pages :
+
+- https://python.sdv.u-pariscite.fr/ : CC BY-SA, https://python.sdv.u-pariscite.fr/
+- https://docs.python.org/fr/3.11/ : PSF, https://docs.python.org/fr/3.11/license.html
+- https://python.swaroopch.com/ : CC BY-SA, https://python.swaroopch.com/
+- https://www.learnpython.org/fr/ : Apache 2.0, https://github.com/ronreiter/interactive-tutorials/blob/master/LICENSE
+- https://exercism.org/fr/tracks/python/exercises/ : MIT, https://github.com/exercism/python/blob/main/LICENSE
+- https://swcarpentry.github.io/python-novice-inflammation/ : CC BY, https://swcarpentry.github.io/python-novice-inflammation/LICENSE.html
+- Wikipédia, Wikilivres, Wikiversité, Stack Overflow, Learn X in Y minutes : CC BY-SA. Rosetta Code : GNU FDL.

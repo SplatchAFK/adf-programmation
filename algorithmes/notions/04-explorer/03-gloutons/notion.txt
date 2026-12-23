@@ -1,0 +1,10 @@
+titre: Prendre le meilleur à chaque pas
+genre: liens
+
+ressource: Wikibooks, Greedy Algorithms | https://en.wikibooks.org/wiki/Algorithms/Greedy_Algorithms | anglais | cours | CC BY-SA
+ressource: Exercism, Rendu de monnaie | https://exercism.org/fr/tracks/python/exercises/change | français | exercice | MIT
+ressource: JavaScript Algorithms, Jump game | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/uncategorized/jump-game | anglais | exemples | MIT
+ressource: Rosetta Code, Huffman coding | https://rosettacode.org/wiki/Huffman_coding | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme glouton | https://fr.wikipedia.org/wiki/Algorithme_glouton | français | article | CC BY-SA
+ressource: Wikipédia, Problème du rendu de monnaie | https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_rendu_de_monnaie | français | article | CC BY-SA
+ressource: Wikipédia, Codage de Huffman | https://fr.wikipedia.org/wiki/Codage_de_Huffman | français | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Écrire ses fonctions
+genre: liens
+
+ressource: MDN, Fonctions — des blocs de code réutilisables | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Functions | français | cours | CC BY-SA
+ressource: MDN, Construire vos propres fonctions | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Build_your_own_function | français | cours | CC BY-SA
+ressource: MDN, Valeurs de retour des fonctions | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Return_values | français | cours | CC BY-SA
+ressource: MDN, Fonctions | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Functions | français | cours | CC BY-SA
+ressource: Learn JavaScript, Functions | https://www.learn-js.org/en/Functions | anglais | exercice | Apache 2.0
+ressource: Learn JavaScript, Arrow Functions | https://www.learn-js.org/en/Arrow_Functions | anglais | exercice | Apache 2.0
+ressource: Clean Code JavaScript, Functions | https://github.com/ryanmcdermott/clean-code-javascript#functions | anglais | exemples | MIT
+ressource: Rosetta Code, Function definition, JavaScript | https://rosettacode.org/wiki/Function_definition#JavaScript | anglais | exemples | GNU FDL
+ressource: MDN, Expressions de fonction fléchée | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Functions/Arrow_functions | français | référence | CC BY-SA

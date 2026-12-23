@@ -1,0 +1,11 @@
+titre: Lire une erreur et la gérer
+genre: liens
+
+ressource: Wikilivres, Exceptions | https://fr.wikibooks.org/wiki/Programmation_Python/Exceptions | français | cours | CC BY-SA
+ressource: Software Carpentry, Errors and Exceptions | https://swcarpentry.github.io/python-novice-inflammation/09-errors.html | anglais | cours | CC BY
+ressource: Software Carpentry, Debugging | https://swcarpentry.github.io/python-novice-inflammation/11-debugging.html | anglais | cours | CC BY
+ressource: A Byte of Python, Exceptions | https://python.swaroopch.com/exceptions.html | anglais | cours | CC BY-SA
+ressource: Learn Python, Gestion des exceptions | https://www.learnpython.org/fr/Exception_Handling | français | exercice | Apache 2.0
+ressource: Exercism, Gestion des erreurs | https://exercism.org/fr/tracks/python/exercises/error-handling | français | exercice | MIT
+ressource: Rosetta Code, Exceptions, Python | https://rosettacode.org/wiki/Exceptions#Python | anglais | exemples | GNU FDL
+ressource: Documentation de Python, Erreurs et exceptions | https://docs.python.org/fr/3.11/tutorial/errors.html | français | référence | PSF

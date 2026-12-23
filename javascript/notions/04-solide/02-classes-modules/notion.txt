@@ -1,0 +1,12 @@
+titre: Découper en classes et en modules
+genre: liens
+
+ressource: MDN, Utiliser les classes | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Using_classes | français | cours | CC BY-SA
+ressource: MDN, Les modules JavaScript | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Modules | français | cours | CC BY-SA
+ressource: MDN, L'héritage au sein de JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Classes_in_JavaScript | français | cours | CC BY-SA
+ressource: Wikilivres, Programmation objet | https://fr.wikibooks.org/wiki/Programmation_JavaScript/Programmation_objet | français | cours | CC BY-SA
+ressource: Exercism, Nom de robot | https://exercism.org/fr/tracks/javascript/exercises/robot-name | français | exercice | MIT
+ressource: Learn JavaScript, Object Oriented JavaScript | https://www.learn-js.org/en/Object_Oriented_JavaScript | anglais | exercice | Apache 2.0
+ressource: Clean Code JavaScript, Classes | https://github.com/ryanmcdermott/clean-code-javascript#classes | anglais | exemples | MIT
+ressource: Rosetta Code, Classes, JavaScript | https://rosettacode.org/wiki/Classes#JavaScript | anglais | exemples | GNU FDL
+ressource: MDN, Classes | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Classes | français | référence | CC BY-SA

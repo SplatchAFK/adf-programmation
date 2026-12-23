@@ -1,0 +1,11 @@
+titre: Trouver son erreur
+genre: liens
+
+ressource: MDN, Qu'est-ce qui n'a pas fonctionné ? Déboguer du code JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/What_went_wrong | français | cours | CC BY-SA
+ressource: MDN, Gérer les problèmes courants en JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Debugging_JavaScript | français | cours | CC BY-SA
+ressource: Wikilivres, Débogage | https://fr.wikibooks.org/wiki/Programmation_JavaScript/D%C3%A9bogage | français | cours | CC BY-SA
+ressource: Rosetta Code, Exceptions, JavaScript | https://rosettacode.org/wiki/Exceptions#JavaScript | anglais | exemples | GNU FDL
+ressource: Clean Code JavaScript, Error Handling | https://github.com/ryanmcdermott/clean-code-javascript#error-handling | anglais | exemples | MIT
+ressource: MDN, Référence des erreurs JavaScript | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Errors | français | référence | CC BY-SA
+ressource: MDN, try...catch | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Statements/try...catch | français | référence | CC BY-SA
+ressource: MDN, console | https://developer.mozilla.org/fr/docs/Web/API/console | français | référence | CC BY-SA

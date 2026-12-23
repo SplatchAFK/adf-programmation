@@ -1,0 +1,10 @@
+titre: Chercher un motif dans du texte
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Expressions régulières et parsing | https://python.sdv.u-pariscite.fr/17_expressions_regulieres/ | français | cours | CC BY-SA
+ressource: Wikilivres, Regex | https://fr.wikibooks.org/wiki/Programmation_Python/Regex | français | cours | CC BY-SA
+ressource: Learn Python, Expressions régulières | https://www.learnpython.org/fr/Regular_Expressions | français | exercice | Apache 2.0
+ressource: Rosetta Code, Regular expressions, Python | https://rosettacode.org/wiki/Regular_expressions#Python | anglais | exemples | GNU FDL
+ressource: Wikipédia, Expression régulière | https://fr.wikipedia.org/wiki/Expression_r%C3%A9guli%C3%A8re | français | article | CC BY-SA
+ressource: Documentation de Python, Guide des expressions régulières | https://docs.python.org/fr/3.11/howto/regex.html | français | référence | PSF
+ressource: Documentation de Python, re — Opérations à base d'expressions rationnelles | https://docs.python.org/fr/3.11/library/re.html | français | référence | PSF

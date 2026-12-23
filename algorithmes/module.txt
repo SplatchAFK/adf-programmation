@@ -1,0 +1,10 @@
+id: algorithmes
+genre: cursus
+nom: Les algorithmes
+description: Trouver la bonne idée avant d'écrire la première ligne.
+version: 0.1.0
+base: 0.1.0
+groupe: penser | Penser avant de coder
+groupe: ranger | Ranger ses données
+groupe: chercher-trier | Chercher et trier
+groupe: explorer | Explorer et optimiser

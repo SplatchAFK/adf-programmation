@@ -1,0 +1,10 @@
+titre: Changer ce qui est affiché
+genre: liens
+
+ressource: MDN, Manipuler des documents | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/DOM_scripting | français | cours | CC BY-SA
+ressource: MDN, Référence du DOM | https://developer.mozilla.org/fr/docs/Web/API/Document_Object_Model/Introduction | français | cours | CC BY-SA
+ressource: Wikipédia, Document Object Model | https://fr.wikipedia.org/wiki/Document_Object_Model | français | article | CC BY-SA
+ressource: MDN, Document : méthode querySelector() | https://developer.mozilla.org/fr/docs/Web/API/Document/querySelector | français | référence | CC BY-SA
+ressource: MDN, Element : propriété classList | https://developer.mozilla.org/fr/docs/Web/API/Element/classList | français | référence | CC BY-SA
+ressource: MDN, Document : méthode createElement() | https://developer.mozilla.org/fr/docs/Web/API/Document/createElement | français | référence | CC BY-SA
+ressource: Wikilivres, Références/Objets/document | https://fr.wikibooks.org/wiki/Programmation_JavaScript/R%C3%A9f%C3%A9rences/Objets/document | français | référence | CC BY-SA

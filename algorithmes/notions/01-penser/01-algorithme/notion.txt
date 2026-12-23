@@ -1,0 +1,10 @@
+titre: Un algorithme, c'est quoi ?
+genre: liens
+
+ressource: Zeste de Savoir, Qu'est-ce qu'un algorithme ? | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/399_presentation-de-la-notion-de-complexite-algorithmique/2018_quest-ce-quun-algorithme/ | français | cours | CC BY-SA
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Algorithmique_imp%C3%A9rative/Introduction | français | cours | CC BY-SA
+ressource: Wikilivres, Algorithme | https://fr.wikibooks.org/wiki/Algorithmique_imp%C3%A9rative/Algorithme | français | cours | CC BY-SA
+ressource: Wikilivres, Exercices | https://fr.wikibooks.org/wiki/Algorithmique_imp%C3%A9rative/Exercices | français | exercice | CC BY-SA
+ressource: Wikilivres, Quiz | https://fr.wikibooks.org/wiki/Algorithmique_imp%C3%A9rative/Quiz | français | exercice | CC BY-SA
+ressource: Wikipédia, Algorithme | https://fr.wikipedia.org/wiki/Algorithme | français | article | CC BY-SA
+ressource: Wikipédia, Pseudo-code | https://fr.wikipedia.org/wiki/Pseudo-code | français | article | CC BY-SA

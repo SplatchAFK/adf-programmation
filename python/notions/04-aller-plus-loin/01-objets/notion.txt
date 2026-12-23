@@ -1,0 +1,11 @@
+titre: Créer ses propres objets
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Avoir la classe avec les objets | https://python.sdv.u-pariscite.fr/23_avoir_la_classe_avec_les_objets/ | français | cours | CC BY-SA
+ressource: Wikilivres, Classes | https://fr.wikibooks.org/wiki/Programmation_Python/Classes | français | cours | CC BY-SA
+ressource: A Byte of Python, Object Oriented Programming | https://python.swaroopch.com/oop.html | anglais | cours | CC BY-SA
+ressource: Learn Python, Classes et Objets | https://www.learnpython.org/fr/Classes_and_Objects | français | exercice | Apache 2.0
+ressource: Exercism, Nom de robot | https://exercism.org/fr/tracks/python/exercises/robot-name | français | exercice | MIT
+ressource: Rosetta Code, Classes, Python | https://rosettacode.org/wiki/Classes#Python | anglais | exemples | GNU FDL
+ressource: Wikipédia, Programmation orientée objet | https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet | français | article | CC BY-SA
+ressource: Documentation de Python, Une première approche des classes | https://docs.python.org/fr/3.11/tutorial/classes.html#a-first-look-at-classes | français | référence | PSF

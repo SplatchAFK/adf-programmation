@@ -1,0 +1,11 @@
+titre: Les arbres
+genre: liens
+
+ressource: Zeste de Savoir, Arbres | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/401_quelques-autres-structures-de-donnees-courantes/2026_arbres/ | français | cours | CC BY-SA
+ressource: Wikibooks, Trees | https://en.wikibooks.org/wiki/Data_Structures/Trees | anglais | cours | CC BY-SA
+ressource: Exercism, Arbre binaire de recherche | https://exercism.org/fr/tracks/python/exercises/binary-search-tree | français | exercice | MIT
+ressource: JavaScript Algorithms, Binary search tree | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/tree/binary-search-tree | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Depth first search | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/tree/depth-first-search | anglais | exemples | MIT
+ressource: Rosetta Code, Tree traversal | https://rosettacode.org/wiki/Tree_traversal | anglais | exemples | GNU FDL
+ressource: Wikipédia, Arbre binaire | https://fr.wikipedia.org/wiki/Arbre_binaire | français | article | CC BY-SA
+ressource: Wikipédia, Arbre binaire de recherche | https://fr.wikipedia.org/wiki/Arbre_binaire_de_recherche | français | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Réagir à un clic ou à une touche
+genre: liens
+
+ressource: MDN, Introduction aux évènements | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Events | français | cours | CC BY-SA
+ressource: Wikilivres, Évènement | https://fr.wikibooks.org/wiki/Programmation_JavaScript/%C3%89v%C3%A8nement | français | cours | CC BY-SA
+ressource: MDN, Galerie d'images | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Image_gallery | français | exercice | CC BY-SA
+ressource: Rosetta Code, Mouse position, JavaScript | https://rosettacode.org/wiki/Mouse_position#JavaScript | anglais | exemples | GNU FDL
+ressource: Wikipédia, Programmation événementielle | https://fr.wikipedia.org/wiki/Programmation_%C3%A9v%C3%A9nementielle | français | article | CC BY-SA
+ressource: MDN, EventTarget : méthode addEventListener() | https://developer.mozilla.org/fr/docs/Web/API/EventTarget/addEventListener | français | référence | CC BY-SA
+ressource: MDN, Element : évènement click | https://developer.mozilla.org/fr/docs/Web/API/Element/click_event | français | référence | CC BY-SA
+ressource: MDN, Element : évènement keydown | https://developer.mozilla.org/fr/docs/Web/API/Element/keydown_event | français | référence | CC BY-SA

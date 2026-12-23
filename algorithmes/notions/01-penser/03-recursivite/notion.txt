@@ -1,0 +1,12 @@
+titre: Une fonction qui s'appelle elle-même
+genre: liens
+
+ressource: Wikibooks, Backtracking | https://en.wikibooks.org/wiki/Algorithms/Backtracking | anglais | cours | CC BY-SA
+ressource: Exercism, Hamming | https://exercism.org/fr/tracks/python/exercises/hamming | français | exercice | MIT
+ressource: JavaScript Algorithms, Hanoi tower | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/uncategorized/hanoi-tower | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Recursive staircase | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/uncategorized/recursive-staircase | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Factorial | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/math/factorial/README.fr-FR.md | anglais | exemples | MIT
+ressource: Rosetta Code, Towers of Hanoi | https://rosettacode.org/wiki/Towers_of_Hanoi | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Recursion | https://rosettacode.org/wiki/Category:Recursion | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme récursif | https://fr.wikipedia.org/wiki/Algorithme_r%C3%A9cursif | français | article | CC BY-SA
+ressource: Wikipédia, Tours de Hanoï | https://fr.wikipedia.org/wiki/Tours_de_Hano%C3%AF | français | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Les tris simples
+genre: liens
+
+ressource: Zeste de Savoir, Introduction au problème du tri | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/400_premiers-exemples-de-structures-de-donnees-et-dalgorithmes-courants/2024_introduction-au-probleme-du-tri/ | français | cours | CC BY-SA
+ressource: Wikilivres, Tri | https://fr.wikibooks.org/wiki/Algorithmique_imp%C3%A9rative/Tri | français | cours | CC BY-SA
+ressource: JavaScript Algorithms, Bubble sort | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/sorting/bubble-sort | anglais | exemples | MIT
+ressource: Rosetta Code, Sorting algorithms/Bubble sort | https://rosettacode.org/wiki/Sorting_algorithms/Bubble_sort | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Sorting algorithms/Insertion sort | https://rosettacode.org/wiki/Sorting_algorithms/Insertion_sort | anglais | exemples | GNU FDL
+ressource: Wikipédia, Tri à bulles | https://fr.wikipedia.org/wiki/Tri_%C3%A0_bulles | français | article | CC BY-SA
+ressource: Wikipédia, Tri par insertion | https://fr.wikipedia.org/wiki/Tri_par_insertion | français | article | CC BY-SA
+ressource: Wikipédia, Tri par sélection | https://fr.wikipedia.org/wiki/Tri_par_s%C3%A9lection | français | article | CC BY-SA

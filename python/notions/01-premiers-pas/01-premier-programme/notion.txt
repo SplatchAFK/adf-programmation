@@ -1,0 +1,12 @@
+titre: Lancer son premier programme
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Introduction | https://python.sdv.u-pariscite.fr/01_introduction/ | français | cours | CC BY-SA
+ressource: Cours de Python, université Paris Cité, B Installation de Python | https://python.sdv.u-pariscite.fr/annexe_B_install_python/ | français | cours | CC BY-SA
+ressource: Wikilivres, Programmer en deux minutes | https://fr.wikibooks.org/wiki/Programmation_Python/Programmer_en_deux_minutes | français | cours | CC BY-SA
+ressource: A Byte of Python, First Steps | https://python.swaroopch.com/first_steps.html | anglais | cours | CC BY-SA
+ressource: Learn Python, Bonjour, le monde ! | https://www.learnpython.org/fr/Hello%2C_World%21 | français | exercice | Apache 2.0
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/python/exercises/hello-world | français | exercice | MIT
+ressource: Learn X in Y minutes, Python | https://learnxinyminutes.com/fr/python/ | français | exemples | CC BY-SA
+ressource: Rosetta Code, Hello world/Text, Python | https://rosettacode.org/wiki/Hello_world/Text#Python | anglais | exemples | GNU FDL
+ressource: Documentation de Python, Mode d'emploi de l'interpréteur Python | https://docs.python.org/fr/3.11/tutorial/interpreter.html | français | référence | PSF

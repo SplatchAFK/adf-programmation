@@ -1,0 +1,11 @@
+titre: Diviser pour trier vite
+genre: liens
+
+ressource: Zeste de Savoir, Une classe d'algorithme non naïfs : diviser pour régner | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/400_premiers-exemples-de-structures-de-donnees-et-dalgorithmes-courants/2023_une-classe-dalgorithme-non-naifs-diviser-pour-regner/ | français | cours | CC BY-SA
+ressource: JavaScript Algorithms, Merge sort | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/sorting/merge-sort | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Quick sort | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/sorting/quick-sort | anglais | exemples | MIT
+ressource: Rosetta Code, Sorting algorithms/Merge sort | https://rosettacode.org/wiki/Sorting_algorithms/Merge_sort | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Sorting algorithms/Quicksort | https://rosettacode.org/wiki/Sorting_algorithms/Quicksort | anglais | exemples | GNU FDL
+ressource: Wikipédia, Diviser pour régner (informatique) | https://fr.wikipedia.org/wiki/Diviser_pour_r%C3%A9gner_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Tri fusion | https://fr.wikipedia.org/wiki/Tri_fusion | français | article | CC BY-SA
+ressource: Wikipédia, Tri rapide | https://fr.wikipedia.org/wiki/Tri_rapide | français | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Comprendre ce qui surprend
+genre: liens
+
+ressource: MDN, Closures (Fermetures) | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Closures | français | cours | CC BY-SA
+ressource: MDN, Comparaisons d'égalité et de similitude | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness | français | cours | CC BY-SA
+ressource: MDN, Héritage et chaîne de prototype | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain | français | cours | CC BY-SA
+ressource: Learn JavaScript, Function Context | https://www.learn-js.org/en/Function_Context | anglais | exercice | Apache 2.0
+ressource: Wikipédia, Fermeture (informatique) | https://fr.wikipedia.org/wiki/Fermeture_(informatique) | français | article | CC BY-SA
+ressource: MDN, L'opérateur this | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/this | français | référence | CC BY-SA
+ressource: 33 JavaScript Concepts | https://github.com/leonardomso/33-js-concepts | anglais | outil | MIT

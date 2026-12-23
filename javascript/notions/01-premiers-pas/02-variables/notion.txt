@@ -1,0 +1,11 @@
+titre: Garder une valeur
+genre: liens
+
+ressource: MDN, Stocker les informations nécessaires — les variables | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Variables | français | cours | CC BY-SA
+ressource: MDN, Mathématiques de base en JavaScript — nombres et opérateurs | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Math | français | cours | CC BY-SA
+ressource: Wikilivres, Variables | https://fr.wikibooks.org/wiki/Programmation_JavaScript/Variables | français | cours | CC BY-SA
+ressource: Learn JavaScript, Variables and Types | https://www.learn-js.org/en/Variables_and_Types | anglais | exercice | Apache 2.0
+ressource: Clean Code JavaScript, Variables | https://github.com/ryanmcdermott/clean-code-javascript#variables | anglais | exemples | MIT
+ressource: MDN, Types et grammaire | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Grammar_and_types | français | référence | CC BY-SA
+ressource: MDN, let | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Statements/let | français | référence | CC BY-SA
+ressource: MDN, const | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Statements/const | français | référence | CC BY-SA

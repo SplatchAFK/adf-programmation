@@ -1,0 +1,10 @@
+titre: Trouver le chemin le plus court
+genre: liens
+
+ressource: CP-Algorithms, Dijkstra Algorithm | https://cp-algorithms.com/graph/dijkstra.html | anglais | cours | CC BY-SA
+ressource: Exercism, Deux seaux | https://exercism.org/fr/tracks/python/exercises/two-bucket | français | exercice | MIT
+ressource: JavaScript Algorithms, Dijkstra | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/graph/dijkstra/README.fr-FR.md | anglais | exemples | MIT
+ressource: Rosetta Code, Dijkstra's algorithm | https://rosettacode.org/wiki/Dijkstra's_algorithm | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme de Dijkstra | https://fr.wikipedia.org/wiki/Algorithme_de_Dijkstra | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme A* | https://fr.wikipedia.org/wiki/Algorithme_A* | français | article | CC BY-SA
+ressource: Wikipédia, Problème de plus court chemin | https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_plus_court_chemin | français | article | CC BY-SA

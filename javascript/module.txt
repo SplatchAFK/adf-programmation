@@ -1,0 +1,10 @@
+id: javascript
+genre: cursus
+nom: Le langage JavaScript
+description: Le langage qui rend une page vivante.
+version: 0.1.0
+base: 0.1.0
+groupe: premiers-pas | Premiers pas
+groupe: donnees | Données et fonctions
+groupe: la-page | Rendre une page vivante
+groupe: solide | Un code solide

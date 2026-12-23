@@ -1,0 +1,12 @@
+titre: Retrouver une valeur par son nom
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Dictionnaires et tuples | https://python.sdv.u-pariscite.fr/08_dictionnaires_tuples/ | français | cours | CC BY-SA
+ressource: Cours de Python, université Paris Cité, Conteneurs | https://python.sdv.u-pariscite.fr/14_conteneurs/ | français | cours | CC BY-SA
+ressource: Wikilivres, Dictionnaires | https://fr.wikibooks.org/wiki/Programmation_Python/Dictionnaires | français | cours | CC BY-SA
+ressource: A Byte of Python, Data Structures | https://python.swaroopch.com/data_structures.html | anglais | cours | CC BY-SA
+ressource: Learn Python, Dictionnaires | https://www.learnpython.org/fr/Dictionaries | français | exercice | Apache 2.0
+ressource: Exercism, Comptage de mots | https://exercism.org/fr/tracks/python/exercises/word-count | français | exercice | MIT
+ressource: Rosetta Code, Associative array/Creation, Python | https://rosettacode.org/wiki/Associative_array/Creation#Python | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Associative array/Iteration, Python | https://rosettacode.org/wiki/Associative_array/Iteration#Python | anglais | exemples | GNU FDL
+ressource: Documentation de Python, Dictionnaires | https://docs.python.org/fr/3.11/tutorial/datastructures.html#dictionaries | français | référence | PSF

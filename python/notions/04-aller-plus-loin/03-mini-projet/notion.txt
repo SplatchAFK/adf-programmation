@@ -1,0 +1,11 @@
+titre: Faire un projet du début à la fin
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Mini-projets | https://python.sdv.u-pariscite.fr/27_mini_projets/ | français | cours | CC BY-SA
+ressource: Cours de Python, université Paris Cité, Fenêtres graphiques et Tkinter | https://python.sdv.u-pariscite.fr/25_tkinter/ | français | cours | CC BY-SA
+ressource: Wikilivres, Programmer en deux minutes/un serveur Web | https://fr.wikibooks.org/wiki/Programmation_Python/Programmer_en_deux_minutes/un_serveur_Web | français | cours | CC BY-SA
+ressource: Wikilivres, Applications web | https://fr.wikibooks.org/wiki/Programmation_Python/Applications_web | français | cours | CC BY-SA
+ressource: A Byte of Python, Problem Solving | https://python.swaroopch.com/problem_solving.html | anglais | cours | CC BY-SA
+ressource: Software Carpentry, Command-Line Programs | https://swcarpentry.github.io/python-novice-inflammation/12-cmdline.html | anglais | cours | CC BY
+ressource: Exercism, Tournoi | https://exercism.org/fr/tracks/python/exercises/tournament | français | exercice | MIT
+ressource: Documentation de Python, turtle — Tortue graphique | https://docs.python.org/fr/3.11/library/turtle.html | français | référence | PSF

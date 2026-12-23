@@ -1,0 +1,10 @@
+titre: Garder une valeur dans une variable
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Variables | https://python.sdv.u-pariscite.fr/02_variables/ | français | cours | CC BY-SA
+ressource: Wikilivres, Variables | https://fr.wikibooks.org/wiki/Programmation_Python/Variables | français | cours | CC BY-SA
+ressource: Software Carpentry, Python Fundamentals | https://swcarpentry.github.io/python-novice-inflammation/01-intro.html | anglais | cours | CC BY
+ressource: A Byte of Python, Basics | https://python.swaroopch.com/basics.html | anglais | cours | CC BY-SA
+ressource: Learn Python, Variables et Types | https://www.learnpython.org/fr/Variables_and_Types | français | exercice | Apache 2.0
+ressource: Wikipédia, Variable (informatique) | https://fr.wikipedia.org/wiki/Variable_(informatique) | français | article | CC BY-SA
+ressource: Documentation de Python, Les nombres | https://docs.python.org/fr/3.11/tutorial/introduction.html#numbers | français | référence | PSF

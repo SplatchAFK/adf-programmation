@@ -1,0 +1,12 @@
+titre: Ne jamais refaire le même calcul
+genre: liens
+
+ressource: CP-Algorithms, Introduction to Dynamic Programming | https://cp-algorithms.com/dynamic_programming/intro-to-dp.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Knapsack Problem | https://cp-algorithms.com/dynamic_programming/knapsack.html | anglais | cours | CC BY-SA
+ressource: Wikibooks, Dynamic Programming | https://en.wikibooks.org/wiki/Algorithms/Dynamic_Programming | anglais | cours | CC BY-SA
+ressource: Exercism, Sac à dos | https://exercism.org/fr/tracks/python/exercises/knapsack | français | exercice | MIT
+ressource: JavaScript Algorithms, Knapsack problem | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/sets/knapsack-problem | anglais | exemples | MIT
+ressource: Rosetta Code, Knapsack problem/0-1 | https://rosettacode.org/wiki/Knapsack_problem/0-1 | anglais | exemples | GNU FDL
+ressource: Wikipédia, Programmation dynamique | https://fr.wikipedia.org/wiki/Programmation_dynamique | français | article | CC BY-SA
+ressource: Wikipédia, Mémoïsation | https://fr.wikipedia.org/wiki/M%C3%A9mo%C3%AFsation | français | article | CC BY-SA
+ressource: Wikipédia, Problème du sac à dos | https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_sac_%C3%A0_dos | français | article | CC BY-SA

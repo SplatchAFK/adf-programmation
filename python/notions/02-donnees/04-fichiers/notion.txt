@@ -1,0 +1,11 @@
+titre: Lire et écrire un fichier
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Fichiers | https://python.sdv.u-pariscite.fr/07_fichiers/ | français | cours | CC BY-SA
+ressource: Wikilivres, Fichiers | https://fr.wikibooks.org/wiki/Programmation_Python/Fichiers | français | cours | CC BY-SA
+ressource: Wikilivres, JSON | https://fr.wikibooks.org/wiki/Programmation_Python/JSON | français | cours | CC BY-SA
+ressource: Software Carpentry, Analyzing Data from Multiple Files | https://swcarpentry.github.io/python-novice-inflammation/06-files.html | anglais | cours | CC BY
+ressource: A Byte of Python, Input and Output | https://python.swaroopch.com/io.html | anglais | cours | CC BY-SA
+ressource: Learn Python, Analyser des fichiers CSV | https://www.learnpython.org/fr/Parsing_CSV_Files | français | exercice | Apache 2.0
+ressource: Rosetta Code, File input/output, Python | https://rosettacode.org/wiki/File_input/output#Python | anglais | exemples | GNU FDL
+ressource: Documentation de Python, Lecture et écriture de fichiers | https://docs.python.org/fr/3.11/tutorial/inputoutput.html#reading-and-writing-files | français | référence | PSF

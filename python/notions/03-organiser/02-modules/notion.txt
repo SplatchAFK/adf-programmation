@@ -1,0 +1,11 @@
+titre: Se servir du code des autres
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Modules | https://python.sdv.u-pariscite.fr/09_modules/ | français | cours | CC BY-SA
+ressource: Cours de Python, université Paris Cité, Création de modules | https://python.sdv.u-pariscite.fr/15_creation_modules/ | français | cours | CC BY-SA
+ressource: Wikilivres, Modules | https://fr.wikibooks.org/wiki/Programmation_Python/Modules | français | cours | CC BY-SA
+ressource: A Byte of Python, Modules | https://python.swaroopch.com/modules.html | anglais | cours | CC BY-SA
+ressource: A Byte of Python, Standard Library | https://python.swaroopch.com/stdlib.html | anglais | cours | CC BY-SA
+ressource: Learn Python, Modules et packages | https://www.learnpython.org/fr/Modules_and_Packages | français | exercice | Apache 2.0
+ressource: Documentation de Python, Modules | https://docs.python.org/fr/3.11/tutorial/modules.html | français | référence | PSF
+ressource: Documentation de Python, Environnements virtuels et paquets | https://docs.python.org/fr/3.11/tutorial/venv.html | français | référence | PSF
