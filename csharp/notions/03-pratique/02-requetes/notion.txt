@@ -1,0 +1,10 @@
+titre: Interroger avec LINQ
+genre: liens
+
+ressource: Wikilivres, Expression de requête | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Expression_de_requ%C3%AAte | français | cours | CC BY-SA
+ressource: Documentation de C#, Language Integrated Query (LINQ) | https://learn.microsoft.com/fr-fr/dotnet/csharp/linq/ | français | cours | CC BY
+ressource: Documentation de C#, Introduction aux requêtes LINQ en C | https://learn.microsoft.com/fr-fr/dotnet/csharp/linq/get-started/introduction-to-linq-queries | français | cours | CC BY
+ressource: Documentation de C#, Travailler avec la requête Language-Integrated (LINQ) | https://learn.microsoft.com/fr-fr/dotnet/csharp/tutorials/working-with-linq | français | cours | CC BY
+ressource: Exercism, Anagramme | https://exercism.org/fr/tracks/csharp/exercises/anagram | français | exercice | MIT
+ressource: Exercism, Construction d'un arbre | https://exercism.org/fr/tracks/csharp/exercises/tree-building | français | exercice | MIT
+ressource: Wikipédia, Language Integrated Query | https://fr.wikipedia.org/wiki/Language_Integrated_Query | français | article | CC BY-SA

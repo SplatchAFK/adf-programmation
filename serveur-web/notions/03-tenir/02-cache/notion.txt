@@ -1,0 +1,11 @@
+titre: Répondre plus vite
+genre: liens
+
+ressource: MDN, Mise en cache HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Caching | français | cours | CC BY-SA
+ressource: Wikilivres, Cache | https://fr.wikibooks.org/wiki/Apache/Cache | français | cours | CC BY-SA
+ressource: System Design Primer, Cache | https://github.com/donnemartin/system-design-primer#cache | anglais | cours | CC BY
+ressource: Wikipédia, Cache web | https://fr.wikipedia.org/wiki/Cache_web | français | article | CC BY-SA
+ressource: Wikipédia, Proxy inverse | https://fr.wikipedia.org/wiki/Proxy_inverse | français | article | CC BY-SA
+ressource: Wikipédia, Répartition de charge | https://fr.wikipedia.org/wiki/R%C3%A9partition_de_charge | français | article | CC BY-SA
+ressource: Wikipedia, Web cache | https://en.wikipedia.org/wiki/Web_cache | anglais | article | CC BY-SA
+ressource: Wikipedia, Memcached | https://en.wikipedia.org/wiki/Memcached | anglais | article | CC BY-SA

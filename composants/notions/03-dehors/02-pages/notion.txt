@@ -1,0 +1,9 @@
+titre: Plusieurs pages
+genre: liens
+
+ressource: Vue, Routage ​ | https://fr.vuejs.org/guide/scaling-up/routing.html | français | cours | CC BY
+ressource: Vue, Rendu côté serveur (SSR) ​ | https://fr.vuejs.org/guide/scaling-up/ssr.html | français | cours | CC BY
+ressource: MDN, Commencer notre liste de tâches en React | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Frameworks_libraries/React_todo_list_beginning | français | cours | CC BY-SA
+ressource: MDN, API History | https://developer.mozilla.org/fr/docs/Web/API/History_API | français | cours | CC BY-SA
+ressource: Wikipédia, Application web monopage | https://fr.wikipedia.org/wiki/Application_web_monopage | français | article | CC BY-SA
+ressource: Wikipedia, Server-side scripting | https://en.wikipedia.org/wiki/Server-side_scripting | anglais | article | CC BY-SA

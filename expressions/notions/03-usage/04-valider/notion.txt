@@ -1,0 +1,10 @@
+titre: Vérifier une saisie sans se tromper
+genre: liens
+
+ressource: MDN, Validation des données de formulaires | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms/Form_validation | français | cours | CC BY-SA
+ressource: Exercism, Numéro de téléphone | https://exercism.org/fr/tracks/python/exercises/phone-number | français | exercice | MIT
+ressource: Rosetta Code, Determine if a string is numeric | https://rosettacode.org/wiki/Determine_if_a_string_is_numeric | anglais | exemples | GNU FDL
+ressource: Wikipédia, Adresse électronique | https://fr.wikipedia.org/wiki/Adresse_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipedia, Email address | https://en.wikipedia.org/wiki/Email_address | anglais | article | CC BY-SA
+ressource: MDN, Attribut HTML : pattern | https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Attributes/pattern | français | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Input Validation Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html | anglais | référence | CC BY-SA

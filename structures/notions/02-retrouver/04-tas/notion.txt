@@ -1,0 +1,11 @@
+titre: Tas et priorités
+genre: liens
+
+ressource: Wikibooks, Min and Max Heaps | https://en.wikibooks.org/wiki/Data_Structures/Min_and_Max_Heaps | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Heap | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/heap | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Priority queue | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/priority-queue | anglais | exemples | MIT
+ressource: Rosetta Code, Priority queue | https://rosettacode.org/wiki/Priority_queue | anglais | exemples | GNU FDL
+ressource: Wikipédia, Tas (informatique) | https://fr.wikipedia.org/wiki/Tas_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Tas binaire | https://fr.wikipedia.org/wiki/Tas_binaire | français | article | CC BY-SA
+ressource: Wikipédia, File de priorité | https://fr.wikipedia.org/wiki/File_de_priorit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Tri par tas | https://fr.wikipedia.org/wiki/Tri_par_tas | français | article | CC BY-SA

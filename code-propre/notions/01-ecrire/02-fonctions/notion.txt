@@ -1,0 +1,11 @@
+titre: Des fonctions courtes
+genre: liens
+
+ressource: Wikilivres, Fonctions | https://fr.wikibooks.org/wiki/Programmation_Python/Fonctions | français | cours | CC BY-SA
+ressource: Clean Code Python, Functions | https://github.com/zedr/clean-code-python#functions | anglais | exemples | MIT
+ressource: Clean Code JavaScript, Functions | https://github.com/ryanmcdermott/clean-code-javascript#functions | anglais | exemples | MIT
+ressource: Wikipédia, Principe de responsabilité unique | https://fr.wikipedia.org/wiki/Principe_de_responsabilit%C3%A9_unique | français | article | CC BY-SA
+ressource: Wikipédia, Nombre cyclomatique | https://fr.wikipedia.org/wiki/Nombre_cyclomatique | français | article | CC BY-SA
+ressource: Wikipedia, Function (computer programming) | https://en.wikipedia.org/wiki/Function_(computer_programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Cyclomatic complexity | https://en.wikipedia.org/wiki/Cyclomatic_complexity | anglais | article | CC BY-SA
+ressource: Google, guides de style, Google Style Guides | https://google.github.io/styleguide/pyguide.html#s3.18-function-length | anglais | référence | CC BY

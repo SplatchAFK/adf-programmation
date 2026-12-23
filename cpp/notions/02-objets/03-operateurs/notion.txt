@@ -1,0 +1,11 @@
+titre: Donner un sens aux signes
+genre: liens
+
+ressource: Wikilivres, Les classes | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_classes | français | cours | CC BY-SA
+ressource: Wikilivres, Les fonctions | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_fonctions | français | cours | CC BY-SA
+ressource: Exercism, Nombres complexes | https://exercism.org/fr/tracks/cpp/exercises/complex-numbers | français | exercice | MIT
+ressource: Exercism, Horloge | https://exercism.org/fr/tracks/cpp/exercises/clock | français | exercice | MIT
+ressource: Wikipédia, Définition d'opérateur | https://fr.wikipedia.org/wiki/D%C3%A9finition_d'op%C3%A9rateur | français | article | CC BY-SA
+ressource: Wikipedia, Operator overloading | https://en.wikipedia.org/wiki/Operator_overloading | anglais | article | CC BY-SA
+ressource: cppreference, Operator overloading | https://en.cppreference.com/cpp/language/operators | anglais | référence | CC BY-SA
+ressource: cppreference, C++ Operator Precedence | https://en.cppreference.com/cpp/language/operator_precedence | anglais | référence | CC BY-SA

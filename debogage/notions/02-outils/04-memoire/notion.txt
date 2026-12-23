@@ -1,0 +1,11 @@
+titre: Les erreurs de mémoire
+genre: liens
+
+ressource: Manuel de Valgrind, The Valgrind Quick Start Guide | https://valgrind.org/docs/manual/quick-start.html | anglais | cours | GNU FDL
+ressource: tldr, valgrind | https://github.com/tldr-pages/tldr/blob/main/pages/common/valgrind.md | anglais | exemples | CC BY
+ressource: Wikipédia, Valgrind | https://fr.wikipedia.org/wiki/Valgrind | français | article | CC BY-SA
+ressource: Wikipédia, Fuite de mémoire | https://fr.wikipedia.org/wiki/Fuite_de_m%C3%A9moire | français | article | CC BY-SA
+ressource: Wikipédia, Erreur de segmentation | https://fr.wikipedia.org/wiki/Erreur_de_segmentation | français | article | CC BY-SA
+ressource: Wikipedia, Memory corruption | https://en.wikipedia.org/wiki/Memory_corruption | anglais | article | CC BY-SA
+ressource: Wikipedia, Code sanitizer | https://en.wikipedia.org/wiki/Code_sanitizer | anglais | article | CC BY-SA
+ressource: Manuel de Valgrind, Memcheck: a memory error detector | https://valgrind.org/docs/manual/mc-manual.html | anglais | référence | GNU FDL

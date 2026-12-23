@@ -1,0 +1,9 @@
+titre: Écrire des fonctions
+genre: liens
+
+ressource: Documentation de Go, Functions | https://go.dev/doc/effective_go#functions | anglais | cours | CC BY
+ressource: Documentation de Go, Codewalk: First-Class Functions in Go | https://go.dev/doc/codewalk/functions/ | anglais | cours | CC BY
+ressource: Exercism, Two Fer | https://exercism.org/fr/tracks/go/exercises/two-fer | français | exercice | MIT
+ressource: Exercism, Grains | https://exercism.org/fr/tracks/go/exercises/grains | français | exercice | MIT
+ressource: Rosetta Code, Call a function, Go | https://rosettacode.org/wiki/Call_a_function#Go | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Closures/Value capture, Go | https://rosettacode.org/wiki/Closures/Value_capture#Go | anglais | exemples | GNU FDL

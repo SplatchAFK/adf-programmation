@@ -1,0 +1,10 @@
+titre: Un langage agréable
+genre: liens
+
+ressource: Tutoriel de LLVM, Kaleidoscope: Adding Debug Information | https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl09.html | anglais | cours | Apache 2.0
+ressource: Tutoriel de LLVM, Kaleidoscope: Conclusion and other useful LLVM tidbits | https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl10.html | anglais | cours | Apache 2.0
+ressource: Wikipédia, Langage dédié | https://fr.wikipedia.org/wiki/Langage_d%C3%A9di%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Domain-specific language | https://en.wikipedia.org/wiki/Domain-specific_language | anglais | article | CC BY-SA
+ressource: Wikipedia, Programming language | https://en.wikipedia.org/wiki/Programming_language | anglais | article | CC BY-SA
+ressource: Wikipedia, Syntax error | https://en.wikipedia.org/wiki/Syntax_error | anglais | article | CC BY-SA
+ressource: Wikipedia, Self-hosting (compilers) | https://en.wikipedia.org/wiki/Self-hosting_(compilers) | anglais | article | CC BY-SA

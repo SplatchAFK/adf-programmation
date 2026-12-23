@@ -1,0 +1,12 @@
+titre: Parler à internet
+genre: liens
+
+ressource: Android Developers, Connectivité Android | https://developer.android.com/develop/connectivity?hl=fr | français | cours | CC BY
+ressource: Android Developers, Créer une application orientée hors connexion | https://developer.android.com/topic/architecture/data-layer/offline-first?hl=fr | français | cours | CC BY
+ressource: Documentation de Flutter, Fetch data from the internet | https://docs.flutter.dev/cookbook/networking/fetch-data | anglais | cours | CC BY
+ressource: Documentation de Kotlin, Coroutines basics | https://kotlinlang.org/docs/coroutines-basics.html | anglais | cours | Apache 2.0
+ressource: MDN, Offline and background operation | https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Offline_and_background_operation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Interface de programmation | https://fr.wikipedia.org/wiki/Interface_de_programmation | français | article | CC BY-SA
+ressource: Wikipédia, Mémoire cache | https://fr.wikipedia.org/wiki/M%C3%A9moire_cache | français | article | CC BY-SA
+ressource: Wikipedia, Offline reader | https://en.wikipedia.org/wiki/Offline_reader | anglais | article | CC BY-SA
+ressource: Wikipedia, Cache (computing) | https://en.wikipedia.org/wiki/Cache_(computing) | anglais | article | CC BY-SA

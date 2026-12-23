@@ -1,0 +1,10 @@
+titre: Attendre sans bloquer
+genre: liens
+
+ressource: Wikilivres, Fonctions asynchrones | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Fonctions_asynchrones | français | cours | CC BY-SA
+ressource: Wikilivres, Threads et synchronisation | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Threads_et_synchronisation | français | cours | CC BY-SA
+ressource: Documentation de C#, Programmation asynchrone avec Async et Await | https://learn.microsoft.com/fr-fr/dotnet/csharp/asynchronous-programming/ | français | cours | CC BY
+ressource: Documentation de C#, Scénarios de la programmation asynchrone | https://learn.microsoft.com/fr-fr/dotnet/csharp/asynchronous-programming/async-scenarios | français | cours | CC BY
+ressource: Wikibooks, Asynchronous Programming | https://en.wikibooks.org/wiki/C_Sharp_Programming/Asynchronous_Programming | anglais | cours | CC BY-SA
+ressource: Exercism, Fréquence des lettres en parallèle | https://exercism.org/fr/tracks/csharp/exercises/parallel-letter-frequency | français | exercice | MIT
+ressource: Wikipédia, Thread (informatique) | https://fr.wikipedia.org/wiki/Thread_(informatique) | français | article | CC BY-SA

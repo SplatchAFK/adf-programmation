@@ -1,0 +1,11 @@
+titre: Des types qui aident
+genre: liens
+
+ressource: Le langage Rust, Définir une énumération | https://jimskapt.github.io/rust-book-fr/ch06-01-defining-an-enum.html | français | cours | MIT
+ressource: Wikibooks, Type basics | https://en.wikibooks.org/wiki/Haskell/Type_basics | anglais | cours | CC BY-SA
+ressource: Wikibooks, Type declarations | https://en.wikibooks.org/wiki/Haskell/Type_declarations | anglais | cours | CC BY-SA
+ressource: Wikibooks, Pattern matching | https://en.wikibooks.org/wiki/Haskell/Pattern_matching | anglais | cours | CC BY-SA
+ressource: Exercism, Pangramme | https://exercism.org/fr/tracks/haskell/exercises/pangram | français | exercice | MIT
+ressource: Wikipédia, Type algébrique de données | https://fr.wikipedia.org/wiki/Type_alg%C3%A9brique_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Inférence de types | https://fr.wikipedia.org/wiki/Inf%C3%A9rence_de_types | français | article | CC BY-SA
+ressource: Wikipédia, Filtrage par motif | https://fr.wikipedia.org/wiki/Filtrage_par_motif | français | article | CC BY-SA

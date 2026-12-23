@@ -1,0 +1,11 @@
+titre: Chercher dans des fichiers
+genre: liens
+
+ressource: Linux Goffinet, Outils avancés de traitement du texte | https://linux.goffinet.org/administration/traitement-du-texte/outils-avances-traitement-du-texte/ | français | cours | CC BY-SA
+ressource: Wikilivres, Regex | https://fr.wikibooks.org/wiki/Programmation_Bash/Regex | français | cours | CC BY-SA
+ressource: Wikibooks, Shell Regular Expressions | https://en.wikibooks.org/wiki/Regular_Expressions/Shell_Regular_Expressions | anglais | cours | CC BY-SA
+ressource: tldr, grep | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/grep.md | français | exemples | CC BY
+ressource: tldr, rg | https://github.com/tldr-pages/tldr/blob/main/pages/common/rg.md | anglais | exemples | CC BY
+ressource: Rosetta Code, Search a list | https://rosettacode.org/wiki/Search_a_list | anglais | exemples | GNU FDL
+ressource: Wikipédia, Grep | https://fr.wikipedia.org/wiki/Grep | français | article | CC BY-SA
+ressource: Wikipedia, Grep | https://en.wikipedia.org/wiki/Grep | anglais | article | CC BY-SA

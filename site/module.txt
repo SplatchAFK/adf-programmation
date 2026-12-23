@@ -1,0 +1,9 @@
+id: site
+genre: cursus
+nom: Créer un site
+description: De la page vide à un site en ligne, sans outil magique.
+version: 0.1.0
+base: 0.1.0
+groupe: page | Écrire la page
+groupe: partout | Qui marche partout
+groupe: site | Un vrai site

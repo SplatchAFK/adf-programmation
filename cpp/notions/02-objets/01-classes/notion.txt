@@ -1,0 +1,12 @@
+titre: Écrire une classe
+genre: liens
+
+ressource: Wikilivres, Les classes | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_classes | français | cours | CC BY-SA
+ressource: Wikilivres, Les classes/Exercices | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_classes/Exercices | français | exercice | CC BY-SA
+ressource: Exercism, Horloge | https://exercism.org/fr/tracks/cpp/exercises/clock | français | exercice | MIT
+ressource: Exercism, Nom de robot | https://exercism.org/fr/tracks/cpp/exercises/robot-name | français | exercice | MIT
+ressource: Rosetta Code, Classes, C++ | https://rosettacode.org/wiki/Classes#C++ | anglais | exemples | GNU FDL
+ressource: Wikipédia, Classe (informatique) | https://fr.wikipedia.org/wiki/Classe_(informatique) | français | article | CC BY-SA
+ressource: cppreference, Classes | https://en.cppreference.com/cpp/language/classes | anglais | référence | CC BY-SA
+ressource: cppreference, Constructors and member initializer lists | https://en.cppreference.com/cpp/language/constructor | anglais | référence | CC BY-SA
+ressource: cppreference, Access specifiers | https://en.cppreference.com/cpp/language/access | anglais | référence | CC BY-SA

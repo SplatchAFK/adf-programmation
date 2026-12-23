@@ -1,0 +1,10 @@
+titre: Du téléphone au grand écran
+genre: liens
+
+ressource: MDN, Responsive design | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/CSS_layout/Responsive_Design | français | cours | CC BY-SA
+ressource: web.dev, Présentation | https://web.dev/learn/design/intro?hl=fr | français | cours | CC BY
+ressource: web.dev, Requêtes média | https://web.dev/learn/design/media-queries?hl=fr | français | cours | CC BY
+ressource: web.dev, Mises en page avec macro | https://web.dev/learn/design/macro-layouts?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Site web réactif | https://fr.wikipedia.org/wiki/Site_web_r%C3%A9actif | français | article | CC BY-SA
+ressource: Wikipedia, Responsive web design | https://en.wikipedia.org/wiki/Responsive_web_design | anglais | article | CC BY-SA
+ressource: MDN, CSS media queries | https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries | anglais | référence | CC BY-SA

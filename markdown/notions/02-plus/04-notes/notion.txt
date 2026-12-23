@@ -1,0 +1,11 @@
+titre: Prendre des notes qui durent
+genre: liens
+
+ressource: Programming Historian, Préserver ses données de recherche | https://programminghistorian.org/fr/lecons/preserver-ses-donnees-de-recherche | français | cours | CC BY
+ressource: Programming Historian, Rédaction durable avec Pandoc et Markdown | https://programminghistorian.org/fr/lecons/redaction-durable-avec-pandoc-et-markdown | français | cours | CC BY
+ressource: Documentation de VS Code, Markdown and Visual Studio Code | https://code.visualstudio.com/docs/languages/markdown | anglais | cours | CC BY
+ressource: Wikipédia, Prise de notes | https://fr.wikipedia.org/wiki/Prise_de_notes | français | article | CC BY-SA
+ressource: Wikipédia, Zettelkasten | https://fr.wikipedia.org/wiki/Zettelkasten | français | article | CC BY-SA
+ressource: Wikipédia, Format ouvert | https://fr.wikipedia.org/wiki/Format_ouvert | français | article | CC BY-SA
+ressource: Wikipedia, Note-taking | https://en.wikipedia.org/wiki/Note-taking | anglais | article | CC BY-SA
+ressource: Wikipedia, Personal knowledge management | https://en.wikipedia.org/wiki/Personal_knowledge_management | anglais | article | CC BY-SA

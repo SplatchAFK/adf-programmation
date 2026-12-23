@@ -1,0 +1,10 @@
+id: rust
+genre: cursus
+nom: Le langage Rust
+description: Aussi rapide que le C, avec un compilateur qui refuse les erreurs de mémoire.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Premiers pas
+groupe: memoire | À qui appartient la mémoire
+groupe: donnees | Ranger ses données
+groupe: solide | Du code solide

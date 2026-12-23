@@ -1,0 +1,11 @@
+titre: Remplacer ce qui gêne
+genre: liens
+
+ressource: Wikilivres, Doublures de test | https://fr.wikibooks.org/wiki/Introduction_au_test_logiciel/Doublures_de_test | français | cours | CC BY-SA
+ressource: Documentation de pytest, How to monkeypatch/mock modules and environments | https://docs.pytest.org/en/stable/how-to/monkeypatch.html | anglais | cours | MIT
+ressource: Learn Go with tests, Mocking | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/mocking | anglais | cours | MIT
+ressource: Documentation de Python, unittest.mock --- getting started | https://docs.python.org/fr/3.11/library/unittest.mock-examples.html | français | exemples | PSF
+ressource: Wikipédia, Mock (programmation orientée objet) | https://fr.wikipedia.org/wiki/Mock_(programmation_orient%C3%A9e_objet) | français | article | CC BY-SA
+ressource: Wikipédia, Injection de dépendances | https://fr.wikipedia.org/wiki/Injection_de_d%C3%A9pendances | français | article | CC BY-SA
+ressource: Wikipedia, Mock object | https://en.wikipedia.org/wiki/Mock_object | anglais | article | CC BY-SA
+ressource: Wikipedia, Test double | https://en.wikipedia.org/wiki/Test_double | anglais | article | CC BY-SA

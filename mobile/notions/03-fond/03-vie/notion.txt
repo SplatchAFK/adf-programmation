@@ -1,0 +1,10 @@
+titre: La vie d'une application
+genre: liens
+
+ressource: Android Developers, Cycle de vie d'une activité | https://developer.android.com/guide/components/activities/activity-lifecycle?hl=fr | français | cours | CC BY
+ressource: Android Developers, Guide de l'architecture des applications | https://developer.android.com/topic/architecture?hl=fr | français | cours | CC BY
+ressource: Android Developers, Présentation des tâches en arrière-plan | https://developer.android.com/guide/background?hl=fr | français | cours | CC BY
+ressource: Documentation de Flutter, Architecting Flutter apps | https://docs.flutter.dev/app-architecture | anglais | cours | CC BY
+ressource: Wikipédia, Android | https://fr.wikipedia.org/wiki/Android | français | article | CC BY-SA
+ressource: Wikipedia, Android (operating system) | https://en.wikipedia.org/wiki/Android_(operating_system) | anglais | article | CC BY-SA
+ressource: Wikipedia, Mobile operating system | https://en.wikipedia.org/wiki/Mobile_operating_system | anglais | article | CC BY-SA

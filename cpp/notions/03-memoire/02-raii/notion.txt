@@ -1,0 +1,11 @@
+titre: Laisser l'objet ranger derrière lui
+genre: liens
+
+ressource: Wikilivres, Les classes | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_classes | français | cours | CC BY-SA
+ressource: Exercism, Liste chaînée | https://exercism.org/fr/tracks/cpp/exercises/linked-list | français | exercice | MIT
+ressource: Wikipédia, Pointeur intelligent | https://fr.wikipedia.org/wiki/Pointeur_intelligent | français | article | CC BY-SA
+ressource: Wikipedia, Resource acquisition is initialization | https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization | anglais | article | CC BY-SA
+ressource: cppreference, RAII | https://en.cppreference.com/cpp/language/raii | anglais | référence | CC BY-SA
+ressource: cppreference, Destructors | https://en.cppreference.com/cpp/language/destructor | anglais | référence | CC BY-SA
+ressource: cppreference, Std::unique_ptr | https://en.cppreference.com/cpp/memory/unique_ptr | anglais | référence | CC BY-SA
+ressource: cppreference, Std::shared_ptr | https://en.cppreference.com/cpp/memory/shared_ptr | anglais | référence | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Les exceptions
+genre: liens
+
+ressource: Wikilivres, Les exceptions | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_exceptions | français | cours | CC BY-SA
+ressource: Documentation de C#, Exceptions et gestion des exceptions | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/exceptions/ | français | cours | CC BY
+ressource: Documentation de C#, Gestion des exceptions (Guide de programmation C#) | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/exceptions/exception-handling | français | cours | CC BY
+ressource: Wikibooks, Exceptions | https://en.wikibooks.org/wiki/C_Sharp_Programming/Exceptions | anglais | cours | CC BY-SA
+ressource: Exercism, Gestion des erreurs | https://exercism.org/fr/tracks/csharp/exercises/error-handling | français | exercice | MIT
+ressource: Exercism, Bavard | https://exercism.org/fr/tracks/csharp/exercises/wordy | français | exercice | MIT
+ressource: Wikipédia, Système de gestion d'exceptions | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_gestion_d'exceptions | français | article | CC BY-SA

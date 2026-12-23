@@ -1,0 +1,11 @@
+titre: Pourquoi tester
+genre: liens
+
+ressource: Wikilivres, Introduction au test logiciel | https://fr.wikibooks.org/wiki/Introduction_au_test_logiciel | français | cours | CC BY-SA
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Introduction_au_test_logiciel/Introduction | français | cours | CC BY-SA
+ressource: Documentation de .NET, Test dans .NET | https://learn.microsoft.com/fr-fr/dotnet/core/testing/ | français | cours | CC BY
+ressource: Wikibooks, Testing | https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Testing | anglais | cours | CC BY-SA
+ressource: Wikipédia, Test (informatique) | https://fr.wikipedia.org/wiki/Test_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Assurance qualité | https://fr.wikipedia.org/wiki/Assurance_qualit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Software testing | https://en.wikipedia.org/wiki/Software_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Test automation | https://en.wikipedia.org/wiki/Test_automation | anglais | article | CC BY-SA

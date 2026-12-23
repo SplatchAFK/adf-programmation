@@ -1,0 +1,11 @@
+titre: Choisir et répéter
+genre: liens
+
+ressource: Le langage Rust, Les structures de contrôle | https://jimskapt.github.io/rust-book-fr/ch03-05-control-flow.html | français | cours | MIT
+ressource: Le langage Rust, Programmer le jeu du plus ou du moins | https://jimskapt.github.io/rust-book-fr/ch02-00-guessing-game-tutorial.html | français | cours | MIT
+ressource: Exercism, Conjecture de Collatz | https://exercism.org/fr/tracks/rust/exercises/collatz-conjecture | français | exercice | MIT
+ressource: Exercism, Différence de carrés | https://exercism.org/fr/tracks/rust/exercises/difference-of-squares | français | exercice | MIT
+ressource: Rust by Example, Flow of Control | https://doc.rust-lang.org/rust-by-example/flow_control.html | anglais | exemples | MIT
+ressource: Rust by Example, If/else | https://doc.rust-lang.org/rust-by-example/flow_control/if_else.html | anglais | exemples | MIT
+ressource: Rust by Example, For loops | https://doc.rust-lang.org/rust-by-example/flow_control/for.html | anglais | exemples | MIT
+ressource: Rosetta Code, FizzBuzz, Rust | https://rosettacode.org/wiki/FizzBuzz#Rust | anglais | exemples | GNU FDL

@@ -1,0 +1,11 @@
+titre: Décrire un texte
+genre: liens
+
+ressource: Learn Regex, Les expressions régulières en clair | https://github.com/ziishaned/learn-regex/blob/master/translations/README-fr.md | français | cours | MIT
+ressource: MDN, Expressions rationnelles | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Regular_expressions | français | cours | CC BY-SA
+ressource: Documentation de Python, Guide des expressions régulières | https://docs.python.org/fr/3.11/howto/regex.html | français | cours | PSF
+ressource: Wikilivres, Expression régulière | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Expression_r%C3%A9guli%C3%A8re | français | cours | CC BY-SA
+ressource: Wikibooks, Introduction | https://en.wikibooks.org/wiki/Regular_Expressions/Introduction | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Regular expressions | https://rosettacode.org/wiki/Regular_expressions | anglais | exemples | GNU FDL
+ressource: Wikipédia, Expression régulière | https://fr.wikipedia.org/wiki/Expression_r%C3%A9guli%C3%A8re | français | article | CC BY-SA
+ressource: Wikipedia, Regular expression | https://en.wikipedia.org/wiki/Regular_expression | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Arbres de mots
+genre: liens
+
+ressource: CP-Algorithms, Aho-Corasick algorithm | https://cp-algorithms.com/string/aho_corasick.html | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Trie | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/trie | anglais | exemples | MIT
+ressource: Rosetta Code, Textonyms | https://rosettacode.org/wiki/Textonyms | anglais | exemples | GNU FDL
+ressource: Wikipédia, Trie (informatique) | https://fr.wikipedia.org/wiki/Trie_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Arbre radix | https://fr.wikipedia.org/wiki/Arbre_radix | français | article | CC BY-SA
+ressource: Wikipedia, Trie | https://en.wikipedia.org/wiki/Trie | anglais | article | CC BY-SA
+ressource: Wikipedia, Suffix tree | https://en.wikipedia.org/wiki/Suffix_tree | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Les exceptions
+genre: liens
+
+ressource: Wikilivres, Les exceptions | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_exceptions | français | cours | CC BY-SA
+ressource: Exercism, Attaque de la dame | https://exercism.org/fr/tracks/cpp/exercises/queen-attack | français | exercice | MIT
+ressource: Rosetta Code, Exceptions, C++ | https://rosettacode.org/wiki/Exceptions#C++ | anglais | exemples | GNU FDL
+ressource: Wikipédia, Système de gestion d'exceptions | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_gestion_d'exceptions | français | article | CC BY-SA
+ressource: cppreference, Throwing exceptions | https://en.cppreference.com/cpp/language/throw | anglais | référence | CC BY-SA
+ressource: cppreference, Handling exceptions | https://en.cppreference.com/cpp/language/catch | anglais | référence | CC BY-SA
+ressource: cppreference, Noexcept specifier (since C++11) | https://en.cppreference.com/cpp/language/noexcept_spec | anglais | référence | CC BY-SA
+ressource: cppreference, Std::exception | https://en.cppreference.com/cpp/error/exception | anglais | référence | CC BY-SA

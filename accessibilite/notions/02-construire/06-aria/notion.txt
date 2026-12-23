@@ -1,0 +1,10 @@
+titre: ARIA, avec prudence
+genre: liens
+
+ressource: web.dev, ARIA et HTML | https://web.dev/learn/accessibility/aria-html?hl=fr | français | cours | CC BY
+ressource: MDN, Les bases de WAI-ARIA | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Accessibility/WAI-ARIA_basics | français | cours | CC BY-SA
+ressource: web.dev, JavaScript | https://web.dev/learn/accessibility/javascript?hl=fr | français | cours | CC BY
+ressource: MDN, Meilleures pratiques d'accessibilité CSS et JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Accessibility/CSS_and_JavaScript | français | cours | CC BY-SA
+ressource: Wikipédia, Accessible Rich Internet Applications | https://fr.wikipedia.org/wiki/Accessible_Rich_Internet_Applications | français | article | CC BY-SA
+ressource: Wikipedia, WAI-ARIA | https://en.wikipedia.org/wiki/WAI-ARIA | anglais | article | CC BY-SA
+ressource: MDN, ARIA | https://developer.mozilla.org/fr/docs/Web/Accessibility/ARIA | français | référence | CC BY-SA

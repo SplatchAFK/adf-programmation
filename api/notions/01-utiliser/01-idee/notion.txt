@@ -1,0 +1,10 @@
+titre: Deux programmes qui se parlent
+genre: liens
+
+ressource: MDN, Introduction aux API web | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction | français | cours | CC BY-SA
+ressource: MDN, Récupérer des données du serveur | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Network_requests | français | cours | CC BY-SA
+ressource: Programming Historian, Introduction to Populating a Website with API Data | https://programminghistorian.org/en/lessons/introduction-to-populating-a-website-with-api-data | anglais | cours | CC BY
+ressource: Wikipédia, Interface de programmation | https://fr.wikipedia.org/wiki/Interface_de_programmation | français | article | CC BY-SA
+ressource: Wikipédia, Service web | https://fr.wikipedia.org/wiki/Service_web | français | article | CC BY-SA
+ressource: Wikipédia, Representational state transfer | https://fr.wikipedia.org/wiki/Representational_state_transfer | français | article | CC BY-SA
+ressource: Wikipedia, API | https://en.wikipedia.org/wiki/API | anglais | article | CC BY-SA

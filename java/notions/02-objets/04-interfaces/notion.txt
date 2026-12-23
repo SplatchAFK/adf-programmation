@@ -1,0 +1,10 @@
+titre: Promettre avec une interface
+genre: liens
+
+ressource: Wikilivres, Interfaces | https://fr.wikibooks.org/wiki/Programmation_Java/Interfaces | français | cours | CC BY-SA
+ressource: Wikilivres, Classes internes | https://fr.wikibooks.org/wiki/Programmation_Java/Classes_internes | français | cours | CC BY-SA
+ressource: Wikibooks, Interfaces | https://en.wikibooks.org/wiki/Java_Programming/Interfaces | anglais | cours | CC BY-SA
+ressource: Wikibooks, Nested Classes | https://en.wikibooks.org/wiki/Java_Programming/Nested_Classes | anglais | cours | CC BY-SA
+ressource: Exercism, Compétition de télécommande | https://exercism.org/fr/tracks/java/exercises/remote-control-competition | français | exercice | MIT
+ressource: Wikipédia, Interface (programmation orientée objet) | https://fr.wikipedia.org/wiki/Interface_(programmation_orient%C3%A9e_objet) | français | article | CC BY-SA
+ressource: Wikipedia, Interface (Java) | https://en.wikipedia.org/wiki/Interface_(Java) | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Dans un programme
+genre: liens
+
+ressource: Wikilivres, Regex | https://fr.wikibooks.org/wiki/Programmation_Java/Regex | français | cours | CC BY-SA
+ressource: Wikilivres, Expressions rationnelles | https://fr.wikibooks.org/wiki/Programmation_PHP/Expressions_rationnelles | français | cours | CC BY-SA
+ressource: Wikibooks, Regular Expressions | https://en.wikibooks.org/wiki/Regular_Expressions | anglais | cours | CC BY-SA
+ressource: Exercism, Pig Latin | https://exercism.org/fr/tracks/python/exercises/pig-latin | français | exercice | MIT
+ressource: Rosetta Code, Regular expressions | https://rosettacode.org/wiki/Regular_expressions | anglais | exemples | GNU FDL
+ressource: tldr, sed | https://github.com/tldr-pages/tldr/blob/main/pages/common/sed.md | anglais | exemples | CC BY
+ressource: Documentation de Python, re : Opérations à base d'expressions rationnelles | https://docs.python.org/fr/3.11/library/re.html | français | référence | PSF
+ressource: MDN, RegExp | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/RegExp | français | référence | CC BY-SA

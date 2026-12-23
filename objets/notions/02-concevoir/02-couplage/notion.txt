@@ -1,0 +1,10 @@
+titre: Des pièces qui se détachent
+genre: liens
+
+ressource: Wikilivres, Faible couplage | https://fr.wikibooks.org/wiki/Patrons_de_conception/Faible_couplage | français | cours | CC BY-SA
+ressource: Wikilivres, Patrons de conception | https://fr.wikibooks.org/wiki/Patrons_de_conception | français | cours | CC BY-SA
+ressource: Java Design Patterns, Dependency injection | https://github.com/iluwatar/java-design-patterns/tree/master/dependency-injection | anglais | exemples | MIT
+ressource: Wikipédia, Couplage (informatique) | https://fr.wikipedia.org/wiki/Couplage_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Cohésion (informatique) | https://fr.wikipedia.org/wiki/Coh%C3%A9sion_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Injection de dépendances | https://fr.wikipedia.org/wiki/Injection_de_d%C3%A9pendances | français | article | CC BY-SA
+ressource: Wikipedia, Loose coupling | https://en.wikipedia.org/wiki/Loose_coupling | anglais | article | CC BY-SA

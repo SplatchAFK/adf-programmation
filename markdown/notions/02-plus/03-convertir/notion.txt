@@ -1,0 +1,11 @@
+titre: Le transformer
+genre: liens
+
+ressource: Programming Historian, Rédaction durable avec Pandoc et Markdown | https://programminghistorian.org/fr/lecons/redaction-durable-avec-pandoc-et-markdown | français | cours | CC BY
+ressource: Markdown Guide, How Does it Work? | https://www.markdownguide.org/getting-started/#how-does-it-work | anglais | cours | CC BY-SA
+ressource: Programming Historian, Building a static website with Jekyll and GitHub Pages | https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages | anglais | cours | CC BY
+ressource: tldr, pandoc | https://github.com/tldr-pages/tldr/blob/main/pages/common/pandoc.md | anglais | exemples | CC BY
+ressource: Wikipédia, Pandoc | https://fr.wikipedia.org/wiki/Pandoc | français | article | CC BY-SA
+ressource: Wikipédia, Jekyll (logiciel) | https://fr.wikipedia.org/wiki/Jekyll_(logiciel) | français | article | CC BY-SA
+ressource: Wikipedia, Pandoc | https://en.wikipedia.org/wiki/Pandoc | anglais | article | CC BY-SA
+ressource: Wikipedia, Static site generator | https://en.wikipedia.org/wiki/Static_site_generator | anglais | article | CC BY-SA

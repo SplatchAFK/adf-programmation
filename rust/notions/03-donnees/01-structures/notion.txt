@@ -1,0 +1,11 @@
+titre: Structures et énumérations
+genre: liens
+
+ressource: Le langage Rust, Définir et instancier des structures | https://jimskapt.github.io/rust-book-fr/ch05-01-defining-structs.html | français | cours | MIT
+ressource: Le langage Rust, Un exemple de programme qui utilise des structures | https://jimskapt.github.io/rust-book-fr/ch05-02-example-structs.html | français | cours | MIT
+ressource: Le langage Rust, Définir une énumération | https://jimskapt.github.io/rust-book-fr/ch06-01-defining-an-enum.html | français | cours | MIT
+ressource: Exercism, Horloge | https://exercism.org/fr/tracks/rust/exercises/clock | français | exercice | MIT
+ressource: Exercism, Statistiques de santé | https://exercism.org/fr/tracks/rust/exercises/health-statistics | français | exercice | MIT
+ressource: Rust by Example, Structures | https://doc.rust-lang.org/rust-by-example/custom_types/structs.html | anglais | exemples | MIT
+ressource: Rust by Example, Enums | https://doc.rust-lang.org/rust-by-example/custom_types/enum.html | anglais | exemples | MIT
+ressource: Wikipédia, Type algébrique de données | https://fr.wikipedia.org/wiki/Type_alg%C3%A9brique_de_donn%C3%A9es | français | article | CC BY-SA

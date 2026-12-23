@@ -1,0 +1,11 @@
+titre: Un écran facile à comprendre
+genre: liens
+
+ressource: web.dev, Interaction | https://web.dev/learn/design/interaction?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Utilisabilité | https://fr.wikipedia.org/wiki/Utilisabilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Expérience utilisateur | https://fr.wikipedia.org/wiki/Exp%C3%A9rience_utilisateur | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Fitts | https://fr.wikipedia.org/wiki/Loi_de_Fitts | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Hick | https://fr.wikipedia.org/wiki/Loi_de_Hick | français | article | CC BY-SA
+ressource: Wikipédia, Affordance | https://fr.wikipedia.org/wiki/Affordance | français | article | CC BY-SA
+ressource: Wikipedia, Usability | https://en.wikipedia.org/wiki/Usability | anglais | article | CC BY-SA
+ressource: Wikipedia, Heuristic evaluation | https://en.wikipedia.org/wiki/Heuristic_evaluation | anglais | article | CC BY-SA

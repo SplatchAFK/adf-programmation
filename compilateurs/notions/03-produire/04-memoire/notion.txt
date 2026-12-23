@@ -1,0 +1,10 @@
+titre: Ranger la mémoire
+genre: liens
+
+ressource: Le langage Rust, Qu'est-ce que la possession ? | https://jimskapt.github.io/rust-book-fr/ch04-01-what-is-ownership.html | français | cours | MIT
+ressource: Wikibooks, Garbage Collection | https://en.wikibooks.org/wiki/Memory_Management/Garbage_Collection | anglais | cours | CC BY-SA
+ressource: Wikipédia, Ramasse-miettes (informatique) | https://fr.wikipedia.org/wiki/Ramasse-miettes_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Tas (allocation dynamique) | https://fr.wikipedia.org/wiki/Tas_(allocation_dynamique) | français | article | CC BY-SA
+ressource: Wikipedia, Garbage collection (computer science) | https://en.wikipedia.org/wiki/Garbage_collection_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Tracing garbage collection | https://en.wikipedia.org/wiki/Tracing_garbage_collection | anglais | article | CC BY-SA
+ressource: Wikipedia, Reference counting | https://en.wikipedia.org/wiki/Reference_counting | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Sans piéger personne
+genre: liens
+
+ressource: web.dev, Learn Privacy | https://web.dev/learn/privacy/?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Dark pattern | https://fr.wikipedia.org/wiki/Dark_pattern | français | article | CC BY-SA
+ressource: Wikipédia, Économie de l'attention | https://fr.wikipedia.org/wiki/%C3%89conomie_de_l'attention | français | article | CC BY-SA
+ressource: Wikipedia, Dark pattern | https://en.wikipedia.org/wiki/Dark_pattern | anglais | article | CC BY-SA
+ressource: Wikipedia, Persuasive technology | https://en.wikipedia.org/wiki/Persuasive_technology | anglais | article | CC BY-SA
+ressource: Wikipedia, Nudge theory | https://en.wikipedia.org/wiki/Nudge_theory | anglais | article | CC BY-SA
+ressource: Wikipedia, User-centered design | https://en.wikipedia.org/wiki/User-centered_design | anglais | article | CC BY-SA

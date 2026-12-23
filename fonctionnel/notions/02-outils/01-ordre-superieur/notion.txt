@@ -1,0 +1,10 @@
+titre: Des fonctions qui prennent des fonctions
+genre: liens
+
+ressource: Documentation de Python, Guide pratique : programmation fonctionnelle | https://docs.python.org/fr/3.11/howto/functional.html | français | cours | PSF
+ressource: MDN, Fonctions | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Functions | français | cours | CC BY-SA
+ressource: Wikibooks, Higher-order functions | https://en.wikibooks.org/wiki/Haskell/Higher-order_functions | anglais | cours | CC BY-SA
+ressource: Exercism, Accumule | https://exercism.org/fr/tracks/haskell/exercises/accumulate | français | exercice | MIT
+ressource: Rosetta Code, Higher-order functions | https://rosettacode.org/wiki/Higher-order_functions | anglais | exemples | GNU FDL
+ressource: Wikipédia, Fonction d'ordre supérieur | https://fr.wikipedia.org/wiki/Fonction_d'ordre_sup%C3%A9rieur | français | article | CC BY-SA
+ressource: Wikipédia, Fonction anonyme | https://fr.wikipedia.org/wiki/Fonction_anonyme | français | article | CC BY-SA

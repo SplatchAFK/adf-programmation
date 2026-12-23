@@ -1,0 +1,11 @@
+titre: Listes chaînées
+genre: liens
+
+ressource: Wikilivres, Les listes simples | https://fr.wikibooks.org/wiki/Structures_de_donn%C3%A9es_en_C/Les_listes_simples | français | cours | CC BY-SA
+ressource: Wikibooks, LinkedLists | https://en.wikibooks.org/wiki/Data_Structures/LinkedLists | anglais | cours | CC BY-SA
+ressource: Exercism, Liste chaînée | https://exercism.org/fr/tracks/python/exercises/linked-list | français | exercice | MIT
+ressource: Exercism, Liste chaînée simple | https://exercism.org/fr/tracks/python/exercises/simple-linked-list | français | exercice | MIT
+ressource: JavaScript Algorithms, Linked list | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/linked-list | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Doubly linked list | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/doubly-linked-list | anglais | exemples | MIT
+ressource: Rosetta Code, Singly-linked list/Element definition | https://rosettacode.org/wiki/Singly-linked_list/Element_definition | anglais | exemples | GNU FDL
+ressource: Wikipédia, Liste chaînée | https://fr.wikipedia.org/wiki/Liste_cha%C3%AEn%C3%A9e | français | article | CC BY-SA

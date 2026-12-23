@@ -1,0 +1,11 @@
+titre: Traits et types génériques
+genre: liens
+
+ressource: Le langage Rust, Les types de données génériques | https://jimskapt.github.io/rust-book-fr/ch10-01-syntax.html | français | cours | MIT
+ressource: Le langage Rust, Définir des comportements partagés avec les traits | https://jimskapt.github.io/rust-book-fr/ch10-02-traits.html | français | cours | MIT
+ressource: Exercism, Triangle | https://exercism.org/fr/tracks/rust/exercises/triangle | français | exercice | MIT
+ressource: Rust by Example, Traits | https://doc.rust-lang.org/rust-by-example/trait.html | anglais | exemples | MIT
+ressource: Rust by Example, Generics | https://doc.rust-lang.org/rust-by-example/generics.html | anglais | exemples | MIT
+ressource: Rust by Example, Derive | https://doc.rust-lang.org/rust-by-example/trait/derive.html | anglais | exemples | MIT
+ressource: Wikipédia, Généricité | https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ricit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Trait (computer programming) | https://en.wikipedia.org/wiki/Trait_(computer_programming) | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Fabriquer des objets
+genre: liens
+
+ressource: Wikilivres, Fabrique | https://fr.wikibooks.org/wiki/Patrons_de_conception/Fabrique | français | cours | CC BY-SA
+ressource: Wikilivres, Singleton | https://fr.wikibooks.org/wiki/Patrons_de_conception/Singleton | français | cours | CC BY-SA
+ressource: Java Design Patterns, Factory method | https://github.com/iluwatar/java-design-patterns/tree/master/factory-method | anglais | exemples | MIT
+ressource: Java Design Patterns, Builder | https://github.com/iluwatar/java-design-patterns/tree/master/builder | anglais | exemples | MIT
+ressource: Java Design Patterns, Singleton | https://github.com/iluwatar/java-design-patterns/tree/master/singleton | anglais | exemples | MIT
+ressource: Wikipédia, Patron de conception | https://fr.wikipedia.org/wiki/Patron_de_conception | français | article | CC BY-SA
+ressource: Wikipédia, Fabrique (patron de conception) | https://fr.wikipedia.org/wiki/Fabrique_(patron_de_conception) | français | article | CC BY-SA
+ressource: Wikipédia, Singleton (patron de conception) | https://fr.wikipedia.org/wiki/Singleton_(patron_de_conception) | français | article | CC BY-SA

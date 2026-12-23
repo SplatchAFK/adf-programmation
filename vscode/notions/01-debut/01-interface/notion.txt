@@ -1,0 +1,12 @@
+titre: Prendre ses repères
+genre: liens
+
+ressource: Documentation de .NET, Tutoriel : Créer une application console .NET | https://learn.microsoft.com/fr-fr/dotnet/core/tutorials/with-visual-studio-code | français | cours | CC BY
+ressource: Documentation de VS Code, Tutorial: Agentic coding in VS Code | https://code.visualstudio.com/docs/getstarted/getting-started | anglais | cours | CC BY
+ressource: Documentation de VS Code, User interface | https://code.visualstudio.com/docs/getstarted/userinterface | anglais | cours | CC BY
+ressource: Documentation de VS Code, Basic editing | https://code.visualstudio.com/docs/editing/codebasics | anglais | cours | CC BY
+ressource: Documentation de VS Code, Visual Studio Code tips and tricks | https://code.visualstudio.com/docs/getstarted/tips-and-tricks | anglais | cours | CC BY
+ressource: Wikipédia, Visual Studio Code | https://fr.wikipedia.org/wiki/Visual_Studio_Code | français | article | CC BY-SA
+ressource: Wikipédia, Environnement de développement | https://fr.wikipedia.org/wiki/Environnement_de_d%C3%A9veloppement | français | article | CC BY-SA
+ressource: Wikipédia, Éditeur de texte | https://fr.wikipedia.org/wiki/%C3%89diteur_de_texte | français | article | CC BY-SA
+ressource: ArchWiki, Visual Studio Code | https://wiki.archlinux.org/title/Visual_Studio_Code | anglais | référence | GNU FDL

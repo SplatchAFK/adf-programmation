@@ -1,0 +1,13 @@
+titre: Ne pas se répéter
+genre: liens
+
+ressource: Wikibooks, Testing/Refactoring | https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Testing/Refactoring | anglais | cours | CC BY-SA
+ressource: Clean Code Python, Don't repeat yourself (DRY) | https://github.com/zedr/clean-code-python#dont-repeat-yourself-dry | anglais | exemples | MIT
+ressource: Wikipédia, Ne vous répétez pas | https://fr.wikipedia.org/wiki/Ne_vous_r%C3%A9p%C3%A9tez_pas | français | article | CC BY-SA
+ressource: Wikipédia, Duplication de code | https://fr.wikipedia.org/wiki/Duplication_de_code | français | article | CC BY-SA
+ressource: Wikipédia, Principe KISS | https://fr.wikipedia.org/wiki/Principe_KISS | français | article | CC BY-SA
+ressource: Wikipedia, Don't repeat yourself | https://en.wikipedia.org/wiki/Don't_repeat_yourself | anglais | article | CC BY-SA
+ressource: Wikipedia, Rule of three (computer programming) | https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Duplicate code | https://en.wikipedia.org/wiki/Duplicate_code | anglais | article | CC BY-SA
+ressource: Wikipedia, KISS principle | https://en.wikipedia.org/wiki/KISS_principle | anglais | article | CC BY-SA
+ressource: Wikipedia, You aren't gonna need it | https://en.wikipedia.org/wiki/You_aren't_gonna_need_it | anglais | article | CC BY-SA

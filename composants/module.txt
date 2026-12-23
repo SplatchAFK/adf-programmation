@@ -1,0 +1,9 @@
+id: composants
+genre: cursus
+nom: Interfaces par composants
+description: Construire un écran avec des pièces réutilisables.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: vivant | Des écrans vivants
+groupe: dehors | Avec le monde extérieur

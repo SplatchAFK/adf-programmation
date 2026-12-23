@@ -1,0 +1,10 @@
+titre: Se retrouver dans un gros projet
+genre: liens
+
+ressource: Documentation de VS Code, Code Navigation | https://code.visualstudio.com/docs/editing/editingevolved | anglais | cours | CC BY
+ressource: Documentation de VS Code, IntelliSense | https://code.visualstudio.com/docs/editing/intellisense | anglais | cours | CC BY
+ressource: Documentation de VS Code, Refactoring | https://code.visualstudio.com/docs/editing/refactoring | anglais | cours | CC BY
+ressource: Documentation de VS Code, What is a VS Code workspace? | https://code.visualstudio.com/docs/editing/workspaces/workspaces | anglais | cours | CC BY
+ressource: Documentation de VS Code, Integrate with External Tools via Tasks | https://code.visualstudio.com/docs/debugtest/tasks | anglais | cours | CC BY
+ressource: Wikipédia, Réusinage de code | https://fr.wikipedia.org/wiki/R%C3%A9usinage_de_code | français | article | CC BY-SA
+ressource: Wikipedia, Code refactoring | https://en.wikipedia.org/wiki/Code_refactoring | anglais | article | CC BY-SA

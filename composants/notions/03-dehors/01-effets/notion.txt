@@ -1,0 +1,10 @@
+titre: Se brancher ailleurs
+genre: liens
+
+ressource: React, Synchroniser grâce aux Effets | https://fr.react.dev/learn/synchronizing-with-effects | français | cours | CC BY
+ressource: React, Vous n’avez pas forcément besoin d’un Effet | https://fr.react.dev/learn/you-might-not-need-an-effect | français | cours | CC BY
+ressource: React, Cycle de vie des Effets réactifs | https://fr.react.dev/learn/lifecycle-of-reactive-effects | français | cours | CC BY
+ressource: Vue, Les hooks du cycle de vie ​ | https://fr.vuejs.org/guide/essentials/lifecycle.html | français | cours | CC BY
+ressource: Vue, Observateurs ​ | https://fr.vuejs.org/guide/essentials/watchers.html | français | cours | CC BY
+ressource: MDN, Utiliser l'API Fetch | https://developer.mozilla.org/fr/docs/Web/API/Fetch_API/Using_Fetch | français | cours | CC BY-SA
+ressource: Wikipedia, Side effect (computer science) | https://en.wikipedia.org/wiki/Side_effect_(computer_science) | anglais | article | CC BY-SA

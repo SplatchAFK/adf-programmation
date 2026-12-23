@@ -1,0 +1,12 @@
+titre: Un style pour toute l'équipe
+genre: liens
+
+ressource: Wikibooks, Implementation/Code Convention | https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Implementation/Code_Convention | anglais | cours | CC BY-SA
+ressource: Wikibooks, Tools/Static Code Analysis | https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Tools/Static_Code_Analysis | anglais | cours | CC BY-SA
+ressource: Clean Code Python | https://github.com/zedr/clean-code-python | anglais | exemples | MIT
+ressource: Wikipédia, Style d'indentation | https://fr.wikipedia.org/wiki/Style_d'indentation | français | article | CC BY-SA
+ressource: Wikipedia, Programming style | https://en.wikipedia.org/wiki/Programming_style | anglais | article | CC BY-SA
+ressource: Wikipedia, Indentation style | https://en.wikipedia.org/wiki/Indentation_style | anglais | article | CC BY-SA
+ressource: Google, guides de style, Google C++ Style Guide | https://google.github.io/styleguide/cppguide.html | anglais | référence | CC BY
+ressource: Google, guides de style, Shell Style Guide | https://google.github.io/styleguide/shellguide.html | anglais | référence | CC BY
+ressource: Google, guides de style, Google Python Style Guide | https://google.github.io/styleguide/pyguide.html | anglais | référence | CC BY

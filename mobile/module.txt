@@ -1,0 +1,10 @@
+id: mobile
+genre: cursus
+nom: Applications mobiles
+description: De l'idée à l'application dans ta poche.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | Avant de coder
+groupe: ecran | L'écran
+groupe: fond | Derrière l'écran
+groupe: sortir | La sortir

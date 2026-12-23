@@ -1,0 +1,10 @@
+titre: Cacher ce qui doit l'être
+genre: liens
+
+ressource: Wikilivres, Encapsulation | https://fr.wikibooks.org/wiki/Programmation_Java/Encapsulation | français | cours | CC BY-SA
+ressource: Wikilivres, Modificateur | https://fr.wikibooks.org/wiki/Programmation_Java/Modificateur | français | cours | CC BY-SA
+ressource: Wikilivres, Paquetages | https://fr.wikibooks.org/wiki/Programmation_Java/Paquetages | français | cours | CC BY-SA
+ressource: Wikibooks, Scope | https://en.wikibooks.org/wiki/Java_Programming/Scope | anglais | cours | CC BY-SA
+ressource: Exercism, Compte bancaire | https://exercism.org/fr/tracks/java/exercises/bank-account | français | exercice | MIT
+ressource: Exercism, Nom de robot | https://exercism.org/fr/tracks/java/exercises/robot-name | français | exercice | MIT
+ressource: Wikipédia, Encapsulation (programmation) | https://fr.wikipedia.org/wiki/Encapsulation_(programmation) | français | article | CC BY-SA

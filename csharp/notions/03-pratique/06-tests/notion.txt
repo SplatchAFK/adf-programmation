@@ -1,0 +1,9 @@
+titre: Tester et déboguer
+genre: liens
+
+ressource: Documentation de .NET, Test dans .NET | https://learn.microsoft.com/fr-fr/dotnet/core/testing/ | français | cours | CC BY
+ressource: Documentation de .NET, Test avec « dotnet test » | https://learn.microsoft.com/fr-fr/dotnet/core/testing/unit-testing-with-dotnet-test | français | cours | CC BY
+ressource: Documentation de .NET, Meilleures pratiques de test unitaire pour .NET | https://learn.microsoft.com/fr-fr/dotnet/core/testing/unit-testing-best-practices | français | cours | CC BY
+ressource: Documentation de .NET, Tutoriel : Déboguer une application console .NET | https://learn.microsoft.com/fr-fr/dotnet/core/tutorials/debugging-with-visual-studio-code | français | cours | CC BY
+ressource: Wikilivres, Documentation XML des classes | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Documentation_XML_des_classes | français | cours | CC BY-SA
+ressource: Wikipédia, Test unitaire | https://fr.wikipedia.org/wiki/Test_unitaire | français | article | CC BY-SA

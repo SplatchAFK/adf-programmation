@@ -1,0 +1,10 @@
+titre: Début, fin et bords
+genre: liens
+
+ressource: MDN, Assertions | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Regular_expressions/Assertions | français | cours | CC BY-SA
+ressource: Documentation de Python, Guide des expressions régulières | https://docs.python.org/fr/3.11/howto/regex.html | français | cours | PSF
+ressource: Learn Regex, Les expressions régulières en clair | https://github.com/ziishaned/learn-regex/blob/master/translations/README-fr.md | français | cours | MIT
+ressource: Linux Goffinet, Outils avancés de traitement du texte | https://linux.goffinet.org/administration/traitement-du-texte/outils-avances-traitement-du-texte/ | français | cours | CC BY-SA
+ressource: Wikibooks, POSIX-Extended Regular Expressions | https://en.wikibooks.org/wiki/Regular_Expressions/POSIX-Extended_Regular_Expressions | anglais | cours | CC BY-SA
+ressource: Wikibooks, Syntaxes | https://en.wikibooks.org/wiki/Regular_Expressions/Syntaxes | anglais | cours | CC BY-SA
+ressource: tldr, grep | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/grep.md | français | exemples | CC BY

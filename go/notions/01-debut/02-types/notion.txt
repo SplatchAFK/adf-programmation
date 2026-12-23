@@ -1,0 +1,9 @@
+titre: Types et variables
+genre: liens
+
+ressource: Documentation de Go, Data | https://go.dev/doc/effective_go#data | anglais | cours | CC BY
+ressource: Learn Go with tests, Integers | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/integers | anglais | cours | MIT
+ressource: Exercism, Les lasagnes magnifiques de Gopher | https://exercism.org/fr/tracks/go/exercises/lasagna | français | exercice | MIT
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/go/exercises/leap | français | exercice | MIT
+ressource: Rosetta Code, Variables, Go | https://rosettacode.org/wiki/Variables#Go | anglais | exemples | GNU FDL
+ressource: Wikipedia, Go (programming language) | https://en.wikipedia.org/wiki/Go_(programming_language) | anglais | article | CC BY-SA

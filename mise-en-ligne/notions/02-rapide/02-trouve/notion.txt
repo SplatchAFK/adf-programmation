@@ -1,0 +1,10 @@
+titre: Se faire trouver
+genre: liens
+
+ressource: web.dev, Metadata | https://web.dev/learn/html/metadata?hl=fr | français | cours | CC BY
+ressource: web.dev, Structure du document | https://web.dev/learn/html/document-structure?hl=fr | français | cours | CC BY
+ressource: MDN, robots.txt configuration | https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/Robots_txt | anglais | cours | CC BY-SA
+ressource: Wikipédia, Optimisation pour les moteurs de recherche | https://fr.wikipedia.org/wiki/Optimisation_pour_les_moteurs_de_recherche | français | article | CC BY-SA
+ressource: Wikipédia, Protocole d'exclusion des robots | https://fr.wikipedia.org/wiki/Protocole_d'exclusion_des_robots | français | article | CC BY-SA
+ressource: Wikipédia, Sitemaps | https://fr.wikipedia.org/wiki/Sitemaps | français | article | CC BY-SA
+ressource: MDN, SEO | https://developer.mozilla.org/fr/docs/Glossary/SEO | français | référence | CC BY-SA

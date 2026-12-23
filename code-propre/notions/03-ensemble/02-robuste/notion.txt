@@ -1,0 +1,9 @@
+titre: Prévoir les surprises
+genre: liens
+
+ressource: Wikilivres, Exceptions | https://fr.wikibooks.org/wiki/Programmation_Python/Exceptions | français | cours | CC BY-SA
+ressource: Clean Code Python | https://github.com/zedr/clean-code-python | anglais | exemples | MIT
+ressource: Wikipédia, Programmation par contrat | https://fr.wikipedia.org/wiki/Programmation_par_contrat | français | article | CC BY-SA
+ressource: Wikipedia, Defensive programming | https://en.wikipedia.org/wiki/Defensive_programming | anglais | article | CC BY-SA
+ressource: Wikipedia, Fail-fast system | https://en.wikipedia.org/wiki/Fail-fast_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Robustness principle | https://en.wikipedia.org/wiki/Robustness_principle | anglais | article | CC BY-SA

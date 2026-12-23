@@ -1,0 +1,11 @@
+titre: Vérifier avant de montrer
+genre: liens
+
+ressource: MDN, Outils et tests | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Testing | français | cours | CC BY-SA
+ressource: MDN, Déboguer de l'HTML | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Structuring_content/Debugging_HTML | français | cours | CC BY-SA
+ressource: web.dev, Tests manuels d'accessibilité | https://web.dev/learn/accessibility/test-manual?hl=fr | français | cours | CC BY
+ressource: web.dev, Pourquoi la vitesse est-elle importante ? | https://web.dev/learn/performance/why-speed-matters?hl=fr | français | cours | CC BY
+ressource: Wikipédia, World Wide Web Consortium | https://fr.wikipedia.org/wiki/World_Wide_Web_Consortium | français | article | CC BY-SA
+ressource: Wikipedia, W3C Markup Validation Service | https://en.wikipedia.org/wiki/W3C_Markup_Validation_Service | anglais | article | CC BY-SA
+ressource: Wikipedia, Web accessibility | https://en.wikipedia.org/wiki/Web_accessibility | anglais | article | CC BY-SA
+ressource: Wikipedia, Link rot | https://en.wikipedia.org/wiki/Link_rot | anglais | article | CC BY-SA

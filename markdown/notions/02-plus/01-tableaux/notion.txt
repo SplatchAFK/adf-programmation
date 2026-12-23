@@ -1,0 +1,12 @@
+titre: Tableaux, cases et code
+genre: liens
+
+ressource: Documentation de GitHub, Organisation des informations avec des tables | https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables | français | cours | CC BY
+ressource: Documentation de GitHub, Création et mise en évidence de blocs de code | https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks | français | cours | CC BY
+ressource: Documentation de GitHub, À propos des listes de tâches | https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/about-tasklists | français | cours | CC BY
+ressource: Markdown Guide, Extended Syntax | https://www.markdownguide.org/extended-syntax/ | anglais | cours | CC BY-SA
+ressource: tldr, pandoc | https://github.com/tldr-pages/tldr/blob/main/pages/common/pandoc.md | anglais | exemples | CC BY
+ressource: Wikipédia, Coloration syntaxique | https://fr.wikipedia.org/wiki/Coloration_syntaxique | français | article | CC BY-SA
+ressource: Wikipédia, Markdown | https://fr.wikipedia.org/wiki/Markdown | français | article | CC BY-SA
+ressource: Wikipedia, Syntax highlighting | https://en.wikipedia.org/wiki/Syntax_highlighting | anglais | article | CC BY-SA
+ressource: CommonMark, 4.5Fenced code blocks | https://spec.commonmark.org/0.31.2/#fenced-code-blocks | anglais | référence | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Donner les arguments un par un
+genre: liens
+
+ressource: Wikibooks, More on functions | https://en.wikibooks.org/wiki/Haskell/More_on_functions | anglais | cours | CC BY-SA
+ressource: Wikibooks, Higher-order functions | https://en.wikibooks.org/wiki/Haskell/Higher-order_functions | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Currying | https://rosettacode.org/wiki/Currying | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Partial function application | https://rosettacode.org/wiki/Partial_function_application | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Function composition | https://rosettacode.org/wiki/Function_composition | anglais | exemples | GNU FDL
+ressource: Wikipédia, Curryfication | https://fr.wikipedia.org/wiki/Curryfication | français | article | CC BY-SA
+ressource: Wikipédia, Composition de fonctions | https://fr.wikipedia.org/wiki/Composition_de_fonctions | français | article | CC BY-SA

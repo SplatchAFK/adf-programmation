@@ -1,0 +1,11 @@
+titre: Pour qui, pour quoi
+genre: liens
+
+ressource: Wikilivres, Concevoir du code de haute qualité | https://fr.wikibooks.org/wiki/Programmation_PHP/Concevoir_du_code_de_haute_qualit%C3%A9 | français | cours | CC BY-SA
+ressource: Guides open source, Lancer un projet Open Source | https://opensource.guide/fr/starting-a-project/ | français | cours | CC BY
+ressource: Documentation de GitHub, À propos du fichier README d’un référentiel | https://docs.github.com/fr/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes | français | cours | CC BY
+ressource: Wikipédia, Documentation logicielle | https://fr.wikipedia.org/wiki/Documentation_logicielle | français | article | CC BY-SA
+ressource: Wikipédia, Rédaction technique | https://fr.wikipedia.org/wiki/R%C3%A9daction_technique | français | article | CC BY-SA
+ressource: Wikipedia, Software documentation | https://en.wikipedia.org/wiki/Software_documentation | anglais | article | CC BY-SA
+ressource: Wikipedia, Technical writing | https://en.wikipedia.org/wiki/Technical_writing | anglais | article | CC BY-SA
+ressource: Wikipedia, User guide | https://en.wikipedia.org/wiki/User_guide | anglais | article | CC BY-SA

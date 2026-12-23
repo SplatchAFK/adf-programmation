@@ -1,0 +1,12 @@
+titre: Listes, textes et tables
+genre: liens
+
+ressource: Le langage Rust, Stocker des listes de valeurs avec des vecteurs | https://jimskapt.github.io/rust-book-fr/ch08-01-vectors.html | français | cours | MIT
+ressource: Le langage Rust, Stocker du texte encodé en UTF-8 avec les Strings | https://jimskapt.github.io/rust-book-fr/ch08-02-strings.html | français | cours | MIT
+ressource: Le langage Rust, Stocker des clés associées à des valeurs dans des tables de hachage | https://jimskapt.github.io/rust-book-fr/ch08-03-hash-maps.html | français | cours | MIT
+ressource: Exercism, Comptage de mots | https://exercism.org/fr/tracks/rust/exercises/word-count | français | exercice | MIT
+ressource: Exercism, Anagramme | https://exercism.org/fr/tracks/rust/exercises/anagram | français | exercice | MIT
+ressource: Rust by Example, Vectors | https://doc.rust-lang.org/rust-by-example/std/vec.html | anglais | exemples | MIT
+ressource: Rust by Example, HashMap | https://doc.rust-lang.org/rust-by-example/std/hash.html | anglais | exemples | MIT
+ressource: Rust by Example, Strings | https://doc.rust-lang.org/rust-by-example/std/str.html | anglais | exemples | MIT
+ressource: Rosetta Code, Associative array/Creation, Rust | https://rosettacode.org/wiki/Associative_array/Creation#Rust | anglais | exemples | GNU FDL

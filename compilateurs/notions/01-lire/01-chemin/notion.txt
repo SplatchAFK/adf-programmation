@@ -1,0 +1,9 @@
+titre: Du texte à l'exécution
+genre: liens
+
+ressource: Tutoriel de LLVM, My First Language Frontend with LLVM Tutorial | https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html | anglais | cours | Apache 2.0
+ressource: Wikibooks, Introduction | https://en.wikibooks.org/wiki/Compiler_Construction/Introduction | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Compiler/lexical analyzer | https://rosettacode.org/wiki/Compiler/lexical_analyzer | anglais | exemples | GNU FDL
+ressource: Wikipédia, Compilateur | https://fr.wikipedia.org/wiki/Compilateur | français | article | CC BY-SA
+ressource: Wikipédia, Interprète (informatique) | https://fr.wikipedia.org/wiki/Interpr%C3%A8te_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Compiler | https://en.wikipedia.org/wiki/Compiler | anglais | article | CC BY-SA

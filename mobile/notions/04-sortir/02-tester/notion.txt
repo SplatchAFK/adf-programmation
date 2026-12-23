@@ -1,0 +1,11 @@
+titre: Tester sur de vrais appareils
+genre: liens
+
+ressource: Android Developers, Principes de base des tests des applications Android | https://developer.android.com/training/testing/fundamentals?hl=fr | français | cours | CC BY
+ressource: Android Developers, Exécuter des applications sur Android Emulator | https://developer.android.com/studio/run/emulator?hl=fr | français | cours | CC BY
+ressource: Documentation de Flutter, Testing Flutter apps | https://docs.flutter.dev/testing/overview | anglais | cours | CC BY
+ressource: Documentation de Flutter, Debug Flutter apps | https://docs.flutter.dev/testing/debugging | anglais | cours | CC BY
+ressource: tldr, adb | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/adb.md | français | exemples | CC BY
+ressource: Wikipédia, Émulation | https://fr.wikipedia.org/wiki/%C3%89mulation | français | article | CC BY-SA
+ressource: Wikipedia, Software testing | https://en.wikipedia.org/wiki/Software_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Android Debug Bridge | https://en.wikipedia.org/wiki/Android_Debug_Bridge | anglais | article | CC BY-SA

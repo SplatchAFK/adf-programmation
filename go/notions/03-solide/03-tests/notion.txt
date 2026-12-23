@@ -1,0 +1,11 @@
+titre: Tester et mesurer
+genre: liens
+
+ressource: Documentation de Go, Add a test | https://go.dev/doc/tutorial/add-a-test | anglais | cours | CC BY
+ressource: Documentation de Go, Tutorial: Getting started with fuzzing | https://go.dev/doc/tutorial/fuzz | anglais | cours | CC BY
+ressource: Learn Go with tests, Mocking | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/mocking | anglais | cours | MIT
+ressource: Learn Go with tests, Refactoring Checklist | https://quii.gitbook.io/learn-go-with-tests/testing-fundamentals/refactoring-checklist | anglais | cours | MIT
+ressource: Documentation de Go, Using Subtests and Sub-benchmarks | https://go.dev/blog/subtests | anglais | cours | CC BY
+ressource: Exercism, Gigaseconde | https://exercism.org/fr/tracks/go/exercises/gigasecond | français | exercice | MIT
+ressource: Wikipédia, Test unitaire | https://fr.wikipedia.org/wiki/Test_unitaire | français | article | CC BY-SA
+ressource: Wikipédia, Fuzzing | https://fr.wikipedia.org/wiki/Fuzzing | français | article | CC BY-SA

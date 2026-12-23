@@ -1,0 +1,10 @@
+titre: Comment marche le web
+genre: liens
+
+ressource: MDN, Comment fonctionne le Web | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works | français | cours | CC BY-SA
+ressource: MDN, Comment les navigateurs chargent les sites web | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Web_standards/How_browsers_load_websites | français | cours | CC BY-SA
+ressource: MDN, Qu'est-ce qu'un serveur web ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server | français | cours | CC BY-SA
+ressource: Microsoft, Web Dev for Beginners, Intro to programming languages | https://github.com/microsoft/Web-Dev-For-Beginners/blob/main/1-getting-started-lessons/1-intro-to-programming-languages/README.md | anglais | cours | MIT
+ressource: Wikipédia, World Wide Web | https://fr.wikipedia.org/wiki/World_Wide_Web | français | article | CC BY-SA
+ressource: Wikipédia, Site web | https://fr.wikipedia.org/wiki/Site_web | français | article | CC BY-SA
+ressource: Wikipédia, Navigateur web | https://fr.wikipedia.org/wiki/Navigateur_web | français | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Recevoir un formulaire
+genre: liens
+
+ressource: Manuel de PHP, Utiliser un formulaire | https://www.php.net/manual/fr/tutorial.forms.php | français | cours | CC BY
+ressource: Wikilivres, Formulaire | https://fr.wikibooks.org/wiki/Programmation_PHP/Formulaire | français | cours | CC BY-SA
+ressource: MDN, Envoyer et extraire les données des formulaires | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms/Sending_and_retrieving_form_data | français | cours | CC BY-SA
+ressource: Wikipédia, Hypertext Transfer Protocol | https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol | français | article | CC BY-SA
+ressource: Manuel de PHP, PHP: Variables externes à PHP | https://www.php.net/manual/fr/language.variables.external.php | français | référence | CC BY
+ressource: Manuel de PHP, $_POST | https://www.php.net/manual/fr/reserved.variables.post.php | français | référence | CC BY
+ressource: OWASP Cheat Sheets, Input Validation Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html | anglais | référence | CC BY-SA

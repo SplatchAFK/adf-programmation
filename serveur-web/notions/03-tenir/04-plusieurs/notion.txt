@@ -1,0 +1,11 @@
+titre: Beaucoup de visiteurs à la fois
+genre: liens
+
+ressource: Le langage Rust, Transformer notre serveur monotâche en serveur multitâches | https://jimskapt.github.io/rust-book-fr/ch20-02-multithreaded.html | français | cours | MIT
+ressource: System Design Primer, Load balancer | https://github.com/donnemartin/system-design-primer#load-balancer | anglais | cours | CC BY
+ressource: Wikipédia, Extensibilité | https://fr.wikipedia.org/wiki/Extensibilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Architecture trois tiers | https://fr.wikipedia.org/wiki/Architecture_trois_tiers | français | article | CC BY-SA
+ressource: Wikipédia, Microservices | https://fr.wikipedia.org/wiki/Microservices | français | article | CC BY-SA
+ressource: Wikipedia, C10k problem | https://en.wikipedia.org/wiki/C10k_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Load balancing (computing) | https://en.wikipedia.org/wiki/Load_balancing_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Microservices | https://en.wikipedia.org/wiki/Microservices | anglais | article | CC BY-SA

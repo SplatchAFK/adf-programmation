@@ -1,0 +1,10 @@
+titre: Chercher et remplacer
+genre: liens
+
+ressource: Learn Regex, Les expressions régulières en clair | https://github.com/ziishaned/learn-regex/blob/master/translations/README-fr.md | français | cours | MIT
+ressource: Wikibooks, Advanced tasks | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Advanced_tasks | anglais | cours | CC BY-SA
+ressource: Wikibooks, Details | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Details | anglais | cours | CC BY-SA
+ressource: Wikibooks, Syntaxes | https://en.wikibooks.org/wiki/Regular_Expressions/Syntaxes | anglais | cours | CC BY-SA
+ressource: Wiki de Gentoo, Vim/Guide | https://wiki.gentoo.org/wiki/Vim/Guide | anglais | cours | CC BY-SA
+ressource: tldr, vim | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/vim.md | français | exemples | CC BY
+ressource: Wikipédia, Expression régulière | https://fr.wikipedia.org/wiki/Expression_r%C3%A9guli%C3%A8re | français | article | CC BY-SA

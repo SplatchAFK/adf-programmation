@@ -1,0 +1,10 @@
+titre: Envoyer une demande
+genre: liens
+
+ressource: MDN, Utiliser l'API Fetch | https://developer.mozilla.org/fr/docs/Web/API/Fetch_API/Using_Fetch | français | cours | CC BY-SA
+ressource: MDN, API web utilisées côté client | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Client-side_APIs | français | cours | CC BY-SA
+ressource: Documentation de Python, Guide pratique : récupérer des ressources web en utilisant le module urllib | https://docs.python.org/fr/3.11/howto/urllib2.html | français | cours | PSF
+ressource: Everything curl, HTTP POST | https://everything.curl.dev/http/post/index.html | anglais | cours | CC BY
+ressource: tldr, curl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/curl.md | français | exemples | CC BY
+ressource: Rosetta Code, HTTP | https://rosettacode.org/wiki/HTTP | anglais | exemples | GNU FDL
+ressource: Wikipédia, Hypertext Transfer Protocol | https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol | français | article | CC BY-SA

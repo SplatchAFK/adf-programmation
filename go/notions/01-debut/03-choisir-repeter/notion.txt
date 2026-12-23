@@ -1,0 +1,9 @@
+titre: Choisir et répéter
+genre: liens
+
+ressource: Documentation de Go, Control structures | https://go.dev/doc/effective_go#control-structures | anglais | cours | CC BY
+ressource: Learn Go with tests, Iteration | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/iteration | anglais | cours | MIT
+ressource: Exercism, Conjecture de Collatz | https://exercism.org/fr/tracks/go/exercises/collatz-conjecture | français | exercice | MIT
+ressource: Exercism, Différence de carrés | https://exercism.org/fr/tracks/go/exercises/difference-of-squares | français | exercice | MIT
+ressource: Rosetta Code, FizzBuzz, Go | https://rosettacode.org/wiki/FizzBuzz#Go | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Loops/For, Go | https://rosettacode.org/wiki/Loops/For#Go | anglais | exemples | GNU FDL

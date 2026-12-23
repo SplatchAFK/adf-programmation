@@ -1,0 +1,9 @@
+id: automatisation
+genre: cursus
+nom: Intégration continue
+description: Chaque envoi de code est vérifié et livré tout seul.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: faire | Le faire
+groupe: livrer | Livrer

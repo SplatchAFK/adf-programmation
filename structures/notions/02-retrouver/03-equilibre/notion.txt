@@ -1,0 +1,11 @@
+titre: Des arbres qui restent équilibrés
+genre: liens
+
+ressource: Wikibooks, Trees | https://en.wikibooks.org/wiki/Data_Structures/Trees | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Avl tree | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/tree/avl-tree | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Red black tree | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/tree/red-black-tree | anglais | exemples | MIT
+ressource: Rosetta Code, AVL tree | https://rosettacode.org/wiki/AVL_tree | anglais | exemples | GNU FDL
+ressource: Wikipédia, Arbre AVL | https://fr.wikipedia.org/wiki/Arbre_AVL | français | article | CC BY-SA
+ressource: Wikipédia, Arbre bicolore | https://fr.wikipedia.org/wiki/Arbre_bicolore | français | article | CC BY-SA
+ressource: Wikipédia, Arbre B | https://fr.wikipedia.org/wiki/Arbre_B | français | article | CC BY-SA
+ressource: Wikipedia, Self-balancing binary search tree | https://en.wikipedia.org/wiki/Self-balancing_binary_search_tree | anglais | article | CC BY-SA

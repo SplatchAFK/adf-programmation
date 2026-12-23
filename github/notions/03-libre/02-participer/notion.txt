@@ -1,0 +1,10 @@
+titre: Participer à un projet libre
+genre: liens
+
+ressource: Guides open source, Comment contribuer à l'Open Source | https://opensource.guide/fr/how-to-contribute/ | français | cours | CC BY
+ressource: Guides open source, Lancer un projet Open Source | https://opensource.guide/fr/starting-a-project/ | français | cours | CC BY
+ressource: Guides open source, Construire des communautés accueillantes | https://opensource.guide/fr/building-community/ | français | cours | CC BY
+ressource: Guides open source, Trouver des utilisateurs pour votre projet | https://opensource.guide/fr/finding-users/ | français | cours | CC BY
+ressource: Documentation de GitHub, Contribution à un projet | https://docs.github.com/fr/get-started/exploring-projects-on-github/contributing-to-a-project | français | cours | CC BY
+ressource: Wikipédia, Logiciel libre | https://fr.wikipedia.org/wiki/Logiciel_libre | français | article | CC BY-SA
+ressource: Wikipédia, Open source | https://fr.wikipedia.org/wiki/Open_source | français | article | CC BY-SA

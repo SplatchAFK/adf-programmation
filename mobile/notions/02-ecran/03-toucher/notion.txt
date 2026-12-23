@@ -1,0 +1,10 @@
+titre: Réagir au toucher
+genre: liens
+
+ressource: Android Developers, Saisie au pointeur dans Compose | https://developer.android.com/develop/ui/compose/touch-input/pointer-input?hl=fr | français | cours | CC BY
+ressource: Android Developers, État et Jetpack Compose | https://developer.android.com/develop/ui/compose/state?hl=fr | français | cours | CC BY
+ressource: MDN, Évènements tactiles | https://developer.mozilla.org/fr/docs/Web/API/Touch_events | français | cours | CC BY-SA
+ressource: Documentation de Flutter, Add interactivity to your Flutter app | https://docs.flutter.dev/ui/interactivity | anglais | cours | CC BY
+ressource: Documentation de Flutter, Handle taps | https://docs.flutter.dev/cookbook/gestures/handling-taps | anglais | cours | CC BY
+ressource: Wikipedia, Multi-touch | https://en.wikipedia.org/wiki/Multi-touch | anglais | article | CC BY-SA
+ressource: Wikipedia, Pointing device gesture | https://en.wikipedia.org/wiki/Pointing_device_gesture | anglais | article | CC BY-SA

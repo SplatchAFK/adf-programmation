@@ -1,0 +1,10 @@
+titre: Écrire un serveur
+genre: liens
+
+ressource: Documentation de Go, Writing Web Applications | https://go.dev/doc/articles/wiki/ | anglais | cours | CC BY
+ressource: Documentation de Go, Tutorial: Developing a RESTful API with Go and Gin | https://go.dev/doc/tutorial/web-service-gin | anglais | cours | CC BY
+ressource: Documentation de Go, Tutorial: Accessing a relational database | https://go.dev/doc/tutorial/database-access | anglais | cours | CC BY
+ressource: Learn Go with tests, HTTP server | https://quii.gitbook.io/learn-go-with-tests/build-an-application/http-server | anglais | cours | MIT
+ressource: Learn Go with tests, JSON, routing and embedding | https://quii.gitbook.io/learn-go-with-tests/build-an-application/json | anglais | cours | MIT
+ressource: Rosetta Code, HTTP, Go | https://rosettacode.org/wiki/HTTP#Go | anglais | exemples | GNU FDL
+ressource: Wikipédia, Serveur web | https://fr.wikipedia.org/wiki/Serveur_web | français | article | CC BY-SA

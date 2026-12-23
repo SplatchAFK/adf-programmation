@@ -1,0 +1,9 @@
+titre: Les formulaires
+genre: liens
+
+ressource: React, Réagir à la saisie avec un état | https://fr.react.dev/learn/reacting-to-input-with-state | français | cours | CC BY
+ressource: React, Mettre à jour les objets d’un état | https://fr.react.dev/learn/updating-objects-in-state | français | cours | CC BY
+ressource: Vue, Liaisons des entrées utilisateur d'un formulaire ​ | https://fr.vuejs.org/guide/essentials/forms.html | français | cours | CC BY
+ressource: Vue, V-model du composant ​ | https://fr.vuejs.org/guide/components/v-model.html | français | cours | CC BY
+ressource: web.dev, Learn Forms | https://web.dev/learn/forms/?hl=fr | français | cours | CC BY
+ressource: MDN, Validation des données de formulaires | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms/Form_validation | français | cours | CC BY-SA

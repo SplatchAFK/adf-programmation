@@ -1,0 +1,11 @@
+titre: Plusieurs cas d'un coup
+genre: liens
+
+ressource: Le langage Rust, L'organisation des tests | https://jimskapt.github.io/rust-book-fr/ch11-03-test-organization.html | français | cours | MIT
+ressource: Documentation de pytest, How to parametrize fixtures and test functions | https://docs.pytest.org/en/stable/how-to/parametrize.html | anglais | cours | MIT
+ressource: Documentation de pytest, How to use fixtures | https://docs.pytest.org/en/stable/how-to/fixtures.html | anglais | cours | MIT
+ressource: Documentation de pytest, About fixtures | https://docs.pytest.org/en/stable/explanation/fixtures.html | anglais | cours | MIT
+ressource: Wikipedia, Boundary-value analysis | https://en.wikipedia.org/wiki/Boundary-value_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Equivalence partitioning | https://en.wikipedia.org/wiki/Equivalence_partitioning | anglais | article | CC BY-SA
+ressource: Wikipedia, Edge case | https://en.wikipedia.org/wiki/Edge_case | anglais | article | CC BY-SA
+ressource: Wikipedia, Test fixture | https://en.wikipedia.org/wiki/Test_fixture | anglais | article | CC BY-SA

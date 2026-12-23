@@ -1,0 +1,9 @@
+titre: Hériter, ou pas
+genre: liens
+
+ressource: Wikilivres, Héritage | https://fr.wikibooks.org/wiki/Programmation_Java/H%C3%A9ritage | français | cours | CC BY-SA
+ressource: Documentation de C#, Héritage : dériver des types pour créer un comportement plus spécialisé | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/object-oriented/inheritance | français | cours | CC BY
+ressource: Rosetta Code, Inheritance/Single | https://rosettacode.org/wiki/Inheritance/Single | anglais | exemples | GNU FDL
+ressource: Wikipédia, Héritage (informatique) | https://fr.wikipedia.org/wiki/H%C3%A9ritage_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Problème du diamant | https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_diamant | français | article | CC BY-SA
+ressource: Wikipedia, Composition over inheritance | https://en.wikipedia.org/wiki/Composition_over_inheritance | anglais | article | CC BY-SA

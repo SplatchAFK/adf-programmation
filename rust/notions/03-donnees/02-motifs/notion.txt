@@ -1,0 +1,10 @@
+titre: Trier les cas avec match
+genre: liens
+
+ressource: Le langage Rust, La structure de contrôle match | https://jimskapt.github.io/rust-book-fr/ch06-02-match.html | français | cours | MIT
+ressource: Le langage Rust, Une structure de contrôle concise : if let | https://jimskapt.github.io/rust-book-fr/ch06-03-if-let.html | français | cours | MIT
+ressource: Le langage Rust, Les motifs et le filtrage par motif | https://jimskapt.github.io/rust-book-fr/ch18-00-patterns.html | français | cours | MIT
+ressource: Exercism, Journaux semi-structurés | https://exercism.org/fr/tracks/rust/exercises/semi-structured-logs | français | exercice | MIT
+ressource: Rust by Example, Match | https://doc.rust-lang.org/rust-by-example/flow_control/match.html | anglais | exemples | MIT
+ressource: Rust by Example, If let | https://doc.rust-lang.org/rust-by-example/flow_control/if_let.html | anglais | exemples | MIT
+ressource: Wikipédia, Filtrage par motif | https://fr.wikipedia.org/wiki/Filtrage_par_motif | français | article | CC BY-SA

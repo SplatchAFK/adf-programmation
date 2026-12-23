@@ -1,0 +1,10 @@
+titre: Des réponses claires
+genre: liens
+
+ressource: Learn Go with tests, JSON, routing and embedding | https://quii.gitbook.io/learn-go-with-tests/build-an-application/json | anglais | cours | MIT
+ressource: Documentation de Go, Tutorial: Developing a RESTful API with Go and Gin | https://go.dev/doc/tutorial/web-service-gin | anglais | cours | CC BY
+ressource: Wikipédia, Liste des codes HTTP | https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP | français | article | CC BY-SA
+ressource: Wikipedia, List of HTTP status codes | https://en.wikipedia.org/wiki/List_of_HTTP_status_codes | anglais | article | CC BY-SA
+ressource: MDN, Codes de statut de réponse HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Status | français | référence | CC BY-SA
+ressource: Zalando, guide des API, REST Basics - HTTP status codes | https://opensource.zalando.com/restful-api-guidelines/#http-status-codes-and-errors | anglais | référence | CC BY
+ressource: OWASP Cheat Sheets, Error Handling Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html | anglais | référence | CC BY-SA

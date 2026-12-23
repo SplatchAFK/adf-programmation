@@ -1,0 +1,9 @@
+id: expressions
+genre: cursus
+nom: Les expressions régulières
+description: Décrire un texte pour le retrouver, même dans mille fichiers.
+version: 0.1.0
+base: 0.1.0
+groupe: base | Les signes de base
+groupe: puissance | Aller plus loin
+groupe: usage | S'en servir

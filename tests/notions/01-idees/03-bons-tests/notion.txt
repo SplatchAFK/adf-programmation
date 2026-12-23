@@ -1,0 +1,11 @@
+titre: Reconnaître un bon test
+genre: liens
+
+ressource: Documentation de .NET, Meilleures pratiques de test unitaire pour .NET | https://learn.microsoft.com/fr-fr/dotnet/core/testing/unit-testing-best-practices | français | cours | CC BY
+ressource: Documentation de pytest, Anatomy of a test | https://docs.pytest.org/en/stable/explanation/anatomy.html | anglais | cours | MIT
+ressource: Documentation de pytest, Good Integration Practices | https://docs.pytest.org/en/stable/explanation/goodpractices.html | anglais | cours | MIT
+ressource: Documentation de pytest, Flaky tests | https://docs.pytest.org/en/stable/explanation/flaky.html | anglais | cours | MIT
+ressource: Wikipédia, Couverture de code | https://fr.wikipedia.org/wiki/Couverture_de_code | français | article | CC BY-SA
+ressource: Wikipedia, Test oracle | https://en.wikipedia.org/wiki/Test_oracle | anglais | article | CC BY-SA
+ressource: Wikipedia, Unit testing | https://en.wikipedia.org/wiki/Unit_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Code coverage | https://en.wikipedia.org/wiki/Code_coverage | anglais | article | CC BY-SA

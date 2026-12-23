@@ -1,0 +1,10 @@
+titre: Le cadenas
+genre: liens
+
+ressource: Documentation de GitHub, Sécurisation de votre site GitHub Pages avec HTTPS | https://docs.github.com/fr/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https | français | cours | CC BY
+ressource: Wikilivres, HTTPS | https://fr.wikibooks.org/wiki/Apache/HTTPS | français | cours | CC BY-SA
+ressource: MDN, Transport Layer Security (TLS) | https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security | anglais | cours | CC BY-SA
+ressource: Wikipédia, Let's Encrypt | https://fr.wikipedia.org/wiki/Let's_Encrypt | français | article | CC BY-SA
+ressource: Wikipédia, Hypertext Transfer Protocol Secure | https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol_Secure | français | article | CC BY-SA
+ressource: ArchWiki, Certbot | https://wiki.archlinux.org/title/Certbot | anglais | référence | GNU FDL
+ressource: OWASP Cheat Sheets, Transport Layer Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

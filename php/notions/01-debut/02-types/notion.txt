@@ -1,0 +1,10 @@
+titre: Variables et types
+genre: liens
+
+ressource: Wikilivres, Variables | https://fr.wikibooks.org/wiki/Programmation_PHP/Variables | français | cours | CC BY-SA
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/php/exercises/leap | français | exercice | MIT
+ressource: Rosetta Code, Variables, PHP | https://rosettacode.org/wiki/Variables#PHP | anglais | exemples | GNU FDL
+ressource: Wikipédia, Type (informatique) | https://fr.wikipedia.org/wiki/Type_(informatique) | français | article | CC BY-SA
+ressource: Manuel de PHP, PHP: Introduction | https://www.php.net/manual/fr/language.types.intro.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: Essentiel | https://www.php.net/manual/fr/language.variables.basics.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: Chaînes | https://www.php.net/manual/fr/language.types.string.php | français | référence | CC BY

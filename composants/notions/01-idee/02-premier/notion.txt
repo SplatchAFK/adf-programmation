@@ -1,0 +1,10 @@
+titre: Son premier composant
+genre: liens
+
+ressource: React, Votre premier composant | https://fr.react.dev/learn/your-first-component | français | cours | CC BY
+ressource: React, Installation | https://fr.react.dev/learn/installation | français | cours | CC BY
+ressource: Vue, Démarrage rapide ​ | https://fr.vuejs.org/guide/quick-start.html | français | cours | CC BY
+ressource: Vue, Principes fondamentaux des composants ​ | https://fr.vuejs.org/guide/essentials/component-basics.html | français | cours | CC BY
+ressource: MDN, Démarrer avec React | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Frameworks_libraries/React_getting_started | français | cours | CC BY-SA
+ressource: React, Écrire du balisage avec JSX | https://fr.react.dev/learn/writing-markup-with-jsx | français | cours | CC BY
+ressource: Wikipedia, JSX (programming) | https://en.wikipedia.org/wiki/JSX_(programming) | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Se souvenir d'une personne
+genre: liens
+
+ressource: Wikilivres, Sessions | https://fr.wikibooks.org/wiki/Programmation_PHP/Sessions | français | cours | CC BY-SA
+ressource: Wikilivres, Cookies | https://fr.wikibooks.org/wiki/Programmation_PHP/Cookies | français | cours | CC BY-SA
+ressource: Wikipédia, Session (informatique) | https://fr.wikipedia.org/wiki/Session_(informatique) | français | article | CC BY-SA
+ressource: Manuel de PHP, Sessions | https://www.php.net/manual/fr/features.sessions.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: Utilisation simple | https://www.php.net/manual/fr/session.examples.basic.php | français | référence | CC BY
+ressource: Manuel de PHP, Cookies | https://www.php.net/manual/fr/features.cookies.php | français | référence | CC BY
+ressource: OWASP Cheat Sheets, Session Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA

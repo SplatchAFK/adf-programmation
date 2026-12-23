@@ -1,0 +1,9 @@
+titre: Choisir des couleurs
+genre: liens
+
+ressource: web.dev, Couleur | https://web.dev/learn/css/color?hl=fr | français | cours | CC BY
+ressource: web.dev, Couleur et contraste | https://web.dev/learn/accessibility/color-contrast?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Cercle chromatique | https://fr.wikipedia.org/wiki/Cercle_chromatique | français | article | CC BY-SA
+ressource: Wikipédia, Teinte saturation lumière | https://fr.wikipedia.org/wiki/Teinte_saturation_lumi%C3%A8re | français | article | CC BY-SA
+ressource: Wikipedia, Color theory | https://en.wikipedia.org/wiki/Color_theory | anglais | article | CC BY-SA
+ressource: Wikipedia, Color scheme | https://en.wikipedia.org/wiki/Color_scheme | anglais | article | CC BY-SA

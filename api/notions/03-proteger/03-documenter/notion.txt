@@ -1,0 +1,13 @@
+titre: La documenter
+genre: liens
+
+ressource: Wikibooks, Tools/Software Documentation | https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Tools/Software_Documentation | anglais | cours | CC BY-SA
+ressource: Wikipédia, OpenAPI | https://fr.wikipedia.org/wiki/OpenAPI | français | article | CC BY-SA
+ressource: Wikipédia, GraphQL | https://fr.wikipedia.org/wiki/GraphQL | français | article | CC BY-SA
+ressource: Wikipedia, OpenAPI Specification | https://en.wikipedia.org/wiki/OpenAPI_Specification | anglais | article | CC BY-SA
+ressource: Wikipedia, GraphQL | https://en.wikipedia.org/wiki/GraphQL | anglais | article | CC BY-SA
+ressource: Wikipedia, API testing | https://en.wikipedia.org/wiki/API_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, API | https://en.wikipedia.org/wiki/API | anglais | article | CC BY-SA
+ressource: Zalando, guide des API, API first | https://opensource.zalando.com/restful-api-guidelines/#api-first | anglais | référence | CC BY
+ressource: Zalando, guide des API, General guidelines | https://opensource.zalando.com/restful-api-guidelines/#general-guidelines | anglais | référence | CC BY
+ressource: OWASP Cheat Sheets, GraphQL Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html | anglais | référence | CC BY-SA

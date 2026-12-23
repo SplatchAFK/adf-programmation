@@ -1,0 +1,11 @@
+titre: La documentation tirée du code
+genre: liens
+
+ressource: Wikilivres, Tags Javadoc | https://fr.wikibooks.org/wiki/Programmation_Java/Tags_Javadoc | français | cours | CC BY-SA
+ressource: Wikilivres, Documentation XML des classes | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Documentation_XML_des_classes | français | cours | CC BY-SA
+ressource: Wikilivres, Commentaires | https://fr.wikibooks.org/wiki/Programmation_PHP/Commentaires | français | cours | CC BY-SA
+ressource: Le langage Rust, Publier une crate sur crates.io | https://jimskapt.github.io/rust-book-fr/ch14-02-publishing-to-crates-io.html | français | cours | MIT
+ressource: Wikipédia, Doxygen | https://fr.wikipedia.org/wiki/Doxygen | français | article | CC BY-SA
+ressource: Wikipédia, Javadoc | https://fr.wikipedia.org/wiki/Javadoc | français | article | CC BY-SA
+ressource: Wikipédia, Sphinx (générateur de documentation) | https://fr.wikipedia.org/wiki/Sphinx_(g%C3%A9n%C3%A9rateur_de_documentation) | français | article | CC BY-SA
+ressource: Wikipedia, Documentation generator | https://en.wikipedia.org/wiki/Documentation_generator | anglais | article | CC BY-SA

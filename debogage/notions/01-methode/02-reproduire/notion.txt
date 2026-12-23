@@ -1,0 +1,11 @@
+titre: Reproduire et réduire
+genre: liens
+
+ressource: Guides open source, Comment contribuer à l'Open Source | https://opensource.guide/fr/how-to-contribute/ | français | cours | CC BY
+ressource: Documentation de GitHub, À propos des problèmes | https://docs.github.com/fr/issues/tracking-your-work-with-issues/learning-about-issues/about-issues | français | cours | CC BY
+ressource: tldr, git bisect | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-bisect.md | français | exemples | CC BY
+ressource: Wikipédia, Bug logiciel inhabituel | https://fr.wikipedia.org/wiki/Bug_logiciel_inhabituel | français | article | CC BY-SA
+ressource: Wikipedia, Minimal reproducible example | https://en.wikipedia.org/wiki/Minimal_reproducible_example | anglais | article | CC BY-SA
+ressource: Wikipedia, Delta debugging | https://en.wikipedia.org/wiki/Delta_debugging | anglais | article | CC BY-SA
+ressource: Wikipedia, Heisenbug | https://en.wikipedia.org/wiki/Heisenbug | anglais | article | CC BY-SA
+ressource: Wikipedia, Bisection (software engineering) | https://en.wikipedia.org/wiki/Bisection_(software_engineering) | anglais | article | CC BY-SA

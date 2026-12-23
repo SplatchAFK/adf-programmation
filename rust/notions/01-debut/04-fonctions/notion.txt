@@ -1,0 +1,11 @@
+titre: Écrire des fonctions
+genre: liens
+
+ressource: Le langage Rust, Les fonctions | https://jimskapt.github.io/rust-book-fr/ch03-03-how-functions-work.html | français | cours | MIT
+ressource: Le langage Rust, La syntaxe des méthodes | https://jimskapt.github.io/rust-book-fr/ch05-03-method-syntax.html | français | cours | MIT
+ressource: Exercism, Chaîne de montage | https://exercism.org/fr/tracks/rust/exercises/assembly-line | français | exercice | MIT
+ressource: Exercism, Nombres d'Armstrong | https://exercism.org/fr/tracks/rust/exercises/armstrong-numbers | français | exercice | MIT
+ressource: Rust by Example, Functions | https://doc.rust-lang.org/rust-by-example/fn.html | anglais | exemples | MIT
+ressource: Rust by Example, Associated functions & Methods | https://doc.rust-lang.org/rust-by-example/fn/methods.html | anglais | exemples | MIT
+ressource: Rust by Example, Closures | https://doc.rust-lang.org/rust-by-example/fn/closures.html | anglais | exemples | MIT
+ressource: Rosetta Code, Call a function, Rust | https://rosettacode.org/wiki/Call_a_function#Rust | anglais | exemples | GNU FDL

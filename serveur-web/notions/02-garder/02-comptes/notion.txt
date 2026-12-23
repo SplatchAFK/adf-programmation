@@ -1,0 +1,10 @@
+titre: Des comptes et des sessions
+genre: liens
+
+ressource: MDN, Django Tutorial Part 8: User authentication and permissions | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Authentication | anglais | cours | CC BY-SA
+ressource: MDN, Django Tutorial Part 7: Sessions framework | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Sessions | anglais | cours | CC BY-SA
+ressource: Wikipédia, Authentification | https://fr.wikipedia.org/wiki/Authentification | français | article | CC BY-SA
+ressource: Wikipédia, Cookie (informatique) | https://fr.wikipedia.org/wiki/Cookie_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Session (informatique) | https://fr.wikipedia.org/wiki/Session_(informatique) | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Authentication Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Session Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA

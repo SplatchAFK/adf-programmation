@@ -1,0 +1,10 @@
+titre: Lire et afficher
+genre: liens
+
+ressource: Wikilivres, Les entrées-sorties | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_entr%C3%A9es-sorties | français | cours | CC BY-SA
+ressource: Wikilivres, Les fichiers | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_fichiers | français | cours | CC BY-SA
+ressource: Rosetta Code, Read a file line by line, C++ | https://rosettacode.org/wiki/Read_a_file_line_by_line#C++ | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Input loop, C++ | https://rosettacode.org/wiki/Input_loop#C++ | anglais | exemples | GNU FDL
+ressource: cppreference, Input/output library | https://en.cppreference.com/cpp/io | anglais | référence | CC BY-SA
+ressource: cppreference, Std::basic_fstream | https://en.cppreference.com/cpp/io/basic_fstream | anglais | référence | CC BY-SA
+ressource: cppreference, Std::basic_string | https://en.cppreference.com/cpp/string/basic_string | anglais | référence | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Comparer les coûts
+genre: liens
+
+ressource: Zeste de Savoir, La notion de complexité | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/399_presentation-de-la-notion-de-complexite-algorithmique/2020_la-notion-de-complexite/ | français | cours | CC BY-SA
+ressource: Wikibooks, Tradeoffs | https://en.wikibooks.org/wiki/Data_Structures/Tradeoffs | anglais | cours | CC BY-SA
+ressource: Wikibooks, Asymptotic Notation | https://en.wikibooks.org/wiki/Data_Structures/Asymptotic_Notation | anglais | cours | CC BY-SA
+ressource: Learn X in Y minutes, Notations Asymptotiques | https://learnxinyminutes.com/fr/asymptotic-notation/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Structure de données | https://fr.wikipedia.org/wiki/Structure_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Analyse de la complexité des algorithmes | https://fr.wikipedia.org/wiki/Analyse_de_la_complexit%C3%A9_des_algorithmes | français | article | CC BY-SA
+ressource: Wikipedia, Search data structure | https://en.wikipedia.org/wiki/Search_data_structure | anglais | article | CC BY-SA

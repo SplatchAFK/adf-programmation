@@ -1,0 +1,11 @@
+titre: Des fonctions sans surprise
+genre: liens
+
+ressource: React, Garder les composants purs | https://fr.react.dev/learn/keeping-components-pure | français | cours | CC BY
+ressource: Wikibooks, Truth values | https://en.wikibooks.org/wiki/Haskell/Truth_values | anglais | cours | CC BY-SA
+ressource: Clean Code JavaScript | https://github.com/ryanmcdermott/clean-code-javascript | anglais | exemples | MIT
+ressource: Wikipédia, Fonction pure | https://fr.wikipedia.org/wiki/Fonction_pure | français | article | CC BY-SA
+ressource: Wikipédia, Effet de bord (informatique) | https://fr.wikipedia.org/wiki/Effet_de_bord_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Transparence référentielle | https://fr.wikipedia.org/wiki/Transparence_r%C3%A9f%C3%A9rentielle | français | article | CC BY-SA
+ressource: Wikipedia, Pure function | https://en.wikipedia.org/wiki/Pure_function | anglais | article | CC BY-SA
+ressource: MDN, Idempotente | https://developer.mozilla.org/fr/docs/Glossary/Idempotent | français | référence | CC BY-SA

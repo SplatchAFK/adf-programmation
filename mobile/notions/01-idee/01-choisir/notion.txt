@@ -1,0 +1,11 @@
+titre: Quel genre d'application
+genre: liens
+
+ressource: Android Developers, Principes de base des applications | https://developer.android.com/guide/components/fundamentals?hl=fr | français | cours | CC BY
+ressource: MDN, Applications web progressives | https://developer.mozilla.org/fr/docs/Web/Progressive_web_apps | français | cours | CC BY-SA
+ressource: Documentation de Flutter, Install and set up Flutter | https://docs.flutter.dev/get-started/ | anglais | cours | CC BY
+ressource: MDN, What is a progressive web app? | https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/What_is_a_progressive_web_app | anglais | cours | CC BY-SA
+ressource: Wikipédia, Application mobile | https://fr.wikipedia.org/wiki/Application_mobile | français | article | CC BY-SA
+ressource: Wikipédia, Progressive web app | https://fr.wikipedia.org/wiki/Progressive_web_app | français | article | CC BY-SA
+ressource: Wikipedia, Cross-platform software | https://en.wikipedia.org/wiki/Cross-platform_software | anglais | article | CC BY-SA
+ressource: Wikipedia, Flutter (software) | https://en.wikipedia.org/wiki/Flutter_(software) | anglais | article | CC BY-SA

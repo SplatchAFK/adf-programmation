@@ -1,0 +1,10 @@
+titre: Les exceptions
+genre: liens
+
+ressource: Wikilivres, Exceptions | https://fr.wikibooks.org/wiki/Programmation_Java/Exceptions | français | cours | CC BY-SA
+ressource: Wikibooks, Exceptions | https://en.wikibooks.org/wiki/Java_Programming/Exceptions | anglais | cours | CC BY-SA
+ressource: Wikibooks, Checked Exceptions | https://en.wikibooks.org/wiki/Java_Programming/Checked_Exceptions | anglais | cours | CC BY-SA
+ressource: Wikibooks, Throwing and Catching Exceptions | https://en.wikibooks.org/wiki/Java_Programming/Throwing_and_Catching_Exceptions | anglais | cours | CC BY-SA
+ressource: Exercism, Bavard | https://exercism.org/fr/tracks/java/exercises/wordy | français | exercice | MIT
+ressource: Rosetta Code, Exceptions, Java | https://rosettacode.org/wiki/Exceptions#Java | anglais | exemples | GNU FDL
+ressource: Wikipédia, Système de gestion d'exceptions | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_gestion_d'exceptions | français | article | CC BY-SA

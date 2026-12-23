@@ -1,0 +1,10 @@
+titre: Fonctions et références
+genre: liens
+
+ressource: Wikilivres, Les fonctions | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_fonctions | français | cours | CC BY-SA
+ressource: Wikilivres, Les références | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_r%C3%A9f%C3%A9rences | français | cours | CC BY-SA
+ressource: Wikilivres, Les fonctions/Exercices | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_fonctions/Exercices | français | exercice | CC BY-SA
+ressource: Exercism, Grains | https://exercism.org/fr/tracks/cpp/exercises/grains | français | exercice | MIT
+ressource: Rosetta Code, Call a function, C++ | https://rosettacode.org/wiki/Call_a_function#C++ | anglais | exemples | GNU FDL
+ressource: cppreference, Functions | https://en.cppreference.com/cpp/language/functions | anglais | référence | CC BY-SA
+ressource: cppreference, Reference declaration | https://en.cppreference.com/cpp/language/reference | anglais | référence | CC BY-SA

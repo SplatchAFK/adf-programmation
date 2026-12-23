@@ -1,0 +1,9 @@
+titre: Demander des informations
+genre: liens
+
+ressource: MDN, Formulaires et boutons en HTML | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Structuring_content/HTML_forms | français | cours | CC BY-SA
+ressource: MDN, Mon premier formulaire HTML | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms/Your_first_form | français | cours | CC BY-SA
+ressource: web.dev, Learn Forms | https://web.dev/learn/forms/?hl=fr | français | cours | CC BY
+ressource: web.dev, Aider les utilisateurs à saisir les bonnes données dans les formulaires | https://web.dev/learn/forms/validation?hl=fr | français | cours | CC BY
+ressource: web.dev, Accessibilité | https://web.dev/learn/forms/accessibility?hl=fr | français | cours | CC BY
+ressource: OWASP Cheat Sheets, Input Validation Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html | anglais | référence | CC BY-SA

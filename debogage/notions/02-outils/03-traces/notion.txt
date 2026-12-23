@@ -1,0 +1,11 @@
+titre: Des traces utiles
+genre: liens
+
+ressource: Documentation de Python, Tutoriel sur la journalisation | https://docs.python.org/fr/3.11/howto/logging.html | français | cours | PSF
+ressource: Rosetta Code, Assertions | https://rosettacode.org/wiki/Assertions | anglais | exemples | GNU FDL
+ressource: Wikipédia, Historique (informatique) | https://fr.wikipedia.org/wiki/Historique_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Syslog | https://fr.wikipedia.org/wiki/Syslog | français | article | CC BY-SA
+ressource: Wikipedia, Logging (computing) | https://en.wikipedia.org/wiki/Logging_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Tracing (software) | https://en.wikipedia.org/wiki/Tracing_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Log analysis | https://en.wikipedia.org/wiki/Log_analysis | anglais | article | CC BY-SA
+ressource: Documentation de Python, Recettes pour la journalisation | https://docs.python.org/fr/3.11/howto/logging-cookbook.html | français | référence | PSF

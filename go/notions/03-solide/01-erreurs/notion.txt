@@ -1,0 +1,10 @@
+titre: Gérer les erreurs
+genre: liens
+
+ressource: Documentation de Go, Error handling and Go | https://go.dev/blog/error-handling-and-go | anglais | cours | CC BY
+ressource: Documentation de Go, Working with Errors in Go 1.13 | https://go.dev/blog/go1.13-errors | anglais | cours | CC BY
+ressource: Documentation de Go, Return and handle an error | https://go.dev/doc/tutorial/handle-errors | anglais | cours | CC BY
+ressource: Documentation de Go, Defer, Panic, and Recover | https://go.dev/blog/defer-panic-and-recover | anglais | cours | CC BY
+ressource: Learn Go with tests, Error types | https://quii.gitbook.io/learn-go-with-tests/questions-and-answers/error-types | anglais | cours | MIT
+ressource: Exercism, Gestion des erreurs | https://exercism.org/fr/tracks/go/exercises/error-handling | français | exercice | MIT
+ressource: Rosetta Code, Exceptions, Go | https://rosettacode.org/wiki/Exceptions#Go | anglais | exemples | GNU FDL

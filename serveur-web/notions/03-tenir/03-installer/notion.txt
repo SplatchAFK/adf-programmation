@@ -1,0 +1,10 @@
+titre: Le mettre en route
+genre: liens
+
+ressource: Wikilivres, Installation | https://fr.wikibooks.org/wiki/Apache/Installation | français | cours | CC BY-SA
+ressource: Wikilivres, Serveurs virtuels | https://fr.wikibooks.org/wiki/Apache/Serveurs_virtuels | français | cours | CC BY-SA
+ressource: MDN, Django Tutorial Part 11: Deploying Django to production | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Deployment | anglais | cours | CC BY-SA
+ressource: MDN, Express Tutorial Part 7: Deploying to production | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/deployment | anglais | cours | CC BY-SA
+ressource: Wikipédia, Nginx | https://fr.wikipedia.org/wiki/Nginx | français | article | CC BY-SA
+ressource: Wikipédia, Apache HTTP Server | https://fr.wikipedia.org/wiki/Apache_HTTP_Server | français | article | CC BY-SA
+ressource: ArchWiki, Nginx | https://wiki.archlinux.org/title/Nginx | anglais | référence | GNU FDL

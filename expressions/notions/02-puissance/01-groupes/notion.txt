@@ -1,0 +1,10 @@
+titre: Grouper et capturer
+genre: liens
+
+ressource: MDN, Groupes et références arrière | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences | français | cours | CC BY-SA
+ressource: Documentation de Python, Regroupement | https://docs.python.org/fr/3.11/howto/regex.html#grouping | français | cours | PSF
+ressource: Learn Regex, Les expressions régulières en clair | https://github.com/ziishaned/learn-regex/blob/master/translations/README-fr.md | français | cours | MIT
+ressource: Wikibooks, Operator/parentheses | https://en.wikibooks.org/wiki/Regular_Expressions/operator/parentheses | anglais | cours | CC BY-SA
+ressource: Wikibooks, Operator/pipe | https://en.wikibooks.org/wiki/Regular_Expressions/operator/pipe | anglais | cours | CC BY-SA
+ressource: Wikipedia, Regular expression | https://en.wikipedia.org/wiki/Regular_expression | anglais | article | CC BY-SA
+ressource: Documentation de Python, re : Opérations à base d'expressions rationnelles | https://docs.python.org/fr/3.11/library/re.html | français | référence | PSF

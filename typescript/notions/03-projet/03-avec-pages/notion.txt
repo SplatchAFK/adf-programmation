@@ -1,0 +1,10 @@
+titre: Avec le navigateur et React
+genre: liens
+
+ressource: React, Utiliser TypeScript | https://fr.react.dev/learn/typescript | français | cours | CC BY
+ressource: Vue, Utiliser Vue avec TypeScript ​ | https://fr.vuejs.org/guide/typescript/overview.html | français | cours | CC BY
+ressource: Manuel de TypeScript, DOM Manipulation | https://www.typescriptlang.org/docs/handbook/dom-manipulation.html | anglais | cours | CC BY
+ressource: Manuel de TypeScript, React | https://www.typescriptlang.org/docs/handbook/react.html | anglais | cours | CC BY
+ressource: Manuel de TypeScript, ASP.NET Core | https://www.typescriptlang.org/docs/handbook/asp-net-core.html | anglais | cours | CC BY
+ressource: Wikipédia, Document Object Model | https://fr.wikipedia.org/wiki/Document_Object_Model | français | article | CC BY-SA
+ressource: Wikipedia, Document Object Model | https://en.wikipedia.org/wiki/Document_Object_Model | anglais | article | CC BY-SA

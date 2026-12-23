@@ -1,0 +1,11 @@
+titre: Interfaces et types génériques
+genre: liens
+
+ressource: Wikilivres, Interfaces | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Interfaces | français | cours | CC BY-SA
+ressource: Documentation de C#, Interfaces : définir le comportement pour plusieurs types | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/types/interfaces | français | cours | CC BY
+ressource: Documentation de C#, Types et méthodes génériques | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/types/generics | français | cours | CC BY
+ressource: Wikibooks, Interfaces | https://en.wikibooks.org/wiki/C_Sharp_Programming/Interfaces | anglais | cours | CC BY-SA
+ressource: Wikibooks, Generics | https://en.wikibooks.org/wiki/C_Sharp_Programming/Generics | anglais | cours | CC BY-SA
+ressource: Exercism, Liste chaînée simple | https://exercism.org/fr/tracks/csharp/exercises/simple-linked-list | français | exercice | MIT
+ressource: Wikipédia, Interface (programmation orientée objet) | https://fr.wikipedia.org/wiki/Interface_(programmation_orient%C3%A9e_objet) | français | article | CC BY-SA
+ressource: Wikipédia, Généricité | https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ricit%C3%A9 | français | article | CC BY-SA

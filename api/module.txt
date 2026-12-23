@@ -1,0 +1,9 @@
+id: api
+genre: cursus
+nom: Créer une API
+description: Faire parler deux programmes proprement.
+version: 0.1.0
+base: 0.1.0
+groupe: utiliser | Utiliser une API
+groupe: concevoir | Concevoir la sienne
+groupe: proteger | La protéger

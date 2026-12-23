@@ -1,0 +1,11 @@
+titre: Classes et objets
+genre: liens
+
+ressource: Wikilivres, Les classes | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_classes | français | cours | CC BY-SA
+ressource: Wikilivres, Les objets | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_objets | français | cours | CC BY-SA
+ressource: Documentation de C#, Classes C | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/types/classes | français | cours | CC BY
+ressource: Wikilivres, Propriétés et indexeurs | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Propri%C3%A9t%C3%A9s_et_indexeurs | français | cours | CC BY-SA
+ressource: Wikibooks, Classes | https://en.wikibooks.org/wiki/C_Sharp_Programming/Classes | anglais | cours | CC BY-SA
+ressource: Exercism, Horloge | https://exercism.org/fr/tracks/csharp/exercises/clock | français | exercice | MIT
+ressource: Exercism, Nom de robot | https://exercism.org/fr/tracks/csharp/exercises/robot-name | français | exercice | MIT
+ressource: Wikipédia, Classe (informatique) | https://fr.wikipedia.org/wiki/Classe_(informatique) | français | article | CC BY-SA

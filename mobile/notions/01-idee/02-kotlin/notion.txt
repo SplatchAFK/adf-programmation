@@ -1,0 +1,11 @@
+titre: Les bases de Kotlin
+genre: liens
+
+ressource: Documentation de Kotlin, Hello world | https://kotlinlang.org/docs/kotlin-tour-hello-world.html | anglais | cours | Apache 2.0
+ressource: Documentation de Kotlin, Basic types | https://kotlinlang.org/docs/kotlin-tour-basic-types.html | anglais | cours | Apache 2.0
+ressource: Documentation de Kotlin, Collections | https://kotlinlang.org/docs/kotlin-tour-collections.html | anglais | cours | Apache 2.0
+ressource: Documentation de Kotlin, Control flow | https://kotlinlang.org/docs/kotlin-tour-control-flow.html | anglais | cours | Apache 2.0
+ressource: Documentation de Kotlin, Classes | https://kotlinlang.org/docs/kotlin-tour-classes.html | anglais | cours | Apache 2.0
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/kotlin/exercises/hello-world | français | exercice | MIT
+ressource: Learn X in Y minutes, Kotlin | https://learnxinyminutes.com/fr/kotlin/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Kotlin (langage) | https://fr.wikipedia.org/wiki/Kotlin_(langage) | français | article | CC BY-SA

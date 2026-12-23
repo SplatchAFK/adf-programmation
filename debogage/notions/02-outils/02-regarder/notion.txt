@@ -1,0 +1,12 @@
+titre: Regarder l'état du programme
+genre: liens
+
+ressource: MDN, Qu'est-ce que sont les outils de développement ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools | français | cours | CC BY-SA
+ressource: Wikibooks, The debugger | https://en.wikibooks.org/wiki/Linux_Applications_Debugging_Techniques/The_debugger | anglais | cours | CC BY-SA
+ressource: Wikipédia, Pile d'exécution | https://fr.wikipedia.org/wiki/Pile_d'ex%C3%A9cution | français | article | CC BY-SA
+ressource: Wikipedia, Memory debugger | https://en.wikipedia.org/wiki/Memory_debugger | anglais | article | CC BY-SA
+ressource: Wikipedia, Assertion (software development) | https://en.wikipedia.org/wiki/Assertion_(software_development) | anglais | article | CC BY-SA
+ressource: Documentation de Python, pdb : Le débogueur Python | https://docs.python.org/fr/3.11/library/pdb.html | français | référence | PSF
+ressource: Manuel de GDB, Data (Debugging with GDB) | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Data.html | anglais | référence | GNU FDL
+ressource: Manuel de GDB, Backtrace (Debugging with GDB) | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Backtrace.html | anglais | référence | GNU FDL
+ressource: Manuel de GDB, Set Watchpoints (Debugging with GDB) | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Set-Watchpoints.html | anglais | référence | GNU FDL

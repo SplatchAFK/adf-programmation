@@ -1,0 +1,11 @@
+titre: Ne plus jamais le revoir
+genre: liens
+
+ressource: Documentation de pytest, How to write and report assertions in tests | https://docs.pytest.org/en/stable/how-to/assert.html | anglais | cours | MIT
+ressource: Google, pratiques d'ingénierie, What to look for in a code review | https://google.github.io/eng-practices/review/reviewer/looking-for.html | anglais | cours | CC BY
+ressource: Wikipédia, Test de régression | https://fr.wikipedia.org/wiki/Test_de_r%C3%A9gression | français | article | CC BY-SA
+ressource: Wikipédia, Cinq pourquoi | https://fr.wikipedia.org/wiki/Cinq_pourquoi | français | article | CC BY-SA
+ressource: Wikipédia, Analyse statique de programmes | https://fr.wikipedia.org/wiki/Analyse_statique_de_programmes | français | article | CC BY-SA
+ressource: Wikipedia, Regression testing | https://en.wikipedia.org/wiki/Regression_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Root-cause analysis | https://en.wikipedia.org/wiki/Root-cause_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Postmortem documentation | https://en.wikipedia.org/wiki/Postmortem_documentation | anglais | article | CC BY-SA

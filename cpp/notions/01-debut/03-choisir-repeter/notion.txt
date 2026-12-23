@@ -1,0 +1,10 @@
+titre: Choisir et répéter
+genre: liens
+
+ressource: Wikilivres, Les structures de contrôles | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_structures_de_contr%C3%B4les | français | cours | CC BY-SA
+ressource: Wikilivres, Les structures de contrôles/Exercices | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_structures_de_contr%C3%B4les/Exercices | français | exercice | CC BY-SA
+ressource: Exercism, Conjecture de Collatz | https://exercism.org/fr/tracks/cpp/exercises/collatz-conjecture | français | exercice | MIT
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/cpp/exercises/leap | français | exercice | MIT
+ressource: Rosetta Code, FizzBuzz, C++ | https://rosettacode.org/wiki/FizzBuzz#C++ | anglais | exemples | GNU FDL
+ressource: cppreference, If statement | https://en.cppreference.com/cpp/language/if | anglais | référence | CC BY-SA
+ressource: cppreference, Range-based for loop (since C++11) | https://en.cppreference.com/cpp/language/range-for | anglais | référence | CC BY-SA

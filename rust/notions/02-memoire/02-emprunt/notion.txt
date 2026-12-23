@@ -1,0 +1,11 @@
+titre: Emprunter sans prendre
+genre: liens
+
+ressource: Le langage Rust, Les références et l'emprunt | https://jimskapt.github.io/rust-book-fr/ch04-02-references-and-borrowing.html | français | cours | MIT
+ressource: Le langage Rust, Le type slice | https://jimskapt.github.io/rust-book-fr/ch04-03-slices.html | français | cours | MIT
+ressource: Exercism, Sous-liste | https://exercism.org/fr/tracks/rust/exercises/sublist | français | exercice | MIT
+ressource: Rust by Example, Borrowing | https://doc.rust-lang.org/rust-by-example/scope/borrow.html | anglais | exemples | MIT
+ressource: Rust by Example, Mutability | https://doc.rust-lang.org/rust-by-example/scope/borrow/mut.html | anglais | exemples | MIT
+ressource: Rust by Example, Arrays and Slices | https://doc.rust-lang.org/rust-by-example/primitives/array.html | anglais | exemples | MIT
+ressource: Wikipédia, Référence (programmation) | https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rence_(programmation) | français | article | CC BY-SA
+ressource: Wikipedia, Memory safety | https://en.wikipedia.org/wiki/Memory_safety | anglais | article | CC BY-SA

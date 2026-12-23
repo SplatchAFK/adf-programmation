@@ -1,0 +1,9 @@
+titre: Garder les secrets
+genre: liens
+
+ressource: Documentation de GitHub, Secrets | https://docs.github.com/fr/actions/concepts/security/secrets | français | cours | CC BY
+ressource: Documentation de GitHub, Informations de référence sur l’utilisation sécurisée | https://docs.github.com/fr/actions/reference/security/secure-use | français | cours | CC BY
+ressource: Wikipedia, Supply chain attack | https://en.wikipedia.org/wiki/Supply_chain_attack | anglais | article | CC BY-SA
+ressource: Wikipedia, Principle of least privilege | https://en.wikipedia.org/wiki/Principle_of_least_privilege | anglais | article | CC BY-SA
+ressource: Documentation de GitLab, CI/CD variables | https://docs.gitlab.com/ci/variables/ | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Secrets Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Du texte qui reste lisible
+genre: liens
+
+ressource: Documentation de GitHub, Démarrage rapide pour l’écriture sur GitHub | https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github | français | cours | CC BY
+ressource: Programming Historian, Débuter avec Markdown | https://programminghistorian.org/fr/lecons/debuter-avec-markdown | français | cours | CC BY
+ressource: Markdown Guide, Getting Started | https://www.markdownguide.org/getting-started/ | anglais | cours | CC BY-SA
+ressource: Learn X in Y minutes, Markdown | https://learnxinyminutes.com/fr/markdown/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Markdown | https://fr.wikipedia.org/wiki/Markdown | français | article | CC BY-SA
+ressource: Wikipédia, Langage de balisage léger | https://fr.wikipedia.org/wiki/Langage_de_balisage_l%C3%A9ger | français | article | CC BY-SA
+ressource: Wikipedia, Markdown | https://en.wikipedia.org/wiki/Markdown | anglais | article | CC BY-SA

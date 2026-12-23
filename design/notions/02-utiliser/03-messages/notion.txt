@@ -1,0 +1,11 @@
+titre: Des mots qui aident
+genre: liens
+
+ressource: MDN, Validation des données de formulaires | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms/Form_validation | français | cours | CC BY-SA
+ressource: Wikipédia, Ergonomie des interfaces informatiques | https://fr.wikipedia.org/wiki/Ergonomie_des_interfaces_informatiques | français | article | CC BY-SA
+ressource: Wikipédia, Utilisabilité | https://fr.wikipedia.org/wiki/Utilisabilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Error message | https://en.wikipedia.org/wiki/Error_message | anglais | article | CC BY-SA
+ressource: Wikipedia, Plain language | https://en.wikipedia.org/wiki/Plain_language | anglais | article | CC BY-SA
+ressource: Wikipedia, User interface design | https://en.wikipedia.org/wiki/User_interface_design | anglais | article | CC BY-SA
+ressource: Wikipedia, Usability | https://en.wikipedia.org/wiki/Usability | anglais | article | CC BY-SA
+ressource: Google, guides de style, Documentation Best Practices | https://google.github.io/styleguide/docguide/best_practices.html | anglais | référence | CC BY

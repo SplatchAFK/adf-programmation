@@ -1,0 +1,11 @@
+titre: Le montrer à quelqu'un
+genre: liens
+
+ressource: web.dev, Tests manuels d'accessibilité | https://web.dev/learn/accessibility/test-manual?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Test utilisateur | https://fr.wikipedia.org/wiki/Test_utilisateur | français | article | CC BY-SA
+ressource: Wikipédia, Test A/B | https://fr.wikipedia.org/wiki/Test_A/B | français | article | CC BY-SA
+ressource: Wikipédia, Persona (ergonomie) | https://fr.wikipedia.org/wiki/Persona_(ergonomie) | français | article | CC BY-SA
+ressource: Wikipedia, Usability testing | https://en.wikipedia.org/wiki/Usability_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, A/B testing | https://en.wikipedia.org/wiki/A/B_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Think aloud protocol | https://en.wikipedia.org/wiki/Think_aloud_protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Card sorting | https://en.wikipedia.org/wiki/Card_sorting | anglais | article | CC BY-SA

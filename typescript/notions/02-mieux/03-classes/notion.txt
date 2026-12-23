@@ -1,0 +1,10 @@
+titre: Classes
+genre: liens
+
+ressource: MDN, L'héritage au sein de JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Classes_in_JavaScript | français | cours | CC BY-SA
+ressource: Manuel de TypeScript, Classes | https://www.typescriptlang.org/docs/handbook/2/classes.html | anglais | cours | CC BY
+ressource: Manuel de TypeScript, Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html | anglais | cours | CC BY
+ressource: Exercism, Nom de robot | https://exercism.org/fr/tracks/typescript/exercises/robot-name | français | exercice | MIT
+ressource: Exercism, Compte bancaire | https://exercism.org/fr/tracks/typescript/exercises/bank-account | français | exercice | MIT
+ressource: Exercism, Chiffrement simple | https://exercism.org/fr/tracks/typescript/exercises/simple-cipher | français | exercice | MIT
+ressource: Wikipédia, Classe (informatique) | https://fr.wikipedia.org/wiki/Classe_(informatique) | français | article | CC BY-SA

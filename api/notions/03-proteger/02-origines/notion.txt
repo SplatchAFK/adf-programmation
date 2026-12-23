@@ -1,0 +1,10 @@
+titre: Appels depuis une autre page
+genre: liens
+
+ressource: MDN, Partage des ressources entre origines (CORS) | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/CORS | français | cours | CC BY-SA
+ressource: MDN, Politique de même origine (Same-origin) | https://developer.mozilla.org/fr/docs/Web/Security/Same-origin_policy | français | cours | CC BY-SA
+ressource: Wikipédia, Cross-origin resource sharing | https://fr.wikipedia.org/wiki/Cross-origin_resource_sharing | français | article | CC BY-SA
+ressource: Wikipedia, Cross-origin resource sharing | https://en.wikipedia.org/wiki/Cross-origin_resource_sharing | anglais | article | CC BY-SA
+ressource: Wikipedia, Same-origin policy | https://en.wikipedia.org/wiki/Same-origin_policy | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Cross-Site Request Forgery Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, HTML5 Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

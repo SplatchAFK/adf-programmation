@@ -1,0 +1,9 @@
+id: java
+genre: cursus
+nom: Le langage Java
+description: Un langage solide, très présent dans les entreprises.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Premiers pas
+groupe: objets | Tout est objet
+groupe: outils | Travailler avec Java

@@ -1,0 +1,10 @@
+titre: Regrouper ce qui se ressemble
+genre: liens
+
+ressource: CP-Algorithms, Disjoint Set Union | https://cp-algorithms.com/data_structures/disjoint_set_union.html | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Disjoint set | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/disjoint-set | anglais | exemples | MIT
+ressource: Rosetta Code, Set consolidation | https://rosettacode.org/wiki/Set_consolidation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Union-find | https://fr.wikipedia.org/wiki/Union-find | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme de Kruskal | https://fr.wikipedia.org/wiki/Algorithme_de_Kruskal | français | article | CC BY-SA
+ressource: Wikipedia, Disjoint-set data structure | https://en.wikipedia.org/wiki/Disjoint-set_data_structure | anglais | article | CC BY-SA
+ressource: Wikipedia, Component (graph theory) | https://en.wikipedia.org/wiki/Component_(graph_theory) | anglais | article | CC BY-SA

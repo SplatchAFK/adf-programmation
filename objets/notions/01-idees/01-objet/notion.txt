@@ -1,0 +1,11 @@
+titre: Un objet, c'est quoi ?
+genre: liens
+
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Programmation_Java/Introduction | français | cours | CC BY-SA
+ressource: Wikilivres, Les classes en Java | https://fr.wikibooks.org/wiki/Programmation_Java/Les_classes_en_Java | français | cours | CC BY-SA
+ressource: Wikilivres, Programmation orientée objet pour les non-programmeurs | https://fr.wikibooks.org/wiki/Programmation_Python/Programmation_orient%C3%A9e_objet_pour_les_non-programmeurs | français | cours | CC BY-SA
+ressource: Documentation de C#, Vue d’ensemble des techniques orientées objet en C | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/object-oriented/ | français | cours | CC BY
+ressource: MDN, Programmation orientée objet | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Object-oriented_programming | français | cours | CC BY-SA
+ressource: Rosetta Code, Classes | https://rosettacode.org/wiki/Classes | anglais | exemples | GNU FDL
+ressource: Wikipédia, Programmation orientée objet | https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet | français | article | CC BY-SA
+ressource: Wikipédia, Classe (informatique) | https://fr.wikipedia.org/wiki/Classe_(informatique) | français | article | CC BY-SA

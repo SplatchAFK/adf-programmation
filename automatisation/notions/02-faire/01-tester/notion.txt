@@ -1,0 +1,10 @@
+titre: Lancer les tests tout seuls
+genre: liens
+
+ressource: Documentation de GitHub, Création et test de Python | https://docs.github.com/fr/actions/tutorials/build-and-test-code/python | français | cours | CC BY
+ressource: Documentation de GitHub, Création et test de code Node.js | https://docs.github.com/fr/actions/tutorials/build-and-test-code/nodejs | français | cours | CC BY
+ressource: Documentation de GitHub, Exécution de variantes de tâches dans un workflow | https://docs.github.com/fr/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations | français | cours | CC BY
+ressource: Documentation de pytest, CI Pipelines | https://docs.pytest.org/en/stable/explanation/ci.html | anglais | cours | MIT
+ressource: Wikipédia, Test de régression | https://fr.wikipedia.org/wiki/Test_de_r%C3%A9gression | français | article | CC BY-SA
+ressource: Wikipedia, Test automation | https://en.wikipedia.org/wiki/Test_automation | anglais | article | CC BY-SA
+ressource: Wikipedia, Software testing | https://en.wikipedia.org/wiki/Software_testing | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+titre: Partager entre composants
+genre: liens
+
+ressource: React, Partager l’état entre des composants | https://fr.react.dev/learn/sharing-state-between-components | français | cours | CC BY
+ressource: React, Transmettre des données en profondeur avec le contexte | https://fr.react.dev/learn/passing-data-deeply-with-context | français | cours | CC BY
+ressource: React, Mise à l’échelle en combinant réducteur et contexte | https://fr.react.dev/learn/scaling-up-with-reducer-and-context | français | cours | CC BY
+ressource: Vue, Provide / Inject ​ | https://fr.vuejs.org/guide/components/provide-inject.html | français | cours | CC BY
+ressource: Vue, Gestion d'état ​ | https://fr.vuejs.org/guide/scaling-up/state-management.html | français | cours | CC BY
+ressource: Wikipedia, Redux (software) | https://en.wikipedia.org/wiki/Redux_(software) | anglais | article | CC BY-SA

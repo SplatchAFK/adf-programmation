@@ -1,0 +1,10 @@
+titre: Combien de fois
+genre: liens
+
+ressource: MDN, Quantificateurs | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers | français | cours | CC BY-SA
+ressource: Documentation de Python, Guide des expressions régulières | https://docs.python.org/fr/3.11/howto/regex.html | français | cours | PSF
+ressource: Wikibooks, Operator/asterisk | https://en.wikibooks.org/wiki/Regular_Expressions/operator/asterisk | anglais | cours | CC BY-SA
+ressource: Wikibooks, POSIX Basic Regular Expressions | https://en.wikibooks.org/wiki/Regular_Expressions/POSIX_Basic_Regular_Expressions | anglais | cours | CC BY-SA
+ressource: Wikipédia, Étoile de Kleene | https://fr.wikipedia.org/wiki/%C3%89toile_de_Kleene | français | article | CC BY-SA
+ressource: Wikipedia, Kleene star | https://en.wikipedia.org/wiki/Kleene_star | anglais | article | CC BY-SA
+ressource: Documentation de Python, re : Opérations à base d'expressions rationnelles | https://docs.python.org/fr/3.11/library/re.html | français | référence | PSF

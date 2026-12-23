@@ -1,0 +1,11 @@
+titre: Faire plusieurs choses à la fois
+genre: liens
+
+ressource: Documentation de Go, Concurrency | https://go.dev/doc/effective_go#concurrency | anglais | cours | CC BY
+ressource: Documentation de Go, Go Concurrency Patterns: Pipelines and cancellation | https://go.dev/blog/pipelines | anglais | cours | CC BY
+ressource: Documentation de Go, Codewalk: Share Memory By Communicating | https://go.dev/doc/codewalk/sharemem/ | anglais | cours | CC BY
+ressource: Learn Go with tests, Concurrency | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/concurrency | anglais | cours | MIT
+ressource: Learn Go with tests, Select | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/select | anglais | cours | MIT
+ressource: Exercism, Fréquence des lettres en parallèle | https://exercism.org/fr/tracks/go/exercises/parallel-letter-frequency | français | exercice | MIT
+ressource: Rosetta Code, Concurrent computing, Go | https://rosettacode.org/wiki/Concurrent_computing#Go | anglais | exemples | GNU FDL
+ressource: Wikipédia, Communicating sequential processes | https://fr.wikipedia.org/wiki/Communicating_sequential_processes | français | article | CC BY-SA

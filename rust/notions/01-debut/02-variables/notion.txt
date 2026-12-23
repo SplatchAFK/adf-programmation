@@ -1,0 +1,11 @@
+titre: Variables et types
+genre: liens
+
+ressource: Le langage Rust, Les variables et la mutabilité | https://jimskapt.github.io/rust-book-fr/ch03-01-variables-and-mutability.html | français | cours | MIT
+ressource: Le langage Rust, Les types de données | https://jimskapt.github.io/rust-book-fr/ch03-02-data-types.html | français | cours | MIT
+ressource: Exercism, Les lasagnes délicieuses de Lucian | https://exercism.org/fr/tracks/rust/exercises/lucians-luscious-lasagna | français | exercice | MIT
+ressource: Rust by Example, Variable Bindings | https://doc.rust-lang.org/rust-by-example/variable_bindings.html | anglais | exemples | MIT
+ressource: Rust by Example, Primitives | https://doc.rust-lang.org/rust-by-example/primitives.html | anglais | exemples | MIT
+ressource: Rust by Example, Mutability | https://doc.rust-lang.org/rust-by-example/variable_bindings/mut.html | anglais | exemples | MIT
+ressource: Rosetta Code, Variables, Rust | https://rosettacode.org/wiki/Variables#Rust | anglais | exemples | GNU FDL
+ressource: Wikipédia, Type (informatique) | https://fr.wikipedia.org/wiki/Type_(informatique) | français | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Sans aucun cadre
+genre: liens
+
+ressource: MDN, Web Components (composants web) | https://developer.mozilla.org/fr/docs/Web/API/Web_components | français | cours | CC BY-SA
+ressource: MDN, Utilisation d'éléments personnalisés | https://developer.mozilla.org/fr/docs/Web/API/Web_components/Using_custom_elements | français | cours | CC BY-SA
+ressource: MDN, Utiliser le DOM d'ombre | https://developer.mozilla.org/fr/docs/Web/API/Web_components/Using_shadow_DOM | français | cours | CC BY-SA
+ressource: MDN, Utiliser les éléments template et slot | https://developer.mozilla.org/fr/docs/Web/API/Web_components/Using_templates_and_slots | français | cours | CC BY-SA
+ressource: Vue, Vue et les Web Components ​ | https://fr.vuejs.org/guide/extras/web-components.html | français | cours | CC BY
+ressource: Wikipédia, Composants web | https://fr.wikipedia.org/wiki/Composants_web | français | article | CC BY-SA
+ressource: Wikipedia, Web Components | https://en.wikipedia.org/wiki/Web_Components | anglais | article | CC BY-SA

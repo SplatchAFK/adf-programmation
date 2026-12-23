@@ -1,0 +1,11 @@
+titre: Vérifier à chaque envoi
+genre: liens
+
+ressource: Documentation de GitHub, Intégration continue | https://docs.github.com/fr/actions/get-started/continuous-integration | français | cours | CC BY
+ressource: Documentation de GitHub, Présentation des GitHub Actions | https://docs.github.com/fr/actions/get-started/understand-github-actions | français | cours | CC BY
+ressource: Documentation de GitHub, Démarrage rapide pour GitHub Actions | https://docs.github.com/fr/actions/get-started/quickstart | français | cours | CC BY
+ressource: Wikipédia, Intégration continue | https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue | français | article | CC BY-SA
+ressource: Wikipédia, Devops | https://fr.wikipedia.org/wiki/Devops | français | article | CC BY-SA
+ressource: Wikipedia, Continuous integration | https://en.wikipedia.org/wiki/Continuous_integration | anglais | article | CC BY-SA
+ressource: Wikipedia, CI/CD | https://en.wikipedia.org/wiki/CI/CD | anglais | article | CC BY-SA
+ressource: Documentation de GitLab, Tutorial: Create and run your first GitLab CI/CD pipeline | https://docs.gitlab.com/ci/quick_start/ | anglais | référence | CC BY-SA

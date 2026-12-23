@@ -1,0 +1,10 @@
+titre: Donner des informations à un composant
+genre: liens
+
+ressource: React, Passer des props à un composant | https://fr.react.dev/learn/passing-props-to-a-component | français | cours | CC BY
+ressource: Vue, Props ​ | https://fr.vuejs.org/guide/components/props.html | français | cours | CC BY
+ressource: Vue, Slots ​ | https://fr.vuejs.org/guide/components/slots.html | français | cours | CC BY
+ressource: React, Affichage conditionnel | https://fr.react.dev/learn/conditional-rendering | français | cours | CC BY
+ressource: React, Afficher des listes | https://fr.react.dev/learn/rendering-lists | français | cours | CC BY
+ressource: Vue, Rendu de liste ​ | https://fr.vuejs.org/guide/essentials/list.html | français | cours | CC BY
+ressource: Vue, Rendu conditionnel ​ | https://fr.vuejs.org/guide/essentials/conditional.html | français | cours | CC BY

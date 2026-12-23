@@ -1,0 +1,9 @@
+id: vscode
+genre: cursus
+nom: L'éditeur VS Code
+description: L'éditeur le plus répandu, bien réglé dès le départ.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Premiers pas
+groupe: coder | Coder dedans
+groupe: projet | Mener un projet

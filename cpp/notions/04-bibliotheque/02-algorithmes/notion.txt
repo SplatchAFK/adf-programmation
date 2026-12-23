@@ -1,0 +1,11 @@
+titre: Les algorithmes tout prêts
+genre: liens
+
+ressource: Wikilivres, La librairie standard | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/La_librairie_standard | français | cours | CC BY-SA
+ressource: Exercism, Anagramme | https://exercism.org/fr/tracks/cpp/exercises/anagram | français | exercice | MIT
+ressource: Rosetta Code, Sort an integer array, C++ | https://rosettacode.org/wiki/Sort_an_integer_array#C++ | anglais | exemples | GNU FDL
+ressource: Wikipédia, Itérateur | https://fr.wikipedia.org/wiki/It%C3%A9rateur | français | article | CC BY-SA
+ressource: cppreference, Algorithms library | https://en.cppreference.com/cpp/algorithm | anglais | référence | CC BY-SA
+ressource: cppreference, Std::sort | https://en.cppreference.com/cpp/algorithm/sort | anglais | référence | CC BY-SA
+ressource: cppreference, Iterator library | https://en.cppreference.com/cpp/iterator | anglais | référence | CC BY-SA
+ressource: cppreference, Lambda expressions (since C++11) | https://en.cppreference.com/cpp/language/lambda | anglais | référence | CC BY-SA

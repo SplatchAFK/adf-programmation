@@ -1,0 +1,10 @@
+titre: Trop gourmand
+genre: liens
+
+ressource: Documentation de Python, Glouton contre non-glouton | https://docs.python.org/fr/3.11/howto/regex.html#greedy-versus-non-greedy | français | cours | PSF
+ressource: MDN, Quantificateurs | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers | français | cours | CC BY-SA
+ressource: Learn Regex, Les expressions régulières en clair | https://github.com/ziishaned/learn-regex/blob/master/translations/README-fr.md | français | cours | MIT
+ressource: Wikibooks, Perl-Compatible Regular Expressions | https://en.wikibooks.org/wiki/Regular_Expressions/Perl-Compatible_Regular_Expressions | anglais | cours | CC BY-SA
+ressource: Wikipédia, PCRE | https://fr.wikipedia.org/wiki/PCRE | français | article | CC BY-SA
+ressource: Wikipedia, Perl Compatible Regular Expressions | https://en.wikipedia.org/wiki/Perl_Compatible_Regular_Expressions | anglais | article | CC BY-SA
+ressource: Wikipedia, ReDoS | https://en.wikipedia.org/wiki/ReDoS | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Types et variables
+genre: liens
+
+ressource: Wikilivres, Les types de base et les déclarations | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_types_de_base_et_les_d%C3%A9clarations | français | cours | CC BY-SA
+ressource: Wikilivres, Les opérations de base | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_op%C3%A9rations_de_base | français | cours | CC BY-SA
+ressource: Exercism, Lasagnes | https://exercism.org/fr/tracks/cpp/exercises/lasagna | français | exercice | MIT
+ressource: Rosetta Code, Variables, C++ | https://rosettacode.org/wiki/Variables#C++ | anglais | exemples | GNU FDL
+ressource: Wikipédia, Type (informatique) | https://fr.wikipedia.org/wiki/Type_(informatique) | français | article | CC BY-SA
+ressource: cppreference, Fundamental types | https://en.cppreference.com/cpp/language/types | anglais | référence | CC BY-SA
+ressource: cppreference, Placeholder type specifiers (since C++11) | https://en.cppreference.com/cpp/language/auto | anglais | référence | CC BY-SA
+ressource: cppreference, Initialization | https://en.cppreference.com/cpp/language/initialization | anglais | référence | CC BY-SA

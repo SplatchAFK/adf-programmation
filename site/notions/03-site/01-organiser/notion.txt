@@ -1,0 +1,10 @@
+titre: Ranger ses fichiers et ses pages
+genre: liens
+
+ressource: MDN, Gérer les fichiers | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files | français | cours | CC BY-SA
+ressource: MDN, Structurer des documents | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Structuring_content/Structuring_documents | français | cours | CC BY-SA
+ressource: MDN, À quoi ressemblera le site web ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Your_first_website/What_will_your_website_look_like | français | cours | CC BY-SA
+ressource: Programming Historian, Building a static website with Jekyll and GitHub Pages | https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages | anglais | cours | CC BY
+ressource: Wikipédia, Arborescence | https://fr.wikipedia.org/wiki/Arborescence | français | article | CC BY-SA
+ressource: Wikipédia, Architecture de l'information | https://fr.wikipedia.org/wiki/Architecture_de_l'information | français | article | CC BY-SA
+ressource: Wikipédia, Plan de site | https://fr.wikipedia.org/wiki/Plan_de_site | français | article | CC BY-SA

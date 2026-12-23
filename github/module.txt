@@ -1,0 +1,9 @@
+id: github
+genre: cursus
+nom: Travailler à plusieurs
+description: Proposer, relire et fusionner sans se marcher dessus.
+version: 0.1.0
+base: 0.1.0
+groupe: proposer | Proposer un changement
+groupe: relire | Relire et fusionner
+groupe: libre | Le logiciel libre

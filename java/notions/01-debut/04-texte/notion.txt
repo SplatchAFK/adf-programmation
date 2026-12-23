@@ -1,0 +1,11 @@
+titre: Manipuler du texte
+genre: liens
+
+ressource: Wikilivres, Chaînes de caractères | https://fr.wikibooks.org/wiki/Programmation_Java/Cha%C3%AEnes_de_caract%C3%A8res | français | cours | CC BY-SA
+ressource: Wikilivres, Regex | https://fr.wikibooks.org/wiki/Programmation_Java/Regex | français | cours | CC BY-SA
+ressource: Wikibooks, API/java.lang.String | https://en.wikibooks.org/wiki/Java_Programming/API/java.lang.String | anglais | cours | CC BY-SA
+ressource: Exercism, Inverse une chaîne de caractères | https://exercism.org/fr/tracks/java/exercises/reverse-string | français | exercice | MIT
+ressource: Exercism, Pangramme | https://exercism.org/fr/tracks/java/exercises/pangram | français | exercice | MIT
+ressource: Rosetta Code, String length, Java | https://rosettacode.org/wiki/String_length#Java | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Tokenize a string, Java | https://rosettacode.org/wiki/Tokenize_a_string#Java | anglais | exemples | GNU FDL
+ressource: Wikipédia, Chaîne de caractères | https://fr.wikipedia.org/wiki/Cha%C3%AEne_de_caract%C3%A8res | français | article | CC BY-SA

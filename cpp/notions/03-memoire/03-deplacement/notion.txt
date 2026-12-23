@@ -1,0 +1,10 @@
+titre: Copier ou déplacer
+genre: liens
+
+ressource: Wikilivres, Les références | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_r%C3%A9f%C3%A9rences | français | cours | CC BY-SA
+ressource: Wikipedia, Rule of five (C++) | https://en.wikipedia.org/wiki/Rule_of_five_(C%2B%2B) | anglais | article | CC BY-SA
+ressource: cppreference, Copy constructors | https://en.cppreference.com/cpp/language/copy_constructor | anglais | référence | CC BY-SA
+ressource: cppreference, Move constructors | https://en.cppreference.com/cpp/language/move_constructor | anglais | référence | CC BY-SA
+ressource: cppreference, The rule of three/five/zero | https://en.cppreference.com/cpp/language/rule_of_three | anglais | référence | CC BY-SA
+ressource: cppreference, Value categories | https://en.cppreference.com/cpp/language/value_category | anglais | référence | CC BY-SA
+ressource: cppreference, Std::move | https://en.cppreference.com/cpp/utility/move | anglais | référence | CC BY-SA

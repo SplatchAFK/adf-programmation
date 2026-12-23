@@ -1,0 +1,10 @@
+titre: Plusieurs tâches à la fois
+genre: liens
+
+ressource: Wikilivres, Processus légers et synchronisation | https://fr.wikibooks.org/wiki/Programmation_Java/Processus_l%C3%A9gers_et_synchronisation | français | cours | CC BY-SA
+ressource: Wikibooks, Threads and Runnables | https://en.wikibooks.org/wiki/Java_Programming/Threads_and_Runnables | anglais | cours | CC BY-SA
+ressource: Wikibooks, Basic Synchronization | https://en.wikibooks.org/wiki/Java_Programming/Basic_Synchronization | anglais | cours | CC BY-SA
+ressource: Wikibooks, Concurrent Programming | https://en.wikibooks.org/wiki/Java_Programming/Concurrent_Programming | anglais | cours | CC BY-SA
+ressource: Exercism, Fréquence des lettres en parallèle | https://exercism.org/fr/tracks/java/exercises/parallel-letter-frequency | français | exercice | MIT
+ressource: Rosetta Code, Concurrent computing, Java | https://rosettacode.org/wiki/Concurrent_computing#Java | anglais | exemples | GNU FDL
+ressource: Wikipédia, Thread (informatique) | https://fr.wikipedia.org/wiki/Thread_(informatique) | français | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Piles et files
+genre: liens
+
+ressource: Wikibooks, Stacks and Queues | https://en.wikibooks.org/wiki/Data_Structures/Stacks_and_Queues | anglais | cours | CC BY-SA
+ressource: Exercism, Parenthèses équilibrées | https://exercism.org/fr/tracks/python/exercises/matching-brackets | français | exercice | MIT
+ressource: Exercism, Tampon circulaire | https://exercism.org/fr/tracks/python/exercises/circular-buffer | français | exercice | MIT
+ressource: JavaScript Algorithms, Stack | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/stack | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Queue | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/queue | anglais | exemples | MIT
+ressource: Rosetta Code, Stack | https://rosettacode.org/wiki/Stack | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Queue/Definition | https://rosettacode.org/wiki/Queue/Definition | anglais | exemples | GNU FDL
+ressource: Wikipédia, Pile (informatique) | https://fr.wikipedia.org/wiki/Pile_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, File (structure de données) | https://fr.wikipedia.org/wiki/File_(structure_de_donn%C3%A9es) | français | article | CC BY-SA

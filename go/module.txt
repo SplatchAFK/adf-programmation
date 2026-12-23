@@ -1,0 +1,9 @@
+id: go
+genre: cursus
+nom: Le langage Go
+description: Peu de règles, un code clair, des serveurs rapides.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Premiers pas
+groupe: donnees | Ranger ses données
+groupe: solide | Du code solide

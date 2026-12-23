@@ -1,0 +1,10 @@
+titre: Son nom de domaine
+genre: liens
+
+ressource: MDN, Comprendre les noms de domaine | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name | français | cours | CC BY-SA
+ressource: Documentation de GitHub, À propos des domaines personnalisés et des pages GitHub | https://docs.github.com/fr/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages | français | cours | CC BY
+ressource: Wikipédia, Nom de domaine | https://fr.wikipedia.org/wiki/Nom_de_domaine | français | article | CC BY-SA
+ressource: Wikipédia, Registraire de nom de domaine | https://fr.wikipedia.org/wiki/Registraire_de_nom_de_domaine | français | article | CC BY-SA
+ressource: Wikipédia, Domain Name System | https://fr.wikipedia.org/wiki/Domain_Name_System | français | article | CC BY-SA
+ressource: Wikipédia, .fr | https://fr.wikipedia.org/wiki/.fr | français | article | CC BY-SA
+ressource: Wikipedia, Domain name | https://en.wikipedia.org/wiki/Domain_name | anglais | article | CC BY-SA

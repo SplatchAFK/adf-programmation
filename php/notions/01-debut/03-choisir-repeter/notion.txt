@@ -1,0 +1,10 @@
+titre: Choisir et répéter
+genre: liens
+
+ressource: Wikilivres, Structures de contrôle | https://fr.wikibooks.org/wiki/Programmation_PHP/Structures_de_contr%C3%B4le | français | cours | CC BY-SA
+ressource: Exercism, Conjecture de Collatz | https://exercism.org/fr/tracks/php/exercises/collatz-conjecture | français | exercice | MIT
+ressource: Exercism, Gouttes de pluie | https://exercism.org/fr/tracks/php/exercises/raindrops | français | exercice | MIT
+ressource: Rosetta Code, FizzBuzz, PHP | https://rosettacode.org/wiki/FizzBuzz#PHP | anglais | exemples | GNU FDL
+ressource: Manuel de PHP, PHP: if | https://www.php.net/manual/fr/control-structures.if.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: foreach | https://www.php.net/manual/fr/control-structures.foreach.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: match | https://www.php.net/manual/fr/control-structures.match.php | français | référence | CC BY

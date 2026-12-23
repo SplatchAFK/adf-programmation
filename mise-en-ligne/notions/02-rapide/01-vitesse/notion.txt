@@ -1,0 +1,10 @@
+titre: Mesurer et alléger
+genre: liens
+
+ressource: web.dev, Pourquoi la vitesse est-elle importante ? | https://web.dev/learn/performance/why-speed-matters?hl=fr | français | cours | CC BY
+ressource: web.dev, Performances des images | https://web.dev/learn/performance/image-performance?hl=fr | français | cours | CC BY
+ressource: web.dev, Considérations générales sur les performances HTML | https://web.dev/learn/performance/general-html-performance?hl=fr | français | cours | CC BY
+ressource: web.dev, Web Vitals | https://web.dev/articles/vitals?hl=fr | français | cours | CC BY
+ressource: MDN, Performance Web | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Performance | français | cours | CC BY-SA
+ressource: Wikipédia, Réseau de diffusion de contenu | https://fr.wikipedia.org/wiki/R%C3%A9seau_de_diffusion_de_contenu | français | article | CC BY-SA
+ressource: Wikipedia, Web performance | https://en.wikipedia.org/wiki/Web_performance | anglais | article | CC BY-SA

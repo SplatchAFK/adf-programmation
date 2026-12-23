@@ -1,0 +1,10 @@
+titre: Rapide et utilisable par tous
+genre: liens
+
+ressource: Vue, Performance ​ | https://fr.vuejs.org/guide/best-practices/performance.html | français | cours | CC BY
+ressource: Vue, Accessibilité ​ | https://fr.vuejs.org/guide/best-practices/accessibility.html | français | cours | CC BY
+ressource: Vue, Sécurité ​ | https://fr.vuejs.org/guide/best-practices/security.html | français | cours | CC BY
+ressource: Vue, Tester ​ | https://fr.vuejs.org/guide/scaling-up/testing.html | français | cours | CC BY
+ressource: React, Garder les composants purs | https://fr.react.dev/learn/keeping-components-pure | français | cours | CC BY
+ressource: MDN, Accessibility in React | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/React_accessibility | anglais | cours | CC BY-SA
+ressource: Wikipedia, Virtual DOM | https://en.wikipedia.org/wiki/Virtual_DOM | anglais | article | CC BY-SA

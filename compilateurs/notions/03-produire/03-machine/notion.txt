@@ -1,0 +1,10 @@
+titre: Parler à la machine
+genre: liens
+
+ressource: Wikilivres, X86/Introduction | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86/Introduction | français | cours | CC BY-SA
+ressource: Tutoriel de LLVM, Kaleidoscope: Compiling to Object Code | https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl08.html | anglais | cours | Apache 2.0
+ressource: Wikibooks, Code Generation | https://en.wikibooks.org/wiki/Compiler_Construction/Code_Generation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Édition de liens | https://fr.wikipedia.org/wiki/%C3%89dition_de_liens | français | article | CC BY-SA
+ressource: Wikipedia, Register allocation | https://en.wikipedia.org/wiki/Register_allocation | anglais | article | CC BY-SA
+ressource: Wikipedia, Code generation (compiler) | https://en.wikipedia.org/wiki/Code_generation_(compiler) | anglais | article | CC BY-SA
+ressource: Wikipedia, Calling convention | https://en.wikipedia.org/wiki/Calling_convention | anglais | article | CC BY-SA

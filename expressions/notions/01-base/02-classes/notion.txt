@@ -1,0 +1,10 @@
+titre: Un caractère parmi d'autres
+genre: liens
+
+ressource: MDN, Classes de caractères | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes | français | cours | CC BY-SA
+ressource: Wikibooks, Operator/box | https://en.wikibooks.org/wiki/Regular_Expressions/operator/box | anglais | cours | CC BY-SA
+ressource: Wikibooks, Operator/careted box | https://en.wikibooks.org/wiki/Regular_Expressions/operator/careted_box | anglais | cours | CC BY-SA
+ressource: Wikibooks, Operator/character range | https://en.wikibooks.org/wiki/Regular_Expressions/operator/character_range | anglais | cours | CC BY-SA
+ressource: Wikibooks, Operator/dot | https://en.wikibooks.org/wiki/Regular_Expressions/operator/dot | anglais | cours | CC BY-SA
+ressource: Wikipédia, Expression régulière | https://fr.wikipedia.org/wiki/Expression_r%C3%A9guli%C3%A8re | français | article | CC BY-SA
+ressource: Documentation de Python, re : Opérations à base d'expressions rationnelles | https://docs.python.org/fr/3.11/library/re.html | français | référence | PSF

@@ -1,0 +1,10 @@
+titre: Dessiner avant de coder
+genre: liens
+
+ressource: MDN, À quoi ressemblera le site web ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Your_first_website/What_will_your_website_look_like | français | cours | CC BY-SA
+ressource: Wikipédia, Wireframe (design) | https://fr.wikipedia.org/wiki/Wireframe_(design) | français | article | CC BY-SA
+ressource: Wikipédia, Inkscape | https://fr.wikipedia.org/wiki/Inkscape | français | article | CC BY-SA
+ressource: Wikipedia, Website wireframe | https://en.wikipedia.org/wiki/Website_wireframe | anglais | article | CC BY-SA
+ressource: Wikipedia, Paper prototyping | https://en.wikipedia.org/wiki/Paper_prototyping | anglais | article | CC BY-SA
+ressource: Wikipedia, Design thinking | https://en.wikipedia.org/wiki/Design_thinking | anglais | article | CC BY-SA
+ressource: Wikipedia, Mockup | https://en.wikipedia.org/wiki/Mockup | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Répondre aux gestes
+genre: liens
+
+ressource: React, Ajouter de l’interactivité | https://fr.react.dev/learn/adding-interactivity | français | cours | CC BY
+ressource: React, Réagir aux événements | https://fr.react.dev/learn/responding-to-events | français | cours | CC BY
+ressource: Vue, Gestion d'événement ​ | https://fr.vuejs.org/guide/essentials/event-handling.html | français | cours | CC BY
+ressource: Vue, Les événements de composant ​ | https://fr.vuejs.org/guide/components/events.html | français | cours | CC BY
+ressource: MDN, Introduction aux évènements | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Events | français | cours | CC BY-SA
+ressource: Wikipédia, Programmation événementielle | https://fr.wikipedia.org/wiki/Programmation_%C3%A9v%C3%A9nementielle | français | article | CC BY-SA
+ressource: Wikipedia, Event-driven programming | https://en.wikipedia.org/wiki/Event-driven_programming | anglais | article | CC BY-SA

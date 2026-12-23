@@ -1,0 +1,10 @@
+titre: Types et opérateurs
+genre: liens
+
+ressource: Wikilivres, Types de base | https://fr.wikibooks.org/wiki/Programmation_Java/Types_de_base | français | cours | CC BY-SA
+ressource: Wikilivres, Opérateurs | https://fr.wikibooks.org/wiki/Programmation_Java/Op%C3%A9rateurs | français | cours | CC BY-SA
+ressource: Wikilivres, Transtypage | https://fr.wikibooks.org/wiki/Programmation_Java/Transtypage | français | cours | CC BY-SA
+ressource: Wikibooks, Primitive Types | https://en.wikibooks.org/wiki/Java_Programming/Primitive_Types | anglais | cours | CC BY-SA
+ressource: Exercism, Cuisine ta lasagne | https://exercism.org/fr/tracks/java/exercises/lasagna | français | exercice | MIT
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/java/exercises/leap | français | exercice | MIT
+ressource: Rosetta Code, Variables, Java | https://rosettacode.org/wiki/Variables#Java | anglais | exemples | GNU FDL

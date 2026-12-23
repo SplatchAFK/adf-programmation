@@ -1,0 +1,10 @@
+titre: Dire qu'il n'y a rien
+genre: liens
+
+ressource: Le langage Rust, Définir une énumération | https://jimskapt.github.io/rust-book-fr/ch06-01-defining-an-enum.html | français | cours | MIT
+ressource: Wikibooks, Understanding monads/Maybe | https://en.wikibooks.org/wiki/Haskell/Understanding_monads/Maybe | anglais | cours | CC BY-SA
+ressource: Exercism, Somme des multiples | https://exercism.org/fr/tracks/haskell/exercises/sum-of-multiples | français | exercice | MIT
+ressource: Rust by Example, Option | https://doc.rust-lang.org/rust-by-example/std/option.html | anglais | exemples | MIT
+ressource: Wikipédia, Monade (informatique) | https://fr.wikipedia.org/wiki/Monade_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Option type | https://en.wikipedia.org/wiki/Option_type | anglais | article | CC BY-SA
+ressource: Wikipedia, Null pointer, Mitigation | https://en.wikipedia.org/wiki/Null_pointer#Mitigation | anglais | article | CC BY-SA

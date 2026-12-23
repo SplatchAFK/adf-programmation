@@ -1,0 +1,12 @@
+titre: Lancer son premier programme
+genre: liens
+
+ressource: Le langage Rust, Installation | https://jimskapt.github.io/rust-book-fr/ch01-01-installation.html | français | cours | MIT
+ressource: Le langage Rust, Hello, world! | https://jimskapt.github.io/rust-book-fr/ch01-02-hello-world.html | français | cours | MIT
+ressource: Le langage Rust, Hello, Cargo! | https://jimskapt.github.io/rust-book-fr/ch01-03-hello-cargo.html | français | cours | MIT
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/rust/exercises/hello-world | français | exercice | MIT
+ressource: Rustlings | https://github.com/rust-lang/rustlings | anglais | exercice | MIT
+ressource: Learn X in Y minutes, Rust | https://learnxinyminutes.com/fr/rust/ | français | exemples | CC BY-SA
+ressource: Rust by Example, Hello World | https://doc.rust-lang.org/rust-by-example/hello.html | anglais | exemples | MIT
+ressource: Wikipédia, Rust (langage) | https://fr.wikipedia.org/wiki/Rust_(langage) | français | article | CC BY-SA
+ressource: Wikipedia, Rust (programming language) | https://en.wikipedia.org/wiki/Rust_(programming_language) | anglais | article | CC BY-SA

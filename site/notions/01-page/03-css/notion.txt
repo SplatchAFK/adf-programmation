@@ -1,0 +1,10 @@
+titre: Donner du style
+genre: liens
+
+ressource: MDN, Qu'est-ce que le CSS ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Styling_basics/What_is_CSS | français | cours | CC BY-SA
+ressource: MDN, Commencer avec le CSS | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Styling_basics/Getting_started | français | cours | CC BY-SA
+ressource: web.dev, Modèle Box | https://web.dev/learn/css/box-model?hl=fr | français | cours | CC BY
+ressource: web.dev, Sélecteurs | https://web.dev/learn/css/selectors?hl=fr | français | cours | CC BY
+ressource: Wikilivres, Le langage CSS | https://fr.wikibooks.org/wiki/Le_langage_CSS | français | cours | CC BY-SA
+ressource: Microsoft, Web Dev for Beginners, Intro to css | https://github.com/microsoft/Web-Dev-For-Beginners/blob/main/3-terrarium/2-intro-to-css/README.md | anglais | cours | MIT
+ressource: Wikipédia, Feuilles de style en cascade | https://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade | français | article | CC BY-SA

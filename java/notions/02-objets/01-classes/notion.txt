@@ -1,0 +1,11 @@
+titre: Classes et objets
+genre: liens
+
+ressource: Wikilivres, Les classes en Java | https://fr.wikibooks.org/wiki/Programmation_Java/Les_classes_en_Java | français | cours | CC BY-SA
+ressource: Wikilivres, Instanciation et cycle de vie | https://fr.wikibooks.org/wiki/Programmation_Java/Instanciation_et_cycle_de_vie | français | cours | CC BY-SA
+ressource: Wikilivres, Membres | https://fr.wikibooks.org/wiki/Programmation_Java/Membres | français | cours | CC BY-SA
+ressource: Wikilivres, This | https://fr.wikibooks.org/wiki/Programmation_Java/this | français | cours | CC BY-SA
+ressource: Wikibooks, Classes and Objects | https://en.wikibooks.org/wiki/Java_Programming/Classes_and_Objects | anglais | cours | CC BY-SA
+ressource: Exercism, Horloge | https://exercism.org/fr/tracks/java/exercises/clock | français | exercice | MIT
+ressource: Rosetta Code, Classes, Java | https://rosettacode.org/wiki/Classes#Java | anglais | exemples | GNU FDL
+ressource: Wikipédia, Classe (informatique) | https://fr.wikipedia.org/wiki/Classe_(informatique) | français | article | CC BY-SA

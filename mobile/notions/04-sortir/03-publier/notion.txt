@@ -1,0 +1,11 @@
+titre: La proposer aux autres
+genre: liens
+
+ressource: Android Developers, Publier votre application | https://developer.android.com/studio/publish?hl=fr | français | cours | CC BY
+ressource: MDN, Comment rendre les PWA installables | https://developer.mozilla.org/fr/docs/Web/Progressive_web_apps/Tutorials/js13kGames/Installable_PWAs | français | cours | CC BY-SA
+ressource: Documentation de Flutter, Build and release an Android app | https://docs.flutter.dev/deployment/android | anglais | cours | CC BY
+ressource: Wikipédia, F-Droid | https://fr.wikipedia.org/wiki/F-Droid | français | article | CC BY-SA
+ressource: Wikipédia, Google Play | https://fr.wikipedia.org/wiki/Google_Play | français | article | CC BY-SA
+ressource: Wikipédia, App Store | https://fr.wikipedia.org/wiki/App_Store | français | article | CC BY-SA
+ressource: Wikipédia, APK (format de fichier) | https://fr.wikipedia.org/wiki/APK_(format_de_fichier) | français | article | CC BY-SA
+ressource: Wikipedia, F-Droid | https://en.wikipedia.org/wiki/F-Droid | anglais | article | CC BY-SA

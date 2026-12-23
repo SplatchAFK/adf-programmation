@@ -1,0 +1,12 @@
+titre: Ranger dans des collections
+genre: liens
+
+ressource: Wikilivres, Collections | https://fr.wikibooks.org/wiki/Programmation_Java/Collections | français | cours | CC BY-SA
+ressource: Wikilivres, Tableaux | https://fr.wikibooks.org/wiki/Programmation_Java/Tableaux | français | cours | CC BY-SA
+ressource: Wikilivres, Types génériques | https://fr.wikibooks.org/wiki/Programmation_Java/Types_g%C3%A9n%C3%A9riques | français | cours | CC BY-SA
+ressource: Wikibooks, Collection | https://en.wikibooks.org/wiki/Java_Programming/Collection | anglais | cours | CC BY-SA
+ressource: Wikibooks, ArrayList | https://en.wikibooks.org/wiki/Java_Programming/ArrayList | anglais | cours | CC BY-SA
+ressource: Exercism, Comptage de mots | https://exercism.org/fr/tracks/java/exercises/word-count | français | exercice | MIT
+ressource: Exercism, ETL | https://exercism.org/fr/tracks/java/exercises/etl | français | exercice | MIT
+ressource: Rosetta Code, Collections, Java | https://rosettacode.org/wiki/Collections#Java | anglais | exemples | GNU FDL
+ressource: Wikipedia, Java collections framework | https://en.wikipedia.org/wiki/Java_collections_framework | anglais | article | CC BY-SA

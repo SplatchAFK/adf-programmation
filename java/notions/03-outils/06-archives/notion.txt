@@ -1,0 +1,11 @@
+titre: Construire et partager
+genre: liens
+
+ressource: Wikilivres, Créer une archive Java | https://fr.wikibooks.org/wiki/Programmation_Java/Cr%C3%A9er_une_archive_Java | français | cours | CC BY-SA
+ressource: Wikilivres, Tags Javadoc | https://fr.wikibooks.org/wiki/Programmation_Java/Tags_Javadoc | français | cours | CC BY-SA
+ressource: Wikilivres, Eclipse | https://fr.wikibooks.org/wiki/Programmation_Java/Eclipse | français | cours | CC BY-SA
+ressource: Wikilivres, Visual Studio Code | https://fr.wikibooks.org/wiki/Programmation_Java/Visual_Studio_Code | français | cours | CC BY-SA
+ressource: Wikipédia, JAR (format de fichier) | https://fr.wikipedia.org/wiki/JAR_(format_de_fichier) | français | article | CC BY-SA
+ressource: Wikipédia, Apache Maven | https://fr.wikipedia.org/wiki/Apache_Maven | français | article | CC BY-SA
+ressource: Wikipédia, Javadoc | https://fr.wikipedia.org/wiki/Javadoc | français | article | CC BY-SA
+ressource: Wikipédia, Gradle | https://fr.wikipedia.org/wiki/Gradle | français | article | CC BY-SA

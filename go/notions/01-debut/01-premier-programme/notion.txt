@@ -1,0 +1,11 @@
+titre: Lancer son premier programme
+genre: liens
+
+ressource: Documentation de Go, Tutorial: Get started with Go | https://go.dev/doc/tutorial/getting-started | anglais | cours | CC BY
+ressource: Documentation de Go, Download and install | https://go.dev/doc/install | anglais | cours | CC BY
+ressource: Documentation de Go, How to Write Go Code | https://go.dev/doc/code | anglais | cours | CC BY
+ressource: Learn Go with tests, Hello, World | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/hello-world | anglais | cours | MIT
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/go/exercises/hello-world | français | exercice | MIT
+ressource: Learn X in Y minutes, Go | https://learnxinyminutes.com/fr/go/ | français | exemples | CC BY-SA
+ressource: Rosetta Code, Hello world/Text, Go | https://rosettacode.org/wiki/Hello_world/Text#Go | anglais | exemples | GNU FDL
+ressource: Wikipédia, Go (langage) | https://fr.wikipedia.org/wiki/Go_(langage) | français | article | CC BY-SA

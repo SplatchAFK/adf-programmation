@@ -1,0 +1,10 @@
+titre: Un même appel, plusieurs réponses
+genre: liens
+
+ressource: Wikilivres, Polymorphisme | https://fr.wikibooks.org/wiki/Programmation_Java/Polymorphisme | français | cours | CC BY-SA
+ressource: Wikilivres, Interfaces | https://fr.wikibooks.org/wiki/Programmation_Java/Interfaces | français | cours | CC BY-SA
+ressource: Documentation de C#, Polymorphisme | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/object-oriented/polymorphism | français | cours | CC BY
+ressource: Rosetta Code, Polymorphism | https://rosettacode.org/wiki/Polymorphism | anglais | exemples | GNU FDL
+ressource: Wikipédia, Polymorphisme (informatique) | https://fr.wikipedia.org/wiki/Polymorphisme_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Interface (programmation orientée objet) | https://fr.wikipedia.org/wiki/Interface_(programmation_orient%C3%A9e_objet) | français | article | CC BY-SA
+ressource: Wikipédia, Duck typing | https://fr.wikipedia.org/wiki/Duck_typing | français | article | CC BY-SA

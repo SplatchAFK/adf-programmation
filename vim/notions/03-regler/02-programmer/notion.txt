@@ -1,0 +1,10 @@
+titre: Programmer dans Vim
+genre: liens
+
+ressource: Wikibooks, Vim/Useful things for programmers to know | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/Useful_things_for_programmers_to_know | anglais | cours | CC BY-SA
+ressource: Wikibooks, Vim/Tips and Tricks | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/Tips_and_Tricks | anglais | cours | CC BY-SA
+ressource: tldr, nvim | https://github.com/tldr-pages/tldr/blob/main/pages/common/nvim.md | anglais | exemples | CC BY
+ressource: Wikipedia, Neovim | https://en.wikipedia.org/wiki/Neovim | anglais | article | CC BY-SA
+ressource: Wikipedia, Language Server Protocol | https://en.wikipedia.org/wiki/Language_Server_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Ctags | https://en.wikipedia.org/wiki/Ctags | anglais | article | CC BY-SA
+ressource: ArchWiki, Neovim | https://wiki.archlinux.org/title/Neovim | anglais | référence | GNU FDL

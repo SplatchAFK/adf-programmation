@@ -1,0 +1,10 @@
+titre: Éviter qu'elle vieillisse
+genre: liens
+
+ressource: Guides open source, Bonnes pratiques pour les responsables | https://opensource.guide/fr/best-practices/ | français | cours | CC BY
+ressource: Wikipédia, Wiki | https://fr.wikipedia.org/wiki/Wiki | français | article | CC BY-SA
+ressource: Wikipédia, Dette technique | https://fr.wikipedia.org/wiki/Dette_technique | français | article | CC BY-SA
+ressource: Wikipedia, Link rot | https://en.wikipedia.org/wiki/Link_rot | anglais | article | CC BY-SA
+ressource: Wikipedia, Software rot | https://en.wikipedia.org/wiki/Software_rot | anglais | article | CC BY-SA
+ressource: Google, guides de style, Documentation Best Practices | https://google.github.io/styleguide/docguide/best_practices.html | anglais | référence | CC BY
+ressource: Google, guides de style, Philosophy | https://google.github.io/styleguide/docguide/philosophy.html | anglais | référence | CC BY

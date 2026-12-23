@@ -1,0 +1,11 @@
+titre: Les graphes
+genre: liens
+
+ressource: Wikibooks, Graphs | https://en.wikibooks.org/wiki/Data_Structures/Graphs | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Breadth-first search | https://cp-algorithms.com/graph/breadth-first-search.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Depth First Search | https://cp-algorithms.com/graph/depth-first-search.html | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Graph | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/graph | anglais | exemples | MIT
+ressource: Wikipédia, Graphe (type abstrait) | https://fr.wikipedia.org/wiki/Graphe_(type_abstrait) | français | article | CC BY-SA
+ressource: Wikipédia, Liste d'adjacence | https://fr.wikipedia.org/wiki/Liste_d'adjacence | français | article | CC BY-SA
+ressource: Wikipédia, Matrice d'adjacence | https://fr.wikipedia.org/wiki/Matrice_d'adjacence | français | article | CC BY-SA
+ressource: Wikipédia, Théorie des graphes | https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_graphes | français | article | CC BY-SA

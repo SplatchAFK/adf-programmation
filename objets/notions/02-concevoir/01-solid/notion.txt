@@ -1,0 +1,11 @@
+titre: Cinq principes utiles
+genre: liens
+
+ressource: Clean Code Python | https://github.com/zedr/clean-code-python | anglais | cours | MIT
+ressource: Clean Code JavaScript | https://github.com/ryanmcdermott/clean-code-javascript | anglais | cours | MIT
+ressource: Wikipédia, SOLID (informatique) | https://fr.wikipedia.org/wiki/SOLID_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Principe de responsabilité unique | https://fr.wikipedia.org/wiki/Principe_de_responsabilit%C3%A9_unique | français | article | CC BY-SA
+ressource: Wikipédia, Principe ouvert/fermé | https://fr.wikipedia.org/wiki/Principe_ouvert/ferm%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Principe de substitution de Liskov | https://fr.wikipedia.org/wiki/Principe_de_substitution_de_Liskov | français | article | CC BY-SA
+ressource: Wikipédia, Inversion des dépendances | https://fr.wikipedia.org/wiki/Inversion_des_d%C3%A9pendances | français | article | CC BY-SA
+ressource: Wikipédia, Principe de ségrégation des interfaces | https://fr.wikipedia.org/wiki/Principe_de_s%C3%A9gr%C3%A9gation_des_interfaces | français | article | CC BY-SA

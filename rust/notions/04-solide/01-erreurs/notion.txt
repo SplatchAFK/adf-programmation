@@ -1,0 +1,11 @@
+titre: Gérer les erreurs
+genre: liens
+
+ressource: Le langage Rust, Les erreurs irrécupérables avec panic! | https://jimskapt.github.io/rust-book-fr/ch09-01-unrecoverable-errors-with-panic.html | français | cours | MIT
+ressource: Le langage Rust, Des erreurs récupérables avec Result | https://jimskapt.github.io/rust-book-fr/ch09-02-recoverable-errors-with-result.html | français | cours | MIT
+ressource: Le langage Rust, Paniquer ou ne pas paniquer, telle est la question | https://jimskapt.github.io/rust-book-fr/ch09-03-to-panic-or-not-to-panic.html | français | cours | MIT
+ressource: Exercism, Bavard | https://exercism.org/fr/tracks/rust/exercises/wordy | français | exercice | MIT
+ressource: Rust by Example, Error handling | https://doc.rust-lang.org/rust-by-example/error.html | anglais | exemples | MIT
+ressource: Rust by Example, Result | https://doc.rust-lang.org/rust-by-example/error/result.html | anglais | exemples | MIT
+ressource: Rust by Example, Option | https://doc.rust-lang.org/rust-by-example/std/option.html | anglais | exemples | MIT
+ressource: Wikipédia, Système de gestion d'exceptions | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_gestion_d'exceptions | français | article | CC BY-SA

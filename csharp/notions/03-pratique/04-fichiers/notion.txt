@@ -1,0 +1,10 @@
+titre: Fichiers et texte
+genre: liens
+
+ressource: Wikilivres, Les fichiers | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_fichiers | français | cours | CC BY-SA
+ressource: Wikilivres, Entrées-sorties | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Entr%C3%A9es-sorties | français | cours | CC BY-SA
+ressource: Wikilivres, Expression régulière | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Expression_r%C3%A9guli%C3%A8re | français | cours | CC BY-SA
+ressource: Documentation de C#, Chaînes et littéraux de chaîne | https://learn.microsoft.com/fr-fr/dotnet/csharp/programming-guide/strings/ | français | cours | CC BY
+ressource: Wikilivres, La sérialisation | https://fr.wikibooks.org/wiki/Programmation_C_sharp/La_s%C3%A9rialisation | français | cours | CC BY-SA
+ressource: Exercism, Grep | https://exercism.org/fr/tracks/csharp/exercises/grep | français | exercice | MIT
+ressource: Exercism, Tournoi | https://exercism.org/fr/tracks/csharp/exercises/tournament | français | exercice | MIT

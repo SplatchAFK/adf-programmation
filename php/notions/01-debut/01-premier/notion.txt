@@ -1,0 +1,11 @@
+titre: Lancer sa première page
+genre: liens
+
+ressource: Manuel de PHP, La première page PHP | https://www.php.net/manual/fr/tutorial.firstpage.php | français | cours | CC BY
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Programmation_PHP/Introduction | français | cours | CC BY-SA
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/php/exercises/hello-world | français | exercice | MIT
+ressource: Learn X in Y minutes, PHP | https://learnxinyminutes.com/fr/php/ | français | exemples | CC BY-SA
+ressource: Rosetta Code, Hello world/Text, PHP | https://rosettacode.org/wiki/Hello_world/Text#PHP | anglais | exemples | GNU FDL
+ressource: Wikipédia, PHP | https://fr.wikipedia.org/wiki/PHP | français | article | CC BY-SA
+ressource: Manuel de PHP, Qu'est-ce que PHP et que peut-il faire ? | https://www.php.net/manual/fr/introduction.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: Serveur web interne | https://www.php.net/manual/fr/features.commandline.webserver.php | français | référence | CC BY

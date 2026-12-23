@@ -1,0 +1,10 @@
+titre: Aligner et espacer
+genre: liens
+
+ressource: web.dev, Espacement | https://web.dev/learn/css/spacing?hl=fr | français | cours | CC BY
+ressource: web.dev, Grille | https://web.dev/learn/css/grid?hl=fr | français | cours | CC BY
+ressource: web.dev, Flexbox | https://web.dev/learn/css/flexbox?hl=fr | français | cours | CC BY
+ressource: MDN, Grilles | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/CSS_layout/Grids | français | cours | CC BY-SA
+ressource: Wikipédia, Grille (mise en page) | https://fr.wikipedia.org/wiki/Grille_(mise_en_page) | français | article | CC BY-SA
+ressource: Wikipédia, Nombre d'or | https://fr.wikipedia.org/wiki/Nombre_d'or | français | article | CC BY-SA
+ressource: Wikipedia, Grid (graphic design) | https://en.wikipedia.org/wiki/Grid_(graphic_design) | anglais | article | CC BY-SA

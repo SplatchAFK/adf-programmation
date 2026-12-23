@@ -1,0 +1,10 @@
+titre: Ne jamais modifier
+genre: liens
+
+ressource: React, Mettre à jour les objets d’un état | https://fr.react.dev/learn/updating-objects-in-state | français | cours | CC BY
+ressource: React, Mettre à jour les tableaux d’un état | https://fr.react.dev/learn/updating-arrays-in-state | français | cours | CC BY
+ressource: Le langage Rust, Les variables et la mutabilité | https://jimskapt.github.io/rust-book-fr/ch03-01-variables-and-mutability.html | français | cours | MIT
+ressource: Rosetta Code, Enforced immutability | https://rosettacode.org/wiki/Enforced_immutability | anglais | exemples | GNU FDL
+ressource: Wikipédia, Objet immuable | https://fr.wikipedia.org/wiki/Objet_immuable | français | article | CC BY-SA
+ressource: Wikipedia, Persistent data structure | https://en.wikipedia.org/wiki/Persistent_data_structure | anglais | article | CC BY-SA
+ressource: Wikipedia, Immutable object | https://en.wikipedia.org/wiki/Immutable_object | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: La propriété
+genre: liens
+
+ressource: Le langage Rust, Comprendre la possession | https://jimskapt.github.io/rust-book-fr/ch04-00-understanding-ownership.html | français | cours | MIT
+ressource: Le langage Rust, Qu'est-ce que la possession ? | https://jimskapt.github.io/rust-book-fr/ch04-01-what-is-ownership.html | français | cours | MIT
+ressource: Exercism, Inverse une chaîne de caractères | https://exercism.org/fr/tracks/rust/exercises/reverse-string | français | exercice | MIT
+ressource: Rust by Example, Scoping rules | https://doc.rust-lang.org/rust-by-example/scope.html | anglais | exemples | MIT
+ressource: Rust by Example, Ownership and moves | https://doc.rust-lang.org/rust-by-example/scope/move.html | anglais | exemples | MIT
+ressource: Rust by Example, RAII | https://doc.rust-lang.org/rust-by-example/scope/raii.html | anglais | exemples | MIT
+ressource: Wikipédia, Fuite de mémoire | https://fr.wikipedia.org/wiki/Fuite_de_m%C3%A9moire | français | article | CC BY-SA
+ressource: Wikipedia, Resource acquisition is initialization | https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization | anglais | article | CC BY-SA

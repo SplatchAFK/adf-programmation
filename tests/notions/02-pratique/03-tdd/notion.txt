@@ -1,0 +1,10 @@
+titre: Écrire le test d'abord
+genre: liens
+
+ressource: Wikilivres, Tests et conception | https://fr.wikibooks.org/wiki/Introduction_au_test_logiciel/Tests_et_conception | français | cours | CC BY-SA
+ressource: Le langage Rust, Développer les fonctionnalités de la bibliothèque avec le TDD | https://jimskapt.github.io/rust-book-fr/ch12-04-testing-the-librarys-functionality.html | français | cours | MIT
+ressource: Learn Go with tests, Hello, World | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/hello-world | anglais | cours | MIT
+ressource: Wikipédia, Test driven development | https://fr.wikipedia.org/wiki/Test_driven_development | français | article | CC BY-SA
+ressource: Wikipédia, Programmation pilotée par le comportement | https://fr.wikipedia.org/wiki/Programmation_pilot%C3%A9e_par_le_comportement | français | article | CC BY-SA
+ressource: Wikipédia, Extreme programming | https://fr.wikipedia.org/wiki/Extreme_programming | français | article | CC BY-SA
+ressource: Wikipedia, Test-driven development | https://en.wikipedia.org/wiki/Test-driven_development | anglais | article | CC BY-SA

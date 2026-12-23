@@ -1,0 +1,10 @@
+titre: Choisir et répéter
+genre: liens
+
+ressource: Wikilivres, Conditions | https://fr.wikibooks.org/wiki/Programmation_Java/Conditions | français | cours | CC BY-SA
+ressource: Wikilivres, Itérations | https://fr.wikibooks.org/wiki/Programmation_Java/It%C3%A9rations | français | cours | CC BY-SA
+ressource: Wikibooks, Conditional blocks | https://en.wikibooks.org/wiki/Java_Programming/Conditional_blocks | anglais | cours | CC BY-SA
+ressource: Wikibooks, Loop blocks | https://en.wikibooks.org/wiki/Java_Programming/Loop_blocks | anglais | cours | CC BY-SA
+ressource: Exercism, Conjecture de Collatz | https://exercism.org/fr/tracks/java/exercises/collatz-conjecture | français | exercice | MIT
+ressource: Exercism, Différence de carrés | https://exercism.org/fr/tracks/java/exercises/difference-of-squares | français | exercice | MIT
+ressource: Rosetta Code, FizzBuzz, Java | https://rosettacode.org/wiki/FizzBuzz#Java | anglais | exemples | GNU FDL

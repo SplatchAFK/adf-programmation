@@ -1,0 +1,10 @@
+titre: Images et polices
+genre: liens
+
+ressource: MDN, Les images en HTML | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Structuring_content/HTML_images | français | cours | CC BY-SA
+ressource: MDN, Utiliser les images adaptatives en HTML | https://developer.mozilla.org/fr/docs/Web/HTML/Guides/Responsive_images | français | cours | CC BY-SA
+ressource: web.dev, Learn Images | https://web.dev/learn/images/?hl=fr | français | cours | CC BY
+ressource: web.dev, Images responsives | https://web.dev/learn/design/responsive-images?hl=fr | français | cours | CC BY
+ressource: web.dev, Typographie | https://web.dev/learn/design/typography?hl=fr | français | cours | CC BY
+ressource: Wikipédia, WebP | https://fr.wikipedia.org/wiki/WebP | français | article | CC BY-SA
+ressource: Wikipédia, Compression d'image | https://fr.wikipedia.org/wiki/Compression_d'image | français | article | CC BY-SA

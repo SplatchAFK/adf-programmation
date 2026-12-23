@@ -1,0 +1,11 @@
+titre: Installer Java et lancer un programme
+genre: liens
+
+ressource: Wikilivres, Installation | https://fr.wikibooks.org/wiki/Programmation_Java/Installation | français | cours | CC BY-SA
+ressource: Wikilivres, Premier programme | https://fr.wikibooks.org/wiki/Programmation_Java/Premier_programme | français | cours | CC BY-SA
+ressource: Wikilivres, Machine virtuelle | https://fr.wikibooks.org/wiki/Programmation_Java/Machine_virtuelle | français | cours | CC BY-SA
+ressource: Wikilivres, JDK | https://fr.wikibooks.org/wiki/Programmation_Java/JDK | français | cours | CC BY-SA
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/java/exercises/hello-world | français | exercice | MIT
+ressource: Learn X in Y minutes, Java | https://learnxinyminutes.com/fr/java/ | français | exemples | CC BY-SA
+ressource: Rosetta Code, Hello world/Text, Java | https://rosettacode.org/wiki/Hello_world/Text#Java | anglais | exemples | GNU FDL
+ressource: Wikipédia, Java (langage) | https://fr.wikipedia.org/wiki/Java_(langage) | français | article | CC BY-SA

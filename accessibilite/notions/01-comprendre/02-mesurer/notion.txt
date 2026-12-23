@@ -1,0 +1,9 @@
+titre: Les règles qui servent de repère
+genre: liens
+
+ressource: web.dev, Comment l'accessibilité numérique est-elle mesurée ? | https://web.dev/learn/accessibility/measure?hl=fr | français | cours | CC BY
+ressource: MDN, Comprendre les Directives pour l'accessibilité du contenu Web (WCAG) | https://developer.mozilla.org/fr/docs/Web/Accessibility/Guides/Understanding_WCAG | français | cours | CC BY-SA
+ressource: Orange, accessibilité, Recommandations et outils pour accessibilité web Orange | https://a11y-guidelines.orange.com/fr/web/ | français | cours | CC BY-SA
+ressource: Wikipédia, Référentiel général d'amélioration de l'accessibilité | https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rentiel_g%C3%A9n%C3%A9ral_d'am%C3%A9lioration_de_l'accessibilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Web Accessibility Initiative | https://fr.wikipedia.org/wiki/Web_Accessibility_Initiative | français | article | CC BY-SA
+ressource: Wikipedia, Web Content Accessibility Guidelines | https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines | anglais | article | CC BY-SA

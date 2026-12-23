@@ -1,0 +1,10 @@
+titre: Les fermetures
+genre: liens
+
+ressource: MDN, Closures (Fermetures) | https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Closures | français | cours | CC BY-SA
+ressource: Le langage Rust, Les fermetures : fonctions anonymes qui peuvent utiliser leur environnement | https://jimskapt.github.io/rust-book-fr/ch13-01-closures.html | français | cours | MIT
+ressource: Exercism, Transformation de coordonnées | https://exercism.org/fr/tracks/javascript/exercises/coordinate-transformation | français | exercice | MIT
+ressource: Rosetta Code, Closures/Value capture | https://rosettacode.org/wiki/Closures/Value_capture | anglais | exemples | GNU FDL
+ressource: Rust by Example, Closures | https://doc.rust-lang.org/rust-by-example/fn/closures.html | anglais | exemples | MIT
+ressource: Wikipédia, Fermeture (informatique) | https://fr.wikipedia.org/wiki/Fermeture_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Closure (computer programming) | https://en.wikipedia.org/wiki/Closure_(computer_programming) | anglais | article | CC BY-SA

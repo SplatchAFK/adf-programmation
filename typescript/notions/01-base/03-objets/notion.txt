@@ -1,0 +1,10 @@
+titre: Décrire un objet
+genre: liens
+
+ressource: React, Utiliser TypeScript | https://fr.react.dev/learn/typescript | français | cours | CC BY
+ressource: Manuel de TypeScript, Object Types | https://www.typescriptlang.org/docs/handbook/2/objects.html | anglais | cours | CC BY
+ressource: Manuel de TypeScript, TypeScript for Java/C# Programmers | https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes-oop.html | anglais | cours | CC BY
+ressource: Exercism, Ère spatiale | https://exercism.org/fr/tracks/typescript/exercises/space-age | français | exercice | MIT
+ressource: Exercism, Horloge | https://exercism.org/fr/tracks/typescript/exercises/clock | français | exercice | MIT
+ressource: Wikipédia, Duck typing | https://fr.wikipedia.org/wiki/Duck_typing | français | article | CC BY-SA
+ressource: Wikipedia, Structural type system | https://en.wikipedia.org/wiki/Structural_type_system | anglais | article | CC BY-SA

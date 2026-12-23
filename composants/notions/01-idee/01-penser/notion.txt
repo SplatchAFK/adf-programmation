@@ -1,0 +1,11 @@
+titre: Découper un écran
+genre: liens
+
+ressource: React, Penser en React | https://fr.react.dev/learn/thinking-in-react | français | cours | CC BY
+ressource: React, Décrire l’UI | https://fr.react.dev/learn/describing-the-ui | français | cours | CC BY
+ressource: Vue, Introduction ​ | https://fr.vuejs.org/guide/introduction.html | français | cours | CC BY
+ressource: MDN, Introduction to client-side frameworks | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Introduction | anglais | cours | CC BY-SA
+ressource: MDN, Framework main features | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Main_features | anglais | cours | CC BY-SA
+ressource: Wikipédia, React | https://fr.wikipedia.org/wiki/React | français | article | CC BY-SA
+ressource: Wikipédia, Vue.js | https://fr.wikipedia.org/wiki/Vue.js | français | article | CC BY-SA
+ressource: Wikipedia, Single-page application | https://en.wikipedia.org/wiki/Single-page_application | anglais | article | CC BY-SA

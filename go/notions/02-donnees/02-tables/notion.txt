@@ -1,0 +1,10 @@
+titre: Tables et texte
+genre: liens
+
+ressource: Documentation de Go, Go maps in action | https://go.dev/blog/maps | anglais | cours | CC BY
+ressource: Documentation de Go, Strings, bytes, runes and characters in Go | https://go.dev/blog/strings | anglais | cours | CC BY
+ressource: Documentation de Go, Maps | https://go.dev/doc/effective_go#maps | anglais | cours | CC BY
+ressource: Learn Go with tests, Maps | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/maps | anglais | cours | MIT
+ressource: Exercism, Comptage de mots | https://exercism.org/fr/tracks/go/exercises/word-count | français | exercice | MIT
+ressource: Exercism, ETL | https://exercism.org/fr/tracks/go/exercises/etl | français | exercice | MIT
+ressource: Rosetta Code, Associative array/Creation, Go | https://rosettacode.org/wiki/Associative_array/Creation#Go | anglais | exemples | GNU FDL

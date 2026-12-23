@@ -1,0 +1,12 @@
+titre: Les conteneurs
+genre: liens
+
+ressource: Wikilivres, La librairie standard | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/La_librairie_standard | français | cours | CC BY-SA
+ressource: Wikilivres, Les tableaux | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_tableaux | français | cours | CC BY-SA
+ressource: Exercism, ETL | https://exercism.org/fr/tracks/cpp/exercises/etl | français | exercice | MIT
+ressource: Exercism, Comptage de mots | https://exercism.org/fr/tracks/cpp/exercises/word-count | français | exercice | MIT
+ressource: Rosetta Code, Collections, C++ | https://rosettacode.org/wiki/Collections#C++ | anglais | exemples | GNU FDL
+ressource: Wikipédia, Standard Template Library | https://fr.wikipedia.org/wiki/Standard_Template_Library | français | article | CC BY-SA
+ressource: cppreference, Containers library | https://en.cppreference.com/cpp/container | anglais | référence | CC BY-SA
+ressource: cppreference, Std::vector | https://en.cppreference.com/cpp/container/vector | anglais | référence | CC BY-SA
+ressource: cppreference, Std::map | https://en.cppreference.com/cpp/container/map | anglais | référence | CC BY-SA

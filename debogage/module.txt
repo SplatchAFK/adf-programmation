@@ -1,0 +1,9 @@
+id: debogage
+genre: cursus
+nom: Chasser les bugs
+description: Une méthode pour trouver l'erreur, au lieu de tout changer au hasard.
+version: 0.1.0
+base: 0.1.0
+groupe: methode | La méthode
+groupe: outils | Les outils
+groupe: suite | Après le bug

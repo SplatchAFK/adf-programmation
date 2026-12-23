@@ -1,0 +1,9 @@
+id: mise-en-ligne
+genre: cursus
+nom: Mettre un site en ligne
+description: Nom de domaine, hébergement et chiffrement, dans l'ordre.
+version: 0.1.0
+base: 0.1.0
+groupe: publier | Publier
+groupe: rapide | Le garder rapide
+groupe: garder | Le garder en vie

@@ -1,0 +1,11 @@
+titre: Faire parler des objets
+genre: liens
+
+ressource: Wikilivres, Observateur | https://fr.wikibooks.org/wiki/Patrons_de_conception/Observateur | français | cours | CC BY-SA
+ressource: Wikilivres, Stratégie | https://fr.wikibooks.org/wiki/Patrons_de_conception/Strat%C3%A9gie | français | cours | CC BY-SA
+ressource: Java Design Patterns, Observer | https://github.com/iluwatar/java-design-patterns/tree/master/observer | anglais | exemples | MIT
+ressource: Java Design Patterns, Strategy | https://github.com/iluwatar/java-design-patterns/tree/master/strategy | anglais | exemples | MIT
+ressource: Java Design Patterns, Command | https://github.com/iluwatar/java-design-patterns/tree/master/command | anglais | exemples | MIT
+ressource: Wikipédia, Observateur (patron de conception) | https://fr.wikipedia.org/wiki/Observateur_(patron_de_conception) | français | article | CC BY-SA
+ressource: Wikipédia, Stratégie (patron de conception) | https://fr.wikipedia.org/wiki/Strat%C3%A9gie_(patron_de_conception) | français | article | CC BY-SA
+ressource: Wikipédia, Commande (patron de conception) | https://fr.wikipedia.org/wiki/Commande_(patron_de_conception) | français | article | CC BY-SA

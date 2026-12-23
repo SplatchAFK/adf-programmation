@@ -1,0 +1,11 @@
+titre: Profiter d'une relecture
+genre: liens
+
+ressource: Google, pratiques d'ingénierie, The Standard of Code Review | https://google.github.io/eng-practices/review/reviewer/standard.html | anglais | cours | CC BY
+ressource: Google, pratiques d'ingénierie, How to handle reviewer comments | https://google.github.io/eng-practices/review/developer/handling-comments.html | anglais | cours | CC BY
+ressource: Google, pratiques d'ingénierie, Writing good CL descriptions | https://google.github.io/eng-practices/review/developer/cl-descriptions.html | anglais | cours | CC BY
+ressource: Google, pratiques d'ingénierie, Navigating a CL in review | https://google.github.io/eng-practices/review/reviewer/navigate.html | anglais | cours | CC BY
+ressource: Wikipédia, Revue de code | https://fr.wikipedia.org/wiki/Revue_de_code | français | article | CC BY-SA
+ressource: Wikipédia, Programmation en binôme | https://fr.wikipedia.org/wiki/Programmation_en_bin%C3%B4me | français | article | CC BY-SA
+ressource: Wikipedia, Pair programming | https://en.wikipedia.org/wiki/Pair_programming | anglais | article | CC BY-SA
+ressource: Wikipedia, Egoless programming | https://en.wikipedia.org/wiki/Egoless_programming | anglais | article | CC BY-SA

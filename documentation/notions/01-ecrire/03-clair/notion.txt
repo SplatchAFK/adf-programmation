@@ -1,0 +1,11 @@
+titre: Écrire simplement
+genre: liens
+
+ressource: Wikibooks, Implementation/Documentation | https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Implementation/Documentation | anglais | cours | CC BY-SA
+ressource: Wikibooks, Tools/Software Documentation | https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Tools/Software_Documentation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Test de lisibilité | https://fr.wikipedia.org/wiki/Test_de_lisibilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Plain language | https://en.wikipedia.org/wiki/Plain_language | anglais | article | CC BY-SA
+ressource: Wikipedia, Readability | https://en.wikipedia.org/wiki/Readability | anglais | article | CC BY-SA
+ressource: Wikipedia, Style guide | https://en.wikipedia.org/wiki/Style_guide | anglais | article | CC BY-SA
+ressource: Google, guides de style, Documentation Best Practices | https://google.github.io/styleguide/docguide/best_practices.html | anglais | référence | CC BY
+ressource: Google, guides de style, Markdown style guide | https://google.github.io/styleguide/docguide/style.html | anglais | référence | CC BY

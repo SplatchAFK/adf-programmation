@@ -1,0 +1,10 @@
+titre: Laisser la machine chercher
+genre: liens
+
+ressource: Documentation de Go, Tutorial: Getting started with fuzzing | https://go.dev/doc/tutorial/fuzz | anglais | cours | CC BY
+ressource: Documentation de Go, Go Fuzzing | https://go.dev/doc/security/fuzz/ | anglais | cours | CC BY
+ressource: Wikipédia, Fuzzing | https://fr.wikipedia.org/wiki/Fuzzing | français | article | CC BY-SA
+ressource: Wikipedia, Fuzzing | https://en.wikipedia.org/wiki/Fuzzing | anglais | article | CC BY-SA
+ressource: Wikipedia, Property testing | https://en.wikipedia.org/wiki/Property_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Mutation testing | https://en.wikipedia.org/wiki/Mutation_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, American Fuzzy Lop (software) | https://en.wikipedia.org/wiki/American_Fuzzy_Lop_(software) | anglais | article | CC BY-SA

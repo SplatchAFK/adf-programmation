@@ -1,0 +1,11 @@
+titre: Régler l'éditeur
+genre: liens
+
+ressource: Documentation de VS Code, User and workspace settings | https://code.visualstudio.com/docs/configure/settings | anglais | cours | CC BY
+ressource: Documentation de VS Code, Themes | https://code.visualstudio.com/docs/configure/themes | anglais | cours | CC BY
+ressource: Documentation de VS Code, Profiles in Visual Studio Code | https://code.visualstudio.com/docs/configure/profiles | anglais | cours | CC BY
+ressource: Documentation de VS Code, Settings Sync | https://code.visualstudio.com/docs/configure/settings-sync | anglais | cours | CC BY
+ressource: Documentation de VS Code, Custom Layout | https://code.visualstudio.com/docs/configure/custom-layout | anglais | cours | CC BY
+ressource: Documentation de VS Code, Accessibility | https://code.visualstudio.com/docs/configure/accessibility/accessibility | anglais | cours | CC BY
+ressource: Documentation de VS Code, Display Language | https://code.visualstudio.com/docs/configure/locales | anglais | cours | CC BY
+ressource: Wikipédia, JavaScript Object Notation | https://fr.wikipedia.org/wiki/JavaScript_Object_Notation | français | article | CC BY-SA

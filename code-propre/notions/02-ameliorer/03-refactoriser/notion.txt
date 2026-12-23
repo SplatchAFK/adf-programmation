@@ -1,0 +1,11 @@
+titre: Changer sans casser
+genre: liens
+
+ressource: Le langage Rust, Remanier le code pour améliorer sa modularité et la gestion des erreurs | https://jimskapt.github.io/rust-book-fr/ch12-03-improving-error-handling-and-modularity.html | français | cours | MIT
+ressource: Documentation de VS Code, Refactoring | https://code.visualstudio.com/docs/editing/refactoring | anglais | cours | CC BY
+ressource: Learn Go with tests, Refactoring Checklist | https://quii.gitbook.io/learn-go-with-tests/testing-fundamentals/refactoring-checklist | anglais | cours | MIT
+ressource: Wikipédia, Réusinage de code | https://fr.wikipedia.org/wiki/R%C3%A9usinage_de_code | français | article | CC BY-SA
+ressource: Wikipédia, Dette technique | https://fr.wikipedia.org/wiki/Dette_technique | français | article | CC BY-SA
+ressource: Wikipédia, Test de régression | https://fr.wikipedia.org/wiki/Test_de_r%C3%A9gression | français | article | CC BY-SA
+ressource: Wikipedia, Code refactoring | https://en.wikipedia.org/wiki/Code_refactoring | anglais | article | CC BY-SA
+ressource: Wikipedia, Technical debt | https://en.wikipedia.org/wiki/Technical_debt | anglais | article | CC BY-SA

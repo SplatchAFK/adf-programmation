@@ -1,0 +1,10 @@
+titre: Ce que fait un serveur
+genre: liens
+
+ressource: MDN, Introduction au côté serveur | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction | français | cours | CC BY-SA
+ressource: MDN, La relation Client-Serveur | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview | français | cours | CC BY-SA
+ressource: MDN, Qu'est-ce qu'un serveur web ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server | français | cours | CC BY-SA
+ressource: Wikipédia, Serveur web | https://fr.wikipedia.org/wiki/Serveur_web | français | article | CC BY-SA
+ressource: Wikipédia, Client-serveur | https://fr.wikipedia.org/wiki/Client-serveur | français | article | CC BY-SA
+ressource: Wikipedia, Web server | https://en.wikipedia.org/wiki/Web_server | anglais | article | CC BY-SA
+ressource: Wikipedia, Server-side scripting | https://en.wikipedia.org/wiki/Server-side_scripting | anglais | article | CC BY-SA

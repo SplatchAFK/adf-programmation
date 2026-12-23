@@ -1,0 +1,11 @@
+titre: Les ensembles
+genre: liens
+
+ressource: Documentation de Python, Ensembles | https://docs.python.org/fr/3.11/tutorial/datastructures.html#sets | français | cours | PSF
+ressource: Wikibooks, Sets | https://en.wikibooks.org/wiki/Data_Structures/Sets | anglais | cours | CC BY-SA
+ressource: Exercism, Serveur traiteur | https://exercism.org/fr/tracks/python/exercises/cater-waiter | français | exercice | MIT
+ressource: Exercism, Ensemble personnalisé | https://exercism.org/fr/tracks/python/exercises/custom-set | français | exercice | MIT
+ressource: Rosetta Code, Set | https://rosettacode.org/wiki/Set | anglais | exemples | GNU FDL
+ressource: JavaScript Algorithms, Bloom filter | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/bloom-filter | anglais | exemples | MIT
+ressource: Wikipédia, Ensemble (informatique) | https://fr.wikipedia.org/wiki/Ensemble_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Bloom filter | https://en.wikipedia.org/wiki/Bloom_filter | anglais | article | CC BY-SA

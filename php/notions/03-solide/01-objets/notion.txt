@@ -1,0 +1,11 @@
+titre: Les objets
+genre: liens
+
+ressource: Wikilivres, Programmation orientée objet | https://fr.wikibooks.org/wiki/Programmation_PHP/Programmation_orient%C3%A9e_objet | français | cours | CC BY-SA
+ressource: Exercism, Nom de robot | https://exercism.org/fr/tracks/php/exercises/robot-name | français | exercice | MIT
+ressource: Exercism, Horloge | https://exercism.org/fr/tracks/php/exercises/clock | français | exercice | MIT
+ressource: Rosetta Code, Classes, PHP | https://rosettacode.org/wiki/Classes#PHP | anglais | exemples | GNU FDL
+ressource: Manuel de PHP, Les classes et les objets | https://www.php.net/manual/fr/language.oop5.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: Syntaxe de base | https://www.php.net/manual/fr/language.oop5.basic.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: Interfaces | https://www.php.net/manual/fr/language.oop5.interfaces.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: Introduction | https://www.php.net/manual/fr/language.namespaces.rationale.php | français | référence | CC BY

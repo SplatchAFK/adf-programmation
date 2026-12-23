@@ -1,0 +1,11 @@
+titre: Plusieurs choses à la fois
+genre: liens
+
+ressource: Le langage Rust, Utiliser les tâches pour exécuter simultanément du code | https://jimskapt.github.io/rust-book-fr/ch16-01-threads.html | français | cours | MIT
+ressource: Le langage Rust, Utiliser l'envoi de messages pour transférer des données entre les tâches | https://jimskapt.github.io/rust-book-fr/ch16-02-message-passing.html | français | cours | MIT
+ressource: Le langage Rust, Le partage d'état en concurrence | https://jimskapt.github.io/rust-book-fr/ch16-03-shared-state.html | français | cours | MIT
+ressource: Exercism, Fréquence des lettres en parallèle | https://exercism.org/fr/tracks/rust/exercises/parallel-letter-frequency | français | exercice | MIT
+ressource: Rust by Example, Threads | https://doc.rust-lang.org/rust-by-example/std_misc/threads.html | anglais | exemples | MIT
+ressource: Rust by Example, Channels | https://doc.rust-lang.org/rust-by-example/std_misc/channels.html | anglais | exemples | MIT
+ressource: Wikipédia, Thread (informatique) | https://fr.wikipedia.org/wiki/Thread_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Situation de compétition | https://fr.wikipedia.org/wiki/Situation_de_comp%C3%A9tition | français | article | CC BY-SA

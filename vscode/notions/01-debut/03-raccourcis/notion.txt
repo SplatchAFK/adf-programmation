@@ -1,0 +1,10 @@
+titre: Aller vite au clavier
+genre: liens
+
+ressource: Documentation de VS Code, Keyboard shortcuts for Visual Studio Code | https://code.visualstudio.com/docs/configure/keybindings | anglais | cours | CC BY
+ressource: Documentation de VS Code, Visual Studio Code tips and tricks | https://code.visualstudio.com/docs/getstarted/tips-and-tricks | anglais | cours | CC BY
+ressource: Documentation de VS Code, Basic editing | https://code.visualstudio.com/docs/editing/codebasics | anglais | cours | CC BY
+ressource: Documentation de VS Code, Snippets in Visual Studio Code | https://code.visualstudio.com/docs/editing/userdefinedsnippets | anglais | cours | CC BY
+ressource: Wikipédia, Raccourci clavier | https://fr.wikipedia.org/wiki/Raccourci_clavier | français | article | CC BY-SA
+ressource: Wikipedia, Snippet (programming) | https://en.wikipedia.org/wiki/Snippet_(programming) | anglais | article | CC BY-SA
+ressource: Documentation de VS Code, Default keyboard shortcuts reference | https://code.visualstudio.com/docs/reference/default-keybindings | anglais | référence | CC BY

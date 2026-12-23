@@ -1,0 +1,10 @@
+titre: Cacher l'intérieur
+genre: liens
+
+ressource: Wikilivres, Encapsulation | https://fr.wikibooks.org/wiki/Programmation_Java/Encapsulation | français | cours | CC BY-SA
+ressource: Wikilivres, Les classes | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_classes | français | cours | CC BY-SA
+ressource: Exercism, Compte bancaire | https://exercism.org/fr/tracks/java/exercises/bank-account | français | exercice | MIT
+ressource: Wikipédia, Encapsulation (programmation) | https://fr.wikipedia.org/wiki/Encapsulation_(programmation) | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Déméter | https://fr.wikipedia.org/wiki/Loi_de_D%C3%A9m%C3%A9ter | français | article | CC BY-SA
+ressource: Wikipedia, Information hiding | https://en.wikipedia.org/wiki/Information_hiding | anglais | article | CC BY-SA
+ressource: cppreference, Access specifiers | https://en.cppreference.com/cpp/language/access | anglais | référence | CC BY-SA

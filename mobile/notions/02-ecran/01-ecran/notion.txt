@@ -1,0 +1,10 @@
+titre: Dessiner un écran
+genre: liens
+
+ressource: Android Developers, Tutoriel Jetpack Compose | https://developer.android.com/develop/ui/compose/tutorial?hl=fr | français | cours | CC BY
+ressource: Android Developers, Principes de base de la mise en page dans Compose | https://developer.android.com/develop/ui/compose/layouts/basics?hl=fr | français | cours | CC BY
+ressource: Android Developers, Raisonnement dans Compose | https://developer.android.com/develop/ui/compose/mental-model?hl=fr | français | cours | CC BY
+ressource: Documentation de Flutter, Building user interfaces with Flutter | https://docs.flutter.dev/ui/widgets-intro | anglais | cours | CC BY
+ressource: Documentation de Flutter, Build a Flutter layout | https://docs.flutter.dev/ui/layout/tutorial | anglais | cours | CC BY
+ressource: Wikipedia, Jetpack Compose | https://en.wikipedia.org/wiki/Jetpack_Compose | anglais | article | CC BY-SA
+ressource: Wikipedia, Material Design | https://en.wikipedia.org/wiki/Material_Design | anglais | article | CC BY-SA

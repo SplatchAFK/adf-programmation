@@ -1,0 +1,11 @@
+titre: Où héberger son site
+genre: liens
+
+ressource: MDN, Publier votre site web | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website | français | cours | CC BY-SA
+ressource: MDN, Publishing your website | https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/How_much_does_it_cost | anglais | cours | CC BY-SA
+ressource: MDN, Documentation App Engine | https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/How_do_you_host_your_website_on_Google_App_Engine | anglais | cours | CC BY-SA
+ressource: Wikipédia, Hébergeur web | https://fr.wikipedia.org/wiki/H%C3%A9bergeur_web | français | article | CC BY-SA
+ressource: Wikipédia, Serveur dédié | https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Collectif des hébergeurs alternatifs, transparents, ouverts, neutres et solidaires | https://fr.wikipedia.org/wiki/Collectif_des_h%C3%A9bergeurs_alternatifs,_transparents,_ouverts,_neutres_et_solidaires | français | article | CC BY-SA
+ressource: Wikipédia, Auto-hébergement (Internet) | https://fr.wikipedia.org/wiki/Auto-h%C3%A9bergement_(Internet) | français | article | CC BY-SA
+ressource: Wikipedia, Web hosting service | https://en.wikipedia.org/wiki/Web_hosting_service | anglais | article | CC BY-SA

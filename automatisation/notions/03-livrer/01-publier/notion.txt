@@ -1,0 +1,11 @@
+titre: Publier une version
+genre: liens
+
+ressource: Keep a Changelog, tenir un journal des changements | https://keepachangelog.com/fr/1.1.0/ | français | cours | MIT
+ressource: Documentation de GitHub, À propos des versions | https://docs.github.com/fr/repositories/releasing-projects-on-github/about-releases | français | cours | CC BY
+ressource: Documentation de GitHub, Publication des images Docker | https://docs.github.com/fr/actions/tutorials/publish-packages/publish-docker-images | français | cours | CC BY
+ressource: Documentation de Go, Publishing a module | https://go.dev/doc/modules/publishing | anglais | cours | CC BY
+ressource: Wikipédia, Version d'un logiciel | https://fr.wikipedia.org/wiki/Version_d'un_logiciel | français | article | CC BY-SA
+ressource: Wikipédia, Déploiement continu | https://fr.wikipedia.org/wiki/D%C3%A9ploiement_continu | français | article | CC BY-SA
+ressource: Wikipedia, Software release life cycle | https://en.wikipedia.org/wiki/Software_release_life_cycle | anglais | article | CC BY-SA
+ressource: Gestion sémantique de version | https://semver.org/lang/fr/ | français | référence | CC BY

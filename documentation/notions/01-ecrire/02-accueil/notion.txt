@@ -1,0 +1,9 @@
+titre: La page d'accueil d'un projet
+genre: liens
+
+ressource: Documentation de GitHub, À propos du fichier README d’un référentiel | https://docs.github.com/fr/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes | français | cours | CC BY
+ressource: Documentation de GitHub, Syntaxe d’écriture et de mise en forme de base | https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax | français | cours | CC BY
+ressource: Guides open source, Lancer un projet Open Source | https://opensource.guide/fr/starting-a-project/ | français | cours | CC BY
+ressource: Make a README | https://www.makeareadme.com/ | anglais | cours | MIT
+ressource: Markdown Guide, Getting Started | https://www.markdownguide.org/getting-started/ | anglais | cours | CC BY-SA
+ressource: Wikipedia, README | https://en.wikipedia.org/wiki/README | anglais | article | CC BY-SA

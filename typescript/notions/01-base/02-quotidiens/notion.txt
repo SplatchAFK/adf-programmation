@@ -1,0 +1,10 @@
+titre: Les types de tous les jours
+genre: liens
+
+ressource: Manuel de TypeScript, The Basics | https://www.typescriptlang.org/docs/handbook/2/basic-types.html | anglais | cours | CC BY
+ressource: Manuel de TypeScript, Everyday Types | https://www.typescriptlang.org/docs/handbook/2/everyday-types.html | anglais | cours | CC BY
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/typescript/exercises/leap | français | exercice | MIT
+ressource: Exercism, Two Fer | https://exercism.org/fr/tracks/typescript/exercises/two-fer | français | exercice | MIT
+ressource: Exercism, Couleur de résistance | https://exercism.org/fr/tracks/typescript/exercises/resistor-color | français | exercice | MIT
+ressource: Wikipédia, Inférence de types | https://fr.wikipedia.org/wiki/Inf%C3%A9rence_de_types | français | article | CC BY-SA
+ressource: Wikipedia, Type inference | https://en.wikipedia.org/wiki/Type_inference | anglais | article | CC BY-SA

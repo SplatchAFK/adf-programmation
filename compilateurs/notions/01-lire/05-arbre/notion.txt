@@ -1,0 +1,10 @@
+titre: L'arbre d'un programme
+genre: liens
+
+ressource: Tutoriel de LLVM, Kaleidoscope: Implementing a Parser and AST | https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl02.html | anglais | cours | Apache 2.0
+ressource: Rosetta Code, Compiler/AST interpreter | https://rosettacode.org/wiki/Compiler/AST_interpreter | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Arithmetic evaluation | https://rosettacode.org/wiki/Arithmetic_evaluation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Arbre de la syntaxe abstraite | https://fr.wikipedia.org/wiki/Arbre_de_la_syntaxe_abstraite | français | article | CC BY-SA
+ressource: Wikipédia, Notation polonaise inverse | https://fr.wikipedia.org/wiki/Notation_polonaise_inverse | français | article | CC BY-SA
+ressource: Wikipedia, Abstract syntax tree | https://en.wikipedia.org/wiki/Abstract_syntax_tree | anglais | article | CC BY-SA
+ressource: Documentation de Python, ast : Arbres Syntaxiques Abstraits | https://docs.python.org/fr/3.11/library/ast.html | français | référence | PSF

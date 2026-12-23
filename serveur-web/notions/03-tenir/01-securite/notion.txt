@@ -1,0 +1,9 @@
+titre: Se protéger
+genre: liens
+
+ressource: MDN, La sécurité d'un site Web | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security | français | cours | CC BY-SA
+ressource: MDN, Django web application security | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/web_application_security | anglais | cours | CC BY-SA
+ressource: OWASP Top 10, OWASP Top 10:2021 | https://top10.owasp.org/2021/ | anglais | cours | CC BY
+ressource: Wikipédia, Injection SQL | https://fr.wikipedia.org/wiki/Injection_SQL | français | article | CC BY-SA
+ressource: Wikipédia, Cross-site request forgery | https://fr.wikipedia.org/wiki/Cross-site_request_forgery | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, NodeJS Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Nodejs_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

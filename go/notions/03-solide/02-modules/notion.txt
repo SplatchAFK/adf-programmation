@@ -1,0 +1,10 @@
+titre: Modules et rangement
+genre: liens
+
+ressource: Documentation de Go, Tutorial: Create a Go module | https://go.dev/doc/tutorial/create-module | anglais | cours | CC BY
+ressource: Documentation de Go, Managing dependencies | https://go.dev/doc/modules/managing-dependencies | anglais | cours | CC BY
+ressource: Documentation de Go, Organizing a Go module | https://go.dev/doc/modules/layout | anglais | cours | CC BY
+ressource: Documentation de Go, Using Go Modules | https://go.dev/blog/using-go-modules | anglais | cours | CC BY
+ressource: Documentation de Go, Tutorial: Getting started with multi-module workspaces | https://go.dev/doc/tutorial/workspaces | anglais | cours | CC BY
+ressource: Wikipédia, Gestionnaire de paquets | https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets | français | article | CC BY-SA
+ressource: Documentation de Go, Frequently Asked Questions (FAQ) | https://go.dev/doc/faq | anglais | référence | CC BY

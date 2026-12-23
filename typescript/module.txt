@@ -1,0 +1,9 @@
+id: typescript
+genre: cursus
+nom: Le langage TypeScript
+description: JavaScript, avec un filet de sécurité.
+version: 0.1.0
+base: 0.1.0
+groupe: base | Les bases
+groupe: mieux | Aller plus loin
+groupe: projet | Dans un vrai projet

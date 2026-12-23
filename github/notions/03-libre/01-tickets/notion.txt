@@ -1,0 +1,10 @@
+titre: Suivre le travail
+genre: liens
+
+ressource: Documentation de GitHub, À propos des problèmes | https://docs.github.com/fr/issues/tracking-your-work-with-issues/learning-about-issues/about-issues | français | cours | CC BY
+ressource: Documentation de GitHub, À propos de Projects | https://docs.github.com/fr/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects | français | cours | CC BY
+ressource: Documentation de GitHub, Gestion des étiquettes | https://docs.github.com/fr/issues/using-labels-and-milestones-to-track-work/managing-labels | français | cours | CC BY
+ressource: Guides open source, Bonnes pratiques pour les responsables | https://opensource.guide/fr/best-practices/ | français | cours | CC BY
+ressource: Wikipédia, Système de suivi des bugs | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_suivi_des_bugs | français | article | CC BY-SA
+ressource: Wikipédia, Kanban (développement) | https://fr.wikipedia.org/wiki/Kanban_(d%C3%A9veloppement) | français | article | CC BY-SA
+ressource: Wikipedia, Support ticket | https://en.wikipedia.org/wiki/Support_ticket | anglais | article | CC BY-SA

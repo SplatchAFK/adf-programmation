@@ -1,0 +1,9 @@
+titre: Tester avec JUnit
+genre: liens
+
+ressource: Wikilivres, JUnit | https://fr.wikibooks.org/wiki/Programmation_Java/JUnit | français | cours | CC BY-SA
+ressource: Wikilivres, Débogage | https://fr.wikibooks.org/wiki/Programmation_Java/D%C3%A9bogage | français | cours | CC BY-SA
+ressource: Wikilivres, Annotations | https://fr.wikibooks.org/wiki/Programmation_Java/Annotations | français | cours | CC BY-SA
+ressource: Exercism, Two Fer | https://exercism.org/fr/tracks/java/exercises/two-fer | français | exercice | MIT
+ressource: Wikipédia, JUnit | https://fr.wikipedia.org/wiki/JUnit | français | article | CC BY-SA
+ressource: Wikipédia, Test unitaire | https://fr.wikipedia.org/wiki/Test_unitaire | français | article | CC BY-SA

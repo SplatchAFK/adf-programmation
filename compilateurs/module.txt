@@ -1,0 +1,9 @@
+id: compilateurs
+genre: cursus
+nom: Comment naît un langage
+description: Écrire un petit langage pour comprendre tous les autres.
+version: 0.1.0
+base: 0.1.0
+groupe: lire | Lire
+groupe: comprendre | Comprendre
+groupe: produire | Produire

@@ -1,0 +1,10 @@
+titre: Composer et les cadres de travail
+genre: liens
+
+ressource: Wikilivres, Composer | https://fr.wikibooks.org/wiki/Programmation_PHP/Composer | français | cours | CC BY-SA
+ressource: Wikilivres, Cadriciels | https://fr.wikibooks.org/wiki/Programmation_PHP/Cadriciels | français | cours | CC BY-SA
+ressource: Wikilivres, Programmation PHP avec Symfony | https://fr.wikibooks.org/wiki/Programmation_PHP_avec_Symfony | français | cours | CC BY-SA
+ressource: Wikipédia, Composer (logiciel) | https://fr.wikipedia.org/wiki/Composer_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Symfony | https://fr.wikipedia.org/wiki/Symfony | français | article | CC BY-SA
+ressource: Wikipédia, Laravel | https://fr.wikipedia.org/wiki/Laravel | français | article | CC BY-SA
+ressource: Wikipédia, Modèle-vue-contrôleur | https://fr.wikipedia.org/wiki/Mod%C3%A8le-vue-contr%C3%B4leur | français | article | CC BY-SA

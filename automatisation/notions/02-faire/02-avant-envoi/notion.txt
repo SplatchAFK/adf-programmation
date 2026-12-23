@@ -1,0 +1,11 @@
+titre: Vérifier avant d'envoyer
+genre: liens
+
+ressource: Documentation de pandas, Contributing to the code base | https://pandas.pydata.org/docs/development/contributing_codebase.html | anglais | cours | BSD
+ressource: Wikipédia, Lint (logiciel) | https://fr.wikipedia.org/wiki/Lint_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Analyse statique de programmes | https://fr.wikipedia.org/wiki/Analyse_statique_de_programmes | français | article | CC BY-SA
+ressource: Wikipedia, Lint (software) | https://en.wikipedia.org/wiki/Lint_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Hooking | https://en.wikipedia.org/wiki/Hooking | anglais | article | CC BY-SA
+ressource: Wikipedia, Static program analysis | https://en.wikipedia.org/wiki/Static_program_analysis | anglais | article | CC BY-SA
+ressource: Commits conventionnels | https://www.conventionalcommits.org/fr/v1.0.0/ | français | référence | CC BY
+ressource: Documentation de GitLab, Push rules | https://docs.gitlab.com/user/project/repository/push_rules/ | anglais | référence | CC BY-SA

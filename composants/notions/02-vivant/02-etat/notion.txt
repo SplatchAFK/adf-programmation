@@ -1,0 +1,10 @@
+titre: Garder un état
+genre: liens
+
+ressource: React, L’état : la mémoire d’un composant | https://fr.react.dev/learn/state-a-components-memory | français | cours | CC BY
+ressource: React, L’état est un instantané | https://fr.react.dev/learn/state-as-a-snapshot | français | cours | CC BY
+ressource: React, Choisir la structure de l’état | https://fr.react.dev/learn/choosing-the-state-structure | français | cours | CC BY
+ressource: Vue, Fondamentaux de la réactivité ​ | https://fr.vuejs.org/guide/essentials/reactivity-fundamentals.html | français | cours | CC BY
+ressource: Vue, Propriétés calculées ​ | https://fr.vuejs.org/guide/essentials/computed.html | français | cours | CC BY
+ressource: Wikipédia, Programmation réactive | https://fr.wikipedia.org/wiki/Programmation_r%C3%A9active | français | article | CC BY-SA
+ressource: Wikipedia, State management | https://en.wikipedia.org/wiki/State_management | anglais | article | CC BY-SA

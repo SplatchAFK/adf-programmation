@@ -1,0 +1,10 @@
+titre: Des formulaires utilisables
+genre: liens
+
+ressource: web.dev, Forms | https://web.dev/learn/accessibility/forms?hl=fr | français | cours | CC BY
+ressource: web.dev, Accessibilité | https://web.dev/learn/forms/accessibility?hl=fr | français | cours | CC BY
+ressource: MDN, Comment structurer un formulaire HTML | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms/How_to_structure_a_web_form | français | cours | CC BY-SA
+ressource: web.dev, Saisie automatique | https://web.dev/learn/forms/autofill?hl=fr | français | cours | CC BY
+ressource: Wikipedia, HTML form | https://en.wikipedia.org/wiki/HTML_form | anglais | article | CC BY-SA
+ressource: Wikipedia, Autocomplete | https://en.wikipedia.org/wiki/Autocomplete | anglais | article | CC BY-SA
+ressource: MDN, Élément HTML <label> : l'élément de libellé | https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/label | français | référence | CC BY-SA

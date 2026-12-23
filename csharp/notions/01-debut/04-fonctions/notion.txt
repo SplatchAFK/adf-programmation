@@ -1,0 +1,10 @@
+titre: Écrire des méthodes
+genre: liens
+
+ressource: Wikilivres, Les fonctions | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_fonctions | français | cours | CC BY-SA
+ressource: Documentation de C#, Méthodes (Guide de programmation C#) | https://learn.microsoft.com/fr-fr/dotnet/csharp/programming-guide/classes-and-structs/methods | français | cours | CC BY
+ressource: Documentation de C#, Expressions lambda et fonctions anonymes | https://learn.microsoft.com/fr-fr/dotnet/csharp/language-reference/operators/lambda-expressions | français | cours | CC BY
+ressource: Wikibooks, Basics | https://en.wikibooks.org/wiki/C_Sharp_Programming/Basics | anglais | cours | CC BY-SA
+ressource: Exercism, Two Fer | https://exercism.org/fr/tracks/csharp/exercises/two-fer | français | exercice | MIT
+ressource: Exercism, Grains | https://exercism.org/fr/tracks/csharp/exercises/grains | français | exercice | MIT
+ressource: Wikipédia, Méthode (informatique) | https://fr.wikipedia.org/wiki/M%C3%A9thode_(informatique) | français | article | CC BY-SA

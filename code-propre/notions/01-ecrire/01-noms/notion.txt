@@ -1,0 +1,13 @@
+titre: Donner de bons noms
+genre: liens
+
+ressource: Wikilivres, Concevoir du code de haute qualité | https://fr.wikibooks.org/wiki/Programmation_PHP/Concevoir_du_code_de_haute_qualit%C3%A9 | français | cours | CC BY-SA
+ressource: Wikibooks, Implementation/Code Convention | https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Implementation/Code_Convention | anglais | cours | CC BY-SA
+ressource: Clean Code Python, Variables | https://github.com/zedr/clean-code-python#variables | anglais | exemples | MIT
+ressource: Clean Code JavaScript, Variables | https://github.com/ryanmcdermott/clean-code-javascript#variables | anglais | exemples | MIT
+ressource: Wikipédia, Camel case | https://fr.wikipedia.org/wiki/Camel_case | français | article | CC BY-SA
+ressource: Wikipedia, Naming convention (programming) | https://en.wikipedia.org/wiki/Naming_convention_(programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Snake case | https://en.wikipedia.org/wiki/Snake_case | anglais | article | CC BY-SA
+ressource: Wikipedia, Camel case | https://en.wikipedia.org/wiki/Camel_case | anglais | article | CC BY-SA
+ressource: Wikipedia, Identifier (computer languages) | https://en.wikipedia.org/wiki/Identifier_(computer_languages) | anglais | article | CC BY-SA
+ressource: Google, guides de style, Google Style Guides | https://google.github.io/styleguide/pyguide.html#s3.16-naming | anglais | référence | CC BY

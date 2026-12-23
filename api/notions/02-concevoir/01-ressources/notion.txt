@@ -1,0 +1,11 @@
+titre: Des adresses qui ont un sens
+genre: liens
+
+ressource: MDN, Un aperçu de HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Overview | français | cours | CC BY-SA
+ressource: System Design Primer, Representational state transfer (REST) | https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest | anglais | cours | CC BY
+ressource: Programming Historian, Creating Web APIs with Python and Flask | https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask | anglais | cours | CC BY
+ressource: Wikipédia, Representational state transfer | https://fr.wikipedia.org/wiki/Representational_state_transfer | français | article | CC BY-SA
+ressource: Wikipedia, REST | https://en.wikipedia.org/wiki/REST | anglais | article | CC BY-SA
+ressource: Wikipedia, Uniform Resource Identifier | https://en.wikipedia.org/wiki/Uniform_Resource_Identifier | anglais | article | CC BY-SA
+ressource: MDN, Méthodes de requête HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Methods | français | référence | CC BY-SA
+ressource: Zalando, guide des API, REST Basics - URLs | https://opensource.zalando.com/restful-api-guidelines/#urls | anglais | référence | CC BY

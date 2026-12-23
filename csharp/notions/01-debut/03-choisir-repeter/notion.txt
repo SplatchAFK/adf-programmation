@@ -1,0 +1,10 @@
+titre: Choisir et répéter
+genre: liens
+
+ressource: Wikilivres, Structures de contrôle | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Structures_de_contr%C3%B4le | français | cours | CC BY-SA
+ressource: Documentation de C#, Instructions de sélection - if, if-elseet switch | https://learn.microsoft.com/fr-fr/dotnet/csharp/language-reference/statements/selection-statements | français | cours | CC BY
+ressource: Documentation de C#, Instructions d’itération - for, foreach, doet while | https://learn.microsoft.com/fr-fr/dotnet/csharp/language-reference/statements/iteration-statements | français | cours | CC BY
+ressource: Documentation de C#, Tutoriel : Instructions et boucles C# if - Logique conditionnelle | https://learn.microsoft.com/fr-fr/dotnet/csharp/tour-of-csharp/tutorials/branches-and-loops | français | cours | CC BY
+ressource: Wikibooks, Control | https://en.wikibooks.org/wiki/C_Sharp_Programming/Control | anglais | cours | CC BY-SA
+ressource: Exercism, Conjecture de Collatz | https://exercism.org/fr/tracks/csharp/exercises/collatz-conjecture | français | exercice | MIT
+ressource: Exercism, Différence de carrés | https://exercism.org/fr/tracks/csharp/exercises/difference-of-squares | français | exercice | MIT

@@ -1,0 +1,11 @@
+titre: Hériter
+genre: liens
+
+ressource: Wikilivres, Héritage | https://fr.wikibooks.org/wiki/Programmation_Java/H%C3%A9ritage | français | cours | CC BY-SA
+ressource: Wikilivres, Polymorphisme | https://fr.wikibooks.org/wiki/Programmation_Java/Polymorphisme | français | cours | CC BY-SA
+ressource: Wikilivres, Classes abstraites | https://fr.wikibooks.org/wiki/Programmation_Java/Classes_abstraites | français | cours | CC BY-SA
+ressource: Wikibooks, Inheritance | https://en.wikibooks.org/wiki/Java_Programming/Inheritance | anglais | cours | CC BY-SA
+ressource: Exercism, Sorciers et guerriers | https://exercism.org/fr/tracks/java/exercises/wizards-and-warriors | français | exercice | MIT
+ressource: Rosetta Code, Polymorphism, Java | https://rosettacode.org/wiki/Polymorphism#Java | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Abstract type, Java | https://rosettacode.org/wiki/Abstract_type#Java | anglais | exemples | GNU FDL
+ressource: Wikipédia, Polymorphisme (informatique) | https://fr.wikipedia.org/wiki/Polymorphisme_(informatique) | français | article | CC BY-SA

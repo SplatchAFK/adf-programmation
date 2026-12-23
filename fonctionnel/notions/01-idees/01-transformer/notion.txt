@@ -1,0 +1,11 @@
+titre: Penser en transformations
+genre: liens
+
+ressource: Documentation de Python, Guide pratique : programmation fonctionnelle | https://docs.python.org/fr/3.11/howto/functional.html | français | cours | PSF
+ressource: Wikibooks, Getting set up | https://en.wikibooks.org/wiki/Haskell/Getting_set_up | anglais | cours | CC BY-SA
+ressource: Wikibooks, Variables and functions | https://en.wikibooks.org/wiki/Haskell/Variables_and_functions | anglais | cours | CC BY-SA
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/haskell/exercises/hello-world | français | exercice | MIT
+ressource: Learn X in Y minutes, Haskell | https://learnxinyminutes.com/fr/haskell/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Programmation fonctionnelle | https://fr.wikipedia.org/wiki/Programmation_fonctionnelle | français | article | CC BY-SA
+ressource: Wikipédia, Programmation déclarative | https://fr.wikipedia.org/wiki/Programmation_d%C3%A9clarative | français | article | CC BY-SA
+ressource: Wikipedia, Functional programming | https://en.wikipedia.org/wiki/Functional_programming | anglais | article | CC BY-SA

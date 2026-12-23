@@ -1,0 +1,11 @@
+titre: Découper en mots
+genre: liens
+
+ressource: Tutoriel de LLVM, Kaleidoscope: Kaleidoscope Introduction and the Lexer | https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl01.html | anglais | cours | Apache 2.0
+ressource: Wikibooks, Lexical analysis | https://en.wikibooks.org/wiki/Compiler_Construction/Lexical_analysis | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Compiler/lexical analyzer | https://rosettacode.org/wiki/Compiler/lexical_analyzer | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Tokenize a string | https://rosettacode.org/wiki/Tokenize_a_string | anglais | exemples | GNU FDL
+ressource: Wikipédia, Analyse lexicale | https://fr.wikipedia.org/wiki/Analyse_lexicale | français | article | CC BY-SA
+ressource: Wikipédia, Lex (logiciel) | https://fr.wikipedia.org/wiki/Lex_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Automate fini | https://fr.wikipedia.org/wiki/Automate_fini | français | article | CC BY-SA
+ressource: Wikipedia, Lexical analysis | https://en.wikipedia.org/wiki/Lexical_analysis | anglais | article | CC BY-SA

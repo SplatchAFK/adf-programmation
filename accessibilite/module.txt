@@ -1,0 +1,9 @@
+id: accessibilite
+genre: cursus
+nom: Un web pour tous
+description: Un site utilisable par chacun, au clavier comme au lecteur d'écran.
+version: 0.1.0
+base: 0.1.0
+groupe: comprendre | Comprendre
+groupe: construire | Construire
+groupe: verifier | Vérifier

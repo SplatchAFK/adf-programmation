@@ -1,0 +1,11 @@
+titre: Fonctions et tableaux
+genre: liens
+
+ressource: Wikilivres, Fonctions | https://fr.wikibooks.org/wiki/Programmation_PHP/Fonctions | français | cours | CC BY-SA
+ressource: Wikilivres, Tableaux | https://fr.wikibooks.org/wiki/Programmation_PHP/Tableaux | français | cours | CC BY-SA
+ressource: Exercism, ETL | https://exercism.org/fr/tracks/php/exercises/etl | français | exercice | MIT
+ressource: Exercism, Comptage de mots | https://exercism.org/fr/tracks/php/exercises/word-count | français | exercice | MIT
+ressource: Rosetta Code, Associative array/Creation, PHP | https://rosettacode.org/wiki/Associative_array/Creation#PHP | anglais | exemples | GNU FDL
+ressource: Manuel de PHP, Les fonctions | https://www.php.net/manual/fr/language.functions.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: Les tableaux | https://www.php.net/manual/fr/language.types.array.php | français | référence | CC BY
+ressource: Manuel de PHP, PHP: Fonctions fléchées | https://www.php.net/manual/fr/functions.arrow.php | français | référence | CC BY

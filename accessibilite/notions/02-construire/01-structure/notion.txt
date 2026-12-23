@@ -1,0 +1,10 @@
+titre: Une page bien structurée
+genre: liens
+
+ressource: web.dev, Structure du contenu | https://web.dev/learn/accessibility/structure?hl=fr | français | cours | CC BY
+ressource: web.dev, HTML sémantique | https://web.dev/learn/html/semantic-html?hl=fr | français | cours | CC BY
+ressource: MDN, HTML : une bonne base pour l'accessibilité | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Accessibility/HTML | français | cours | CC BY-SA
+ressource: web.dev, Le document | https://web.dev/learn/accessibility/more-html?hl=fr | français | cours | CC BY
+ressource: web.dev, En-têtes et sections | https://web.dev/learn/html/headings-and-sections?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Web sémantique | https://fr.wikipedia.org/wiki/Web_s%C3%A9mantique | français | article | CC BY-SA
+ressource: Wikipedia, Semantic HTML | https://en.wikipedia.org/wiki/Semantic_HTML | anglais | article | CC BY-SA

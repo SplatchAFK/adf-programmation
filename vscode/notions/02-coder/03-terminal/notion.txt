@@ -1,0 +1,11 @@
+titre: Terminal et ligne de commande
+genre: liens
+
+ressource: Documentation de VS Code, Terminal Basics | https://code.visualstudio.com/docs/terminal/basics | anglais | cours | CC BY
+ressource: Documentation de VS Code, Getting started with the terminal | https://code.visualstudio.com/docs/terminal/getting-started | anglais | cours | CC BY
+ressource: Documentation de VS Code, Command Line Interface (CLI) | https://code.visualstudio.com/docs/configure/command-line | anglais | cours | CC BY
+ressource: Documentation de VS Code, Terminal Profiles | https://code.visualstudio.com/docs/terminal/profiles | anglais | cours | CC BY
+ressource: Documentation de VS Code, VS Code Remote Development | https://code.visualstudio.com/docs/remote/remote-overview | anglais | cours | CC BY
+ressource: Documentation de VS Code, Remote Development using SSH | https://code.visualstudio.com/docs/remote/ssh | anglais | cours | CC BY
+ressource: Documentation de VS Code, Developing in WSL | https://code.visualstudio.com/docs/remote/wsl | anglais | cours | CC BY
+ressource: Wikipédia, Interface en ligne de commande | https://fr.wikipedia.org/wiki/Interface_en_ligne_de_commande | français | article | CC BY-SA

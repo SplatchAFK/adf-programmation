@@ -1,0 +1,10 @@
+titre: Le faire réagir
+genre: liens
+
+ressource: MDN, Qu'est-ce que le JavaScript ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/What_is_JavaScript | français | cours | CC BY-SA
+ressource: MDN, Notre premier code JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/A_first_splash | français | cours | CC BY-SA
+ressource: MDN, Introduction aux évènements | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Events | français | cours | CC BY-SA
+ressource: Microsoft, Web Dev for Beginners, Intro to DOM and closures | https://github.com/microsoft/Web-Dev-For-Beginners/blob/main/3-terrarium/3-intro-to-DOM-and-closures/README.md | anglais | cours | MIT
+ressource: Learn X in Y minutes, JavaScript | https://learnxinyminutes.com/fr/javascript/ | français | exemples | CC BY-SA
+ressource: Wikipédia, JavaScript | https://fr.wikipedia.org/wiki/JavaScript | français | article | CC BY-SA
+ressource: Wikipédia, Document Object Model | https://fr.wikipedia.org/wiki/Document_Object_Model | français | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Choisir ses extensions
+genre: liens
+
+ressource: Documentation de VS Code, Extension Marketplace | https://code.visualstudio.com/docs/configure/extensions/extension-marketplace | anglais | cours | CC BY
+ressource: Documentation de VS Code, Extension runtime security | https://code.visualstudio.com/docs/configure/extensions/extension-runtime-security | anglais | cours | CC BY
+ressource: Documentation de VS Code, Programming Languages | https://code.visualstudio.com/docs/languages/overview | anglais | cours | CC BY
+ressource: Documentation de VS Code, Python in Visual Studio Code | https://code.visualstudio.com/docs/languages/python | anglais | cours | CC BY
+ressource: Documentation de VS Code, C/C++ for Visual Studio Code | https://code.visualstudio.com/docs/languages/cpp | anglais | cours | CC BY
+ressource: Wikipédia, Plugin | https://fr.wikipedia.org/wiki/Plugin | français | article | CC BY-SA
+ressource: Wikipedia, Language Server Protocol | https://en.wikipedia.org/wiki/Language_Server_Protocol | anglais | article | CC BY-SA

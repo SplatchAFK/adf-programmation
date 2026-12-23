@@ -1,0 +1,10 @@
+titre: Structures, méthodes et interfaces
+genre: liens
+
+ressource: Documentation de Go, Interfaces and other types | https://go.dev/doc/effective_go#interfaces_and_types | anglais | cours | CC BY
+ressource: Learn Go with tests, Structs, methods & interfaces | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/structs-methods-and-interfaces | anglais | cours | MIT
+ressource: Learn Go with tests, Pointers & errors | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/pointers-and-errors | anglais | cours | MIT
+ressource: Exercism, Horloge | https://exercism.org/fr/tracks/go/exercises/clock | français | exercice | MIT
+ressource: Exercism, Nom de robot | https://exercism.org/fr/tracks/go/exercises/robot-name | français | exercice | MIT
+ressource: Rosetta Code, Polymorphism, Go | https://rosettacode.org/wiki/Polymorphism#Go | anglais | exemples | GNU FDL
+ressource: Wikipédia, Duck typing | https://fr.wikipedia.org/wiki/Duck_typing | français | article | CC BY-SA

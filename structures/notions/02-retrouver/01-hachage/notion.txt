@@ -1,0 +1,11 @@
+titre: Les tables de hachage
+genre: liens
+
+ressource: Wikibooks, Hash Tables | https://en.wikibooks.org/wiki/Data_Structures/Hash_Tables | anglais | cours | CC BY-SA
+ressource: Exercism, Comptage de mots | https://exercism.org/fr/tracks/python/exercises/word-count | français | exercice | MIT
+ressource: Exercism, Gestion d'inventaire | https://exercism.org/fr/tracks/python/exercises/inventory-management | français | exercice | MIT
+ressource: JavaScript Algorithms, Hash table | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/hash-table | anglais | exemples | MIT
+ressource: Rosetta Code, Associative array/Creation | https://rosettacode.org/wiki/Associative_array/Creation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Table de hachage | https://fr.wikipedia.org/wiki/Table_de_hachage | français | article | CC BY-SA
+ressource: Wikipédia, Fonction de hachage | https://fr.wikipedia.org/wiki/Fonction_de_hachage | français | article | CC BY-SA
+ressource: Wikipedia, Hash table | https://en.wikipedia.org/wiki/Hash_table | anglais | article | CC BY-SA

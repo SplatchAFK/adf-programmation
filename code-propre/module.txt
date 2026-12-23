@@ -1,0 +1,9 @@
+id: code-propre
+genre: cursus
+nom: Écrire du code clair
+description: Un code que tu comprendras encore dans six mois.
+version: 0.1.0
+base: 0.1.0
+groupe: ecrire | Écrire
+groupe: ameliorer | Améliorer
+groupe: ensemble | À plusieurs

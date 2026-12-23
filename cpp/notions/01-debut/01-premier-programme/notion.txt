@@ -1,0 +1,11 @@
+titre: Compiler son premier programme
+genre: liens
+
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Introduction | français | cours | CC BY-SA
+ressource: Wikilivres, Compilation | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Compilation | français | cours | CC BY-SA
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/cpp/exercises/hello-world | français | exercice | MIT
+ressource: Learn X in Y minutes, C++ | https://learnxinyminutes.com/fr/c++/ | français | exemples | CC BY-SA
+ressource: Rosetta Code, Hello world/Text, C++ | https://rosettacode.org/wiki/Hello_world/Text#C++ | anglais | exemples | GNU FDL
+ressource: Wikipédia, C++ | https://fr.wikipedia.org/wiki/C%2B%2B | français | article | CC BY-SA
+ressource: Wikipédia, GNU Compiler Collection | https://fr.wikipedia.org/wiki/GNU_Compiler_Collection | français | article | CC BY-SA
+ressource: Wikipedia, C++ | https://en.wikipedia.org/wiki/C%2B%2B | anglais | article | CC BY-SA

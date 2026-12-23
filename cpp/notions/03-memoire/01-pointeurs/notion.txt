@@ -1,0 +1,10 @@
+titre: Pointeurs, new et delete
+genre: liens
+
+ressource: Wikilivres, Les pointeurs | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_pointeurs | français | cours | CC BY-SA
+ressource: Wikilivres, Les pointeurs/Exercices | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/Les_pointeurs/Exercices | français | exercice | CC BY-SA
+ressource: Wikipédia, Pointeur (programmation) | https://fr.wikipedia.org/wiki/Pointeur_(programmation) | français | article | CC BY-SA
+ressource: Wikipédia, Fuite de mémoire | https://fr.wikipedia.org/wiki/Fuite_de_m%C3%A9moire | français | article | CC BY-SA
+ressource: cppreference, Pointer declaration | https://en.cppreference.com/cpp/language/pointer | anglais | référence | CC BY-SA
+ressource: cppreference, New expression | https://en.cppreference.com/cpp/language/new | anglais | référence | CC BY-SA
+ressource: cppreference, Delete expression | https://en.cppreference.com/cpp/language/delete | anglais | référence | CC BY-SA

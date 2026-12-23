@@ -1,0 +1,13 @@
+titre: Transformer, filtrer, réduire
+genre: liens
+
+ressource: Wikibooks, Lists II | https://en.wikibooks.org/wiki/Haskell/Lists_II | anglais | cours | CC BY-SA
+ressource: Wikibooks, Lists III | https://en.wikibooks.org/wiki/Haskell/Lists_III | anglais | cours | CC BY-SA
+ressource: Exercism, Filtrage | https://exercism.org/fr/tracks/haskell/exercises/strain | français | exercice | MIT
+ressource: Exercism, Opérations sur les tableaux | https://exercism.org/fr/tracks/haskell/exercises/list-ops | français | exercice | MIT
+ressource: Rosetta Code, Catamorphism | https://rosettacode.org/wiki/Catamorphism | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Filter | https://rosettacode.org/wiki/Filter | anglais | exemples | GNU FDL
+ressource: Wikipedia, Fold (higher-order function) | https://en.wikipedia.org/wiki/Fold_(higher-order_function) | anglais | article | CC BY-SA
+ressource: MDN, Array : méthode map() | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Array/map | français | référence | CC BY-SA
+ressource: MDN, Array : méthode filter() | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Array/filter | français | référence | CC BY-SA
+ressource: MDN, Array : méthode reduce() | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce | français | référence | CC BY-SA

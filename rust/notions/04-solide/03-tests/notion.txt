@@ -1,0 +1,10 @@
+titre: Tester
+genre: liens
+
+ressource: Le langage Rust, Comment écrire des tests | https://jimskapt.github.io/rust-book-fr/ch11-01-writing-tests.html | français | cours | MIT
+ressource: Le langage Rust, Gérer l'exécution des tests | https://jimskapt.github.io/rust-book-fr/ch11-02-running-tests.html | français | cours | MIT
+ressource: Le langage Rust, L'organisation des tests | https://jimskapt.github.io/rust-book-fr/ch11-03-test-organization.html | français | cours | MIT
+ressource: Rust by Example, Testing | https://doc.rust-lang.org/rust-by-example/testing.html | anglais | exemples | MIT
+ressource: Rust by Example, Unit testing | https://doc.rust-lang.org/rust-by-example/testing/unit_testing.html | anglais | exemples | MIT
+ressource: Rust by Example, Integration testing | https://doc.rust-lang.org/rust-by-example/testing/integration_testing.html | anglais | exemples | MIT
+ressource: Wikipédia, Test unitaire | https://fr.wikipedia.org/wiki/Test_unitaire | français | article | CC BY-SA

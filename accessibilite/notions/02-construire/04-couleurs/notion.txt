@@ -1,0 +1,10 @@
+titre: Couleurs et contraste
+genre: liens
+
+ressource: web.dev, Couleur et contraste | https://web.dev/learn/accessibility/color-contrast?hl=fr | français | cours | CC BY
+ressource: web.dev, Typographie | https://web.dev/learn/accessibility/typography?hl=fr | français | cours | CC BY
+ressource: web.dev, Couleur | https://web.dev/learn/css/color?hl=fr | français | cours | CC BY
+ressource: MDN, Accessibilité : Comprendre les couleurs et la luminance | https://developer.mozilla.org/fr/docs/Web/Accessibility/Guides/Colors_and_Luminance | français | cours | CC BY-SA
+ressource: Wikipédia, Daltonisme | https://fr.wikipedia.org/wiki/Daltonisme | français | article | CC BY-SA
+ressource: Wikipédia, Dyslexie | https://fr.wikipedia.org/wiki/Dyslexie | français | article | CC BY-SA
+ressource: Wikipedia, Color blindness | https://en.wikipedia.org/wiki/Color_blindness | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Un langage entre les deux
+genre: liens
+
+ressource: Tutoriel de LLVM, Kaleidoscope: Code generation to LLVM IR | https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl03.html | anglais | cours | Apache 2.0
+ressource: Wikibooks, Intermediate Representation | https://en.wikibooks.org/wiki/Compiler_Construction/Intermediate_Representation | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Compiler/code generator | https://rosettacode.org/wiki/Compiler/code_generator | anglais | exemples | GNU FDL
+ressource: Wikipédia, LLVM | https://fr.wikipedia.org/wiki/LLVM | français | article | CC BY-SA
+ressource: Wikipedia, Intermediate representation | https://en.wikipedia.org/wiki/Intermediate_representation | anglais | article | CC BY-SA
+ressource: Wikipedia, Three-address code | https://en.wikipedia.org/wiki/Three-address_code | anglais | article | CC BY-SA
+ressource: Wikipedia, Static single-assignment form | https://en.wikipedia.org/wiki/Static_single-assignment_form | anglais | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Calculer seulement si besoin
+genre: liens
+
+ressource: Documentation de Python, Générateurs | https://docs.python.org/fr/3.11/howto/functional.html#generators | français | cours | PSF
+ressource: Le langage Rust, Traiter une série d'éléments avec un itérateur | https://jimskapt.github.io/rust-book-fr/ch13-02-iterators.html | français | cours | MIT
+ressource: Wikibooks, Laziness | https://en.wikibooks.org/wiki/Haskell/Laziness | anglais | cours | CC BY-SA
+ressource: Wikibooks, Lists and tuples | https://en.wikibooks.org/wiki/Haskell/Lists_and_tuples | anglais | cours | CC BY-SA
+ressource: Exercism, Facteurs premiers | https://exercism.org/fr/tracks/haskell/exercises/prime-factors | français | exercice | MIT
+ressource: Exercism, Crible | https://exercism.org/fr/tracks/haskell/exercises/sieve | français | exercice | MIT
+ressource: Rosetta Code, Generator/Exponential | https://rosettacode.org/wiki/Generator/Exponential | anglais | exemples | GNU FDL
+ressource: Wikipédia, Évaluation paresseuse | https://fr.wikipedia.org/wiki/%C3%89valuation_paresseuse | français | article | CC BY-SA
+ressource: Wikipedia, Lazy evaluation | https://en.wikipedia.org/wiki/Lazy_evaluation | anglais | article | CC BY-SA

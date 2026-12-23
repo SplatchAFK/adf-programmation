@@ -1,0 +1,9 @@
+id: objets
+genre: cursus
+nom: La programmation objet
+description: Ranger un programme en petites pièces qui se parlent.
+version: 0.1.0
+base: 0.1.0
+groupe: idees | Les idées
+groupe: concevoir | Bien concevoir
+groupe: modeles | Des solutions connues

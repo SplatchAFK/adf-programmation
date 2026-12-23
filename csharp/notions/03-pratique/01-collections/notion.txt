@@ -1,0 +1,10 @@
+titre: Tableaux et collections
+genre: liens
+
+ressource: Wikilivres, Les tableaux | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_tableaux | français | cours | CC BY-SA
+ressource: Documentation de C#, Collections | https://learn.microsoft.com/fr-fr/dotnet/csharp/language-reference/builtin-types/collections | français | cours | CC BY
+ressource: Documentation de C#, Tutoriel : Apprendre à gérer des collections de données à l’aide de List<T> dans C# | https://learn.microsoft.com/fr-fr/dotnet/csharp/tour-of-csharp/tutorials/list-collection | français | cours | CC BY
+ressource: Documentation de C#, Indices et plages | https://learn.microsoft.com/fr-fr/dotnet/csharp/tutorials/ranges-indexes | français | cours | CC BY
+ressource: Wikibooks, Data structures | https://en.wikibooks.org/wiki/C_Sharp_Programming/Data_structures | anglais | cours | CC BY-SA
+ressource: Exercism, Comptage de mots | https://exercism.org/fr/tracks/csharp/exercises/word-count | français | exercice | MIT
+ressource: Exercism, ETL | https://exercism.org/fr/tracks/csharp/exercises/etl | français | exercice | MIT

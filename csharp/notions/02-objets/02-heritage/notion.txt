@@ -1,0 +1,10 @@
+titre: Hériter
+genre: liens
+
+ressource: Wikilivres, Héritage de classes | https://fr.wikibooks.org/wiki/Programmation_C_sharp/H%C3%A9ritage_de_classes | français | cours | CC BY-SA
+ressource: Wikilivres, Classe abstraite | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Classe_abstraite | français | cours | CC BY-SA
+ressource: Documentation de C#, Héritage : dériver des types pour créer un comportement plus spécialisé | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/object-oriented/inheritance | français | cours | CC BY
+ressource: Documentation de C#, Polymorphisme | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/object-oriented/polymorphism | français | cours | CC BY
+ressource: Wikibooks, Inheritance | https://en.wikibooks.org/wiki/C_Sharp_Programming/Inheritance | anglais | cours | CC BY-SA
+ressource: Exercism, Sorciers et guerriers | https://exercism.org/fr/tracks/csharp/exercises/wizards-and-warriors | français | exercice | MIT
+ressource: Wikipédia, Héritage (informatique) | https://fr.wikipedia.org/wiki/H%C3%A9ritage_(informatique) | français | article | CC BY-SA

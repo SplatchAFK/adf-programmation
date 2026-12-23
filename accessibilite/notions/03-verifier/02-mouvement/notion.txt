@@ -1,0 +1,9 @@
+titre: Mouvement et confort
+genre: liens
+
+ressource: web.dev, Animation et mouvement | https://web.dev/learn/accessibility/motion?hl=fr | français | cours | CC BY
+ressource: web.dev, Animations | https://web.dev/learn/css/animations?hl=fr | français | cours | CC BY
+ressource: web.dev, Thématisation | https://web.dev/learn/design/theming?hl=fr | français | cours | CC BY
+ressource: Wikipedia, Photosensitive epilepsy | https://en.wikipedia.org/wiki/Photosensitive_epilepsy | anglais | article | CC BY-SA
+ressource: Wikipedia, Vestibular system | https://en.wikipedia.org/wiki/Vestibular_system | anglais | article | CC BY-SA
+ressource: MDN, Caractéristique média CSS prefers-reduced-motion | https://developer.mozilla.org/fr/docs/Web/CSS/@media/prefers-reduced-motion | français | référence | CC BY-SA

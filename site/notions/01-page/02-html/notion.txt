@@ -1,0 +1,10 @@
+titre: Écrire le contenu
+genre: liens
+
+ressource: MDN, Syntaxe de base du HTML | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax | français | cours | CC BY-SA
+ressource: MDN, Titres et paragraphes | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Structuring_content/Headings_and_paragraphs | français | cours | CC BY-SA
+ressource: web.dev, Présentation du HTML | https://web.dev/learn/html/overview?hl=fr | français | cours | CC BY
+ressource: Wikilivres, Le langage HTML | https://fr.wikibooks.org/wiki/Le_langage_HTML | français | cours | CC BY-SA
+ressource: Microsoft, Web Dev for Beginners, Intro to html | https://github.com/microsoft/Web-Dev-For-Beginners/blob/main/3-terrarium/1-intro-to-html/README.md | anglais | cours | MIT
+ressource: Learn X in Y minutes, HTML | https://learnxinyminutes.com/fr/html/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Hypertext Markup Language | https://fr.wikipedia.org/wiki/Hypertext_Markup_Language | français | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Tout au clavier
+genre: liens
+
+ressource: web.dev, Curseur clavier | https://web.dev/learn/accessibility/focus?hl=fr | français | cours | CC BY
+ressource: web.dev, Objet | https://web.dev/learn/html/focus?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Raccourci clavier | https://fr.wikipedia.org/wiki/Raccourci_clavier | français | article | CC BY-SA
+ressource: Wikipedia, Focus (computing) | https://en.wikipedia.org/wiki/Focus_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Keyboard shortcut | https://en.wikipedia.org/wiki/Keyboard_shortcut | anglais | article | CC BY-SA
+ressource: MDN, Attribut HTML universel : tabindex | https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Global_attributes/tabindex | français | référence | CC BY-SA
+ressource: MDN, Pseudo-classe CSS :focus-visible | https://developer.mozilla.org/fr/docs/Web/CSS/:focus-visible | français | référence | CC BY-SA

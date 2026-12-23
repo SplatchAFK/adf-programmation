@@ -1,0 +1,10 @@
+titre: Les durées de vie
+genre: liens
+
+ressource: Le langage Rust, La conformité des références avec les durées de vies | https://jimskapt.github.io/rust-book-fr/ch10-03-lifetime-syntax.html | français | cours | MIT
+ressource: Rust by Example, Lifetimes | https://doc.rust-lang.org/rust-by-example/scope/lifetime.html | anglais | exemples | MIT
+ressource: Rust by Example, Explicit annotation | https://doc.rust-lang.org/rust-by-example/scope/lifetime/explicit.html | anglais | exemples | MIT
+ressource: Rust by Example, Elision | https://doc.rust-lang.org/rust-by-example/scope/lifetime/elision.html | anglais | exemples | MIT
+ressource: Rust by Example, Structs | https://doc.rust-lang.org/rust-by-example/scope/lifetime/struct.html | anglais | exemples | MIT
+ressource: Rust by Example, Static | https://doc.rust-lang.org/rust-by-example/scope/lifetime/static_lifetime.html | anglais | exemples | MIT
+ressource: Wikipédia, Dangling pointer | https://fr.wikipedia.org/wiki/Dangling_pointer | français | article | CC BY-SA

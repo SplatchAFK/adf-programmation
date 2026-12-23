@@ -1,0 +1,10 @@
+id: cpp
+genre: cursus
+nom: Le langage C++
+description: Le C, avec de quoi construire de très gros programmes.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Premiers pas
+groupe: objets | Les objets
+groupe: memoire | La mémoire sans douleur
+groupe: bibliotheque | Ce qui est déjà fourni

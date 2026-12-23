@@ -1,0 +1,10 @@
+titre: Lire et écrire des fichiers
+genre: liens
+
+ressource: Wikilivres, Entrées Sorties | https://fr.wikibooks.org/wiki/Programmation_Java/Entr%C3%A9es_Sorties | français | cours | CC BY-SA
+ressource: Wikibooks, Basic IO | https://en.wikibooks.org/wiki/Java_Programming/Basic_IO | anglais | cours | CC BY-SA
+ressource: Wikibooks, API/java.nio.file.Files | https://en.wikibooks.org/wiki/Java_Programming/API/java.nio.file.Files | anglais | cours | CC BY-SA
+ressource: Exercism, Grep | https://exercism.org/fr/tracks/java/exercises/grep | français | exercice | MIT
+ressource: Rosetta Code, File input/output, Java | https://rosettacode.org/wiki/File_input/output#Java | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Read a file line by line, Java | https://rosettacode.org/wiki/Read_a_file_line_by_line#Java | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Input loop, Java | https://rosettacode.org/wiki/Input_loop#Java | anglais | exemples | GNU FDL

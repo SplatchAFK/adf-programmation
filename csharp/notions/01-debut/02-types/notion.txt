@@ -1,0 +1,10 @@
+titre: Types et variables
+genre: liens
+
+ressource: Wikilivres, Les types de base et les déclarations | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_types_de_base_et_les_d%C3%A9clarations | français | cours | CC BY-SA
+ressource: Wikilivres, Les variables et les constantes | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_variables_et_les_constantes | français | cours | CC BY-SA
+ressource: Wikilivres, Les opérateurs | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_op%C3%A9rateurs | français | cours | CC BY-SA
+ressource: Documentation de C#, Système de type C | https://learn.microsoft.com/fr-fr/dotnet/csharp/fundamentals/types/ | français | cours | CC BY
+ressource: Documentation de C#, Types valeur (référence C#) | https://learn.microsoft.com/fr-fr/dotnet/csharp/language-reference/builtin-types/value-types | français | cours | CC BY
+ressource: Exercism, Les lasagnes délicieuses de Lucian | https://exercism.org/fr/tracks/csharp/exercises/lucians-luscious-lasagna | français | exercice | MIT
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/csharp/exercises/leap | français | exercice | MIT

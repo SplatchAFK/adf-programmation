@@ -1,0 +1,10 @@
+titre: Reconnaître des phrases
+genre: liens
+
+ressource: Tutoriel de LLVM, Kaleidoscope: Implementing a Parser and AST | https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl02.html | anglais | cours | Apache 2.0
+ressource: Wikibooks, Syntax Analysis | https://en.wikibooks.org/wiki/Compiler_Construction/Syntax_Analysis | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Compiler/syntax analyzer | https://rosettacode.org/wiki/Compiler/syntax_analyzer | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Parsing/RPN calculator algorithm | https://rosettacode.org/wiki/Parsing/RPN_calculator_algorithm | anglais | exemples | GNU FDL
+ressource: Wikipédia, Analyse syntaxique | https://fr.wikipedia.org/wiki/Analyse_syntaxique | français | article | CC BY-SA
+ressource: Wikipedia, Recursive descent parser | https://en.wikipedia.org/wiki/Recursive_descent_parser | anglais | article | CC BY-SA
+ressource: Wikipedia, Operator-precedence parser | https://en.wikipedia.org/wiki/Operator-precedence_parser | anglais | article | CC BY-SA

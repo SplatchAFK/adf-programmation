@@ -1,0 +1,9 @@
+id: fonctionnel
+genre: cursus
+nom: La programmation fonctionnelle
+description: Penser en transformations, sans rien modifier en cachette.
+version: 0.1.0
+base: 0.1.0
+groupe: idees | Les idées
+groupe: outils | Les outils
+groupe: plus-loin | Aller plus loin

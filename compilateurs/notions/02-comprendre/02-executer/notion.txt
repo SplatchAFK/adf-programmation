@@ -1,0 +1,9 @@
+titre: L'exécuter tout de suite
+genre: liens
+
+ressource: Wikibooks, Introduction | https://en.wikibooks.org/wiki/Compiler_Construction/Introduction | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Compiler/virtual machine interpreter | https://rosettacode.org/wiki/Compiler/virtual_machine_interpreter | anglais | exemples | GNU FDL
+ressource: Wikipédia, Bytecode | https://fr.wikipedia.org/wiki/Bytecode | français | article | CC BY-SA
+ressource: Wikipédia, Compilation à la volée | https://fr.wikipedia.org/wiki/Compilation_%C3%A0_la_vol%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Bytecode | https://en.wikipedia.org/wiki/Bytecode | anglais | article | CC BY-SA
+ressource: Wikipedia, Stack machine | https://en.wikipedia.org/wiki/Stack_machine | anglais | article | CC BY-SA

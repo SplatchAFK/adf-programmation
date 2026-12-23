@@ -1,0 +1,9 @@
+titre: Schémas et formules
+genre: liens
+
+ressource: Documentation de GitHub, Création de diagrammes | https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams | français | cours | CC BY
+ressource: Documentation de GitHub, Écriture d’expressions mathématiques | https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions | français | cours | CC BY
+ressource: Wikilivres, LaTeX | https://fr.wikibooks.org/wiki/LaTeX | français | cours | CC BY-SA
+ressource: Wikipédia, LaTeX | https://fr.wikipedia.org/wiki/LaTeX | français | article | CC BY-SA
+ressource: Wikipédia, PlantUML | https://fr.wikipedia.org/wiki/PlantUML | français | article | CC BY-SA
+ressource: Wikipedia, Mermaid (software) | https://en.wikipedia.org/wiki/Mermaid_(software) | anglais | article | CC BY-SA

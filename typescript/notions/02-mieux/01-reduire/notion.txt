@@ -1,0 +1,10 @@
+titre: Laisser le compilateur comprendre
+genre: liens
+
+ressource: Manuel de TypeScript, Narrowing | https://www.typescriptlang.org/docs/handbook/2/narrowing.html | anglais | cours | CC BY
+ressource: Manuel de TypeScript, Unions and Intersection Types | https://www.typescriptlang.org/docs/handbook/unions-and-intersections.html | anglais | cours | CC BY
+ressource: Manuel de TypeScript, TypeScript for Functional Programmers | https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes-func.html | anglais | cours | CC BY
+ressource: Exercism, Bavard | https://exercism.org/fr/tracks/typescript/exercises/wordy | français | exercice | MIT
+ressource: Wikipedia, Tagged union | https://en.wikipedia.org/wiki/Tagged_union | anglais | article | CC BY-SA
+ressource: Wikipedia, Union type | https://en.wikipedia.org/wiki/Union_type | anglais | article | CC BY-SA
+ressource: Wikipedia, Flow-sensitive typing | https://en.wikipedia.org/wiki/Flow-sensitive_typing | anglais | article | CC BY-SA

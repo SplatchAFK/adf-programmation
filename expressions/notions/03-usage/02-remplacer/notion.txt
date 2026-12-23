@@ -1,0 +1,10 @@
+titre: Remplacer en une ligne
+genre: liens
+
+ressource: Linux Goffinet, Outils avancés de traitement du texte | https://linux.goffinet.org/administration/traitement-du-texte/outils-avances-traitement-du-texte/ | français | cours | CC BY-SA
+ressource: Documentation de Python, Modification de chaînes | https://docs.python.org/fr/3.11/howto/regex.html#modifying-strings | français | cours | PSF
+ressource: tldr, sed | https://github.com/tldr-pages/tldr/blob/main/pages/common/sed.md | anglais | exemples | CC BY
+ressource: Rosetta Code, Globally replace text in several files | https://rosettacode.org/wiki/Globally_replace_text_in_several_files | anglais | exemples | GNU FDL
+ressource: Wikipédia, Sed (Unix) | https://fr.wikipedia.org/wiki/Sed_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Sed | https://en.wikipedia.org/wiki/Sed | anglais | article | CC BY-SA
+ressource: MDN, String : méthode replace() | https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String/replace | français | référence | CC BY-SA

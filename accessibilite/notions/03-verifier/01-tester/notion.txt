@@ -1,0 +1,10 @@
+titre: Tester soi-même
+genre: liens
+
+ressource: web.dev, Tests d'accessibilité automatisés | https://web.dev/learn/accessibility/test-automated?hl=fr | français | cours | CC BY
+ressource: web.dev, Tests manuels d'accessibilité | https://web.dev/learn/accessibility/test-manual?hl=fr | français | cours | CC BY
+ressource: web.dev, Tests de technologies d'assistance | https://web.dev/learn/accessibility/test-assistive-technology?hl=fr | français | cours | CC BY
+ressource: MDN, Outils d'accessibilité et technologies d'assistance | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Accessibility/Tooling | français | cours | CC BY-SA
+ressource: Wikipédia, Lecteur d'écran | https://fr.wikipedia.org/wiki/Lecteur_d'%C3%A9cran | français | article | CC BY-SA
+ressource: Wikipedia, Screen reader | https://en.wikipedia.org/wiki/Screen_reader | anglais | article | CC BY-SA
+ressource: Wikipedia, NonVisual Desktop Access | https://en.wikipedia.org/wiki/NonVisual_Desktop_Access | anglais | article | CC BY-SA

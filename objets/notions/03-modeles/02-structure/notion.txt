@@ -1,0 +1,11 @@
+titre: Assembler des objets
+genre: liens
+
+ressource: Wikilivres, Adaptateur | https://fr.wikibooks.org/wiki/Patrons_de_conception/Adaptateur | français | cours | CC BY-SA
+ressource: Wikilivres, Décorateur | https://fr.wikibooks.org/wiki/Patrons_de_conception/D%C3%A9corateur | français | cours | CC BY-SA
+ressource: Java Design Patterns, Adapter | https://github.com/iluwatar/java-design-patterns/tree/master/adapter | anglais | exemples | MIT
+ressource: Java Design Patterns, Decorator | https://github.com/iluwatar/java-design-patterns/tree/master/decorator | anglais | exemples | MIT
+ressource: Java Design Patterns, Facade | https://github.com/iluwatar/java-design-patterns/tree/master/facade | anglais | exemples | MIT
+ressource: Wikipédia, Décorateur (patron de conception) | https://fr.wikipedia.org/wiki/D%C3%A9corateur_(patron_de_conception) | français | article | CC BY-SA
+ressource: Wikipédia, Adaptateur (patron de conception) | https://fr.wikipedia.org/wiki/Adaptateur_(patron_de_conception) | français | article | CC BY-SA
+ressource: Wikipédia, Façade (patron de conception) | https://fr.wikipedia.org/wiki/Fa%C3%A7ade_(patron_de_conception) | français | article | CC BY-SA

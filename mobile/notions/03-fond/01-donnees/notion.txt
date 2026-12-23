@@ -1,0 +1,10 @@
+titre: Garder des données
+genre: liens
+
+ressource: Android Developers, Présentation du stockage des données et des fichiers | https://developer.android.com/training/data-storage?hl=fr | français | cours | CC BY
+ressource: Android Developers, Enregistrer des données dans une base de données locale à l'aide de Room | https://developer.android.com/training/data-storage/room?hl=fr | français | cours | CC BY
+ressource: MDN, IndexedDB | https://developer.mozilla.org/fr/docs/Web/API/IndexedDB_API | français | cours | CC BY-SA
+ressource: Documentation de Flutter, Persist data with SQLite | https://docs.flutter.dev/cookbook/persistence/sqlite | anglais | cours | CC BY
+ressource: Documentation de Flutter, Store key-value data on disk | https://docs.flutter.dev/cookbook/persistence/key-value | anglais | cours | CC BY
+ressource: Wikipédia, SQLite | https://fr.wikipedia.org/wiki/SQLite | français | article | CC BY-SA
+ressource: Wikipedia, SQLite | https://en.wikipedia.org/wiki/SQLite | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Découper et partager son projet
+genre: liens
+
+ressource: Le langage Rust, Les paquets et les crates | https://jimskapt.github.io/rust-book-fr/ch07-01-packages-and-crates.html | français | cours | MIT
+ressource: Le langage Rust, Définir des modules pour gérer la portée et la visibilité | https://jimskapt.github.io/rust-book-fr/ch07-02-defining-modules-to-control-scope-and-privacy.html | français | cours | MIT
+ressource: Le langage Rust, Séparer les modules dans différents fichiers | https://jimskapt.github.io/rust-book-fr/ch07-05-separating-modules-into-different-files.html | français | cours | MIT
+ressource: Le langage Rust, Un projet d'entrée/sortie : construire un programme en ligne de commande | https://jimskapt.github.io/rust-book-fr/ch12-00-an-io-project.html | français | cours | MIT
+ressource: Rust by Example, Modules | https://doc.rust-lang.org/rust-by-example/mod.html | anglais | exemples | MIT
+ressource: Rust by Example, Crates | https://doc.rust-lang.org/rust-by-example/crates.html | anglais | exemples | MIT
+ressource: Rust by Example, Cargo | https://doc.rust-lang.org/rust-by-example/cargo.html | anglais | exemples | MIT
+ressource: Wikipédia, Gestionnaire de paquets | https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets | français | article | CC BY-SA

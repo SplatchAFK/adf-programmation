@@ -1,0 +1,11 @@
+titre: Qui a le droit
+genre: liens
+
+ressource: MDN, Authentification HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Authentication | français | cours | CC BY-SA
+ressource: OWASP Top 10, A01:2021 : Broken Access Control | https://top10.owasp.org/2021/A01_2021-Broken_Access_Control/ | anglais | cours | CC BY
+ressource: Wikipédia, OAuth | https://fr.wikipedia.org/wiki/OAuth | français | article | CC BY-SA
+ressource: Wikipédia, JSON Web Token | https://fr.wikipedia.org/wiki/JSON_Web_Token | français | article | CC BY-SA
+ressource: Wikipedia, JSON Web Token | https://en.wikipedia.org/wiki/JSON_Web_Token | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, REST Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Authorization Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: Zalando, guide des API, REST Basics - Security | https://opensource.zalando.com/restful-api-guidelines/#security | anglais | référence | CC BY

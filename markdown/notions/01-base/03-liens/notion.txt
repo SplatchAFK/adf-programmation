@@ -1,0 +1,13 @@
+titre: Liens et images
+genre: liens
+
+ressource: Programming Historian, Débuter avec Markdown | https://programminghistorian.org/fr/lecons/debuter-avec-markdown | français | cours | CC BY
+ressource: web.dev, Images | https://web.dev/learn/accessibility/images?hl=fr | français | cours | CC BY
+ressource: Documentation de GitHub, Syntaxe d’écriture et de mise en forme de base | https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax | français | cours | CC BY
+ressource: Markdown Guide, Basic Syntax | https://www.markdownguide.org/basic-syntax/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Hyperlien | https://fr.wikipedia.org/wiki/Hyperlien | français | article | CC BY-SA
+ressource: Wikipédia, Alternative textuelle | https://fr.wikipedia.org/wiki/Alternative_textuelle | français | article | CC BY-SA
+ressource: Wikipedia, Hyperlink | https://en.wikipedia.org/wiki/Hyperlink | anglais | article | CC BY-SA
+ressource: Wikipedia, Alt attribute | https://en.wikipedia.org/wiki/Alt_attribute | anglais | article | CC BY-SA
+ressource: CommonMark, 6.3Links | https://spec.commonmark.org/0.31.2/#links | anglais | référence | CC BY-SA
+ressource: CommonMark, 6.4Images | https://spec.commonmark.org/0.31.2/#images | anglais | référence | CC BY-SA

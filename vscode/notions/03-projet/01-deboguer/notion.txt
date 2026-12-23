@@ -1,0 +1,9 @@
+titre: Déboguer pas à pas
+genre: liens
+
+ressource: Documentation de .NET, Tutoriel : Déboguer une application console .NET | https://learn.microsoft.com/fr-fr/dotnet/core/tutorials/debugging-with-visual-studio-code | français | cours | CC BY
+ressource: Documentation de VS Code, Debug code with Visual Studio Code | https://code.visualstudio.com/docs/debugtest/debugging | anglais | cours | CC BY
+ressource: Documentation de VS Code, Configure debugging in Visual Studio Code | https://code.visualstudio.com/docs/debugtest/debugging-configuration | anglais | cours | CC BY
+ressource: Documentation de VS Code, Testing | https://code.visualstudio.com/docs/debugtest/testing | anglais | cours | CC BY
+ressource: Wikipédia, Débogueur | https://fr.wikipedia.org/wiki/D%C3%A9bogueur | français | article | CC BY-SA
+ressource: Wikipedia, Breakpoint | https://en.wikipedia.org/wiki/Breakpoint | anglais | article | CC BY-SA

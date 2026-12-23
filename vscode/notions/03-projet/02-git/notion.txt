@@ -1,0 +1,10 @@
+titre: Git dans l'éditeur
+genre: liens
+
+ressource: Documentation de GitHub, À propos de Git | https://docs.github.com/fr/get-started/using-git/about-git | français | cours | CC BY
+ressource: Documentation de VS Code, Source control in VS Code | https://code.visualstudio.com/docs/sourcecontrol/overview | anglais | cours | CC BY
+ressource: Documentation de VS Code, Quickstart: use source control in VS Code | https://code.visualstudio.com/docs/sourcecontrol/quickstart | anglais | cours | CC BY
+ressource: Documentation de VS Code, Work with GitHub in VS Code | https://code.visualstudio.com/docs/sourcecontrol/github | anglais | cours | CC BY
+ressource: Documentation de VS Code, Git branches and worktrees in VS Code | https://code.visualstudio.com/docs/sourcecontrol/branches-worktrees | anglais | cours | CC BY
+ressource: Documentation de VS Code, Resolve merge conflicts in VS Code | https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts | anglais | cours | CC BY
+ressource: Wikipédia, Git | https://fr.wikipedia.org/wiki/Git | français | article | CC BY-SA

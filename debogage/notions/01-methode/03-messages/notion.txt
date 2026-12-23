@@ -1,0 +1,11 @@
+titre: Lire un message d'erreur
+genre: liens
+
+ressource: Documentation de Python, Erreurs et exceptions | https://docs.python.org/fr/3.11/tutorial/errors.html | français | cours | PSF
+ressource: Wikilivres, Exceptions | https://fr.wikibooks.org/wiki/Programmation_Java/Exceptions | français | cours | CC BY-SA
+ressource: MDN, Qu'est-ce qui n'a pas fonctionné ? Déboguer du code JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/What_went_wrong | français | cours | CC BY-SA
+ressource: Rosetta Code, Stack traces | https://rosettacode.org/wiki/Stack_traces | anglais | exemples | GNU FDL
+ressource: Wikipédia, Trace d'appels | https://fr.wikipedia.org/wiki/Trace_d'appels | français | article | CC BY-SA
+ressource: Wikipédia, Message d'erreur | https://fr.wikipedia.org/wiki/Message_d'erreur | français | article | CC BY-SA
+ressource: Wikipedia, Stack trace | https://en.wikipedia.org/wiki/Stack_trace | anglais | article | CC BY-SA
+ressource: Wikipedia, Error message | https://en.wikipedia.org/wiki/Error_message | anglais | article | CC BY-SA

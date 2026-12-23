@@ -1,0 +1,11 @@
+titre: Choisir une licence
+genre: liens
+
+ressource: Guides open source, Le côté légal de l'Open Source | https://opensource.guide/fr/legal/ | français | cours | CC BY
+ressource: Documentation de GitHub, Gestion des licences d’un référentiel | https://docs.github.com/fr/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository | français | cours | CC BY
+ressource: Choose a License, Choisir une licence pour son projet | https://choosealicense.com/ | anglais | cours | CC BY
+ressource: Wikipédia, Licence libre | https://fr.wikipedia.org/wiki/Licence_libre | français | article | CC BY-SA
+ressource: Wikipédia, Licence publique générale GNU | https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU | français | article | CC BY-SA
+ressource: Wikipédia, Licence MIT | https://fr.wikipedia.org/wiki/Licence_MIT | français | article | CC BY-SA
+ressource: Wikipédia, Copyleft | https://fr.wikipedia.org/wiki/Copyleft | français | article | CC BY-SA
+ressource: Choose a License, Licenses | https://choosealicense.com/licenses/ | anglais | référence | CC BY

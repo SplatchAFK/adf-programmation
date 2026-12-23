@@ -1,0 +1,10 @@
+titre: Commenter utilement
+genre: liens
+
+ressource: Wikilivres, Les commentaires | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Les_commentaires | français | cours | CC BY-SA
+ressource: Google, pratiques d'ingénierie, What to look for in a code review | https://google.github.io/eng-practices/review/reviewer/looking-for.html | anglais | cours | CC BY
+ressource: Clean Code Python | https://github.com/zedr/clean-code-python | anglais | exemples | MIT
+ressource: Rosetta Code, Comments | https://rosettacode.org/wiki/Comments | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Documentation | https://rosettacode.org/wiki/Documentation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Commentaire (informatique) | https://fr.wikipedia.org/wiki/Commentaire_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Comment (computer programming) | https://en.wikipedia.org/wiki/Comment_(computer_programming) | anglais | article | CC BY-SA

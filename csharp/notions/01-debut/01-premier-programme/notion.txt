@@ -1,0 +1,11 @@
+titre: Lancer son premier programme
+genre: liens
+
+ressource: Documentation de C#, Documentation C | https://learn.microsoft.com/fr-fr/dotnet/csharp/tour-of-csharp/ | français | cours | CC BY
+ressource: Documentation de C#, Tutoriel : Explorer le langage C | https://learn.microsoft.com/fr-fr/dotnet/csharp/tour-of-csharp/tutorials/hello-world | français | cours | CC BY
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Introduction | français | cours | CC BY-SA
+ressource: Wikilivres, Compilation | https://fr.wikibooks.org/wiki/Programmation_C_sharp/Compilation | français | cours | CC BY-SA
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/csharp/exercises/hello-world | français | exercice | MIT
+ressource: Learn X in Y minutes, C# | https://learnxinyminutes.com/fr/csharp/ | français | exemples | CC BY-SA
+ressource: Rosetta Code, Hello world/Text, C | https://rosettacode.org/wiki/Hello_world/Text#C.23 | anglais | exemples | GNU FDL
+ressource: Wikipédia, C Sharp | https://fr.wikipedia.org/wiki/C_Sharp | français | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Hériter et redéfinir
+genre: liens
+
+ressource: Wikilivres, Héritage | https://fr.wikibooks.org/wiki/Programmation_C%2B%2B/H%C3%A9ritage | français | cours | CC BY-SA
+ressource: Rosetta Code, Polymorphism, C++ | https://rosettacode.org/wiki/Polymorphism#C++ | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Inheritance/Single, C++ | https://rosettacode.org/wiki/Inheritance/Single#C++ | anglais | exemples | GNU FDL
+ressource: Wikipédia, Héritage (informatique) | https://fr.wikipedia.org/wiki/H%C3%A9ritage_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Fonction virtuelle | https://fr.wikipedia.org/wiki/Fonction_virtuelle | français | article | CC BY-SA
+ressource: cppreference, Derived classes | https://en.cppreference.com/cpp/language/derived_class | anglais | référence | CC BY-SA
+ressource: cppreference, Virtual function specifier | https://en.cppreference.com/cpp/language/virtual | anglais | référence | CC BY-SA
+ressource: cppreference, Override specifier (since C++11) | https://en.cppreference.com/cpp/language/override | anglais | référence | CC BY-SA
+ressource: cppreference, Abstract class | https://en.cppreference.com/cpp/language/abstract_class | anglais | référence | CC BY-SA

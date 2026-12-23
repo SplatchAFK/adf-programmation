@@ -1,0 +1,10 @@
+titre: Tableaux et tranches
+genre: liens
+
+ressource: Documentation de Go, Go Slices: usage and internals | https://go.dev/blog/slices-intro | anglais | cours | CC BY
+ressource: Documentation de Go, Slices | https://go.dev/doc/effective_go#slices | anglais | cours | CC BY
+ressource: Learn Go with tests, Arrays and slices | https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/arrays-and-slices | anglais | cours | MIT
+ressource: Exercism, Tours de cartes | https://exercism.org/fr/tracks/go/exercises/card-tricks | français | exercice | MIT
+ressource: Exercism, Sous-liste | https://exercism.org/fr/tracks/go/exercises/sublist | français | exercice | MIT
+ressource: Rosetta Code, Arrays, Go | https://rosettacode.org/wiki/Arrays#Go | anglais | exemples | GNU FDL
+ressource: Wikipédia, Tableau (structure de données) | https://fr.wikipedia.org/wiki/Tableau_(structure_de_donn%C3%A9es) | français | article | CC BY-SA

@@ -1,0 +1,9 @@
+id: csharp
+genre: cursus
+nom: Le langage C#
+description: Le langage moderne de Microsoft, pour le bureau, le web et la 3D.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Premiers pas
+groupe: objets | Les objets
+groupe: pratique | Écrire de vrais programmes
