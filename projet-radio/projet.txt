@@ -1,0 +1,10 @@
+variante: separateur ; / # :
+variante: repetition ~ ^ * %
+variante: modulo 97 89 83 101
+variante: trou [...] [?] (bruit) <vide>
+notion: c/lire-ligne
+notion: c/parcourir-chaine
+notion: c/realloc
+notion: c/struct
+notion: c/trier-tableau
+notion: c/fuite-valgrind

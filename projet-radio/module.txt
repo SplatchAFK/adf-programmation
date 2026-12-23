@@ -1,0 +1,6 @@
+id: projet-radio
+genre: projet
+nom: La radio brouillée
+description: Une vieille radio capte un message en morceaux. Écris en C le programme qui le remet en entier.
+version: 0.1.0
+base: 0.1.0
