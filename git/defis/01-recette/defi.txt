@@ -1,7 +1,0 @@
-titre: La note effacée
-niveau: 1
-consigne: Nour a écrit un secret dans son dépôt, puis l'a effacé. Mais Git n'oublie rien.
-consigne: Ouvre le dépôt et retrouve la note.
-piece: memoire
-notion: git/lire-historique
-empreinte: 70db91e00335540f87c40352b366661c91958cf5c373854d8a270573a85662bb

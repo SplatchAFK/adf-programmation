@@ -2,7 +2,7 @@ id: c
 genre: cursus
 nom: Le langage C
 description: Les meilleurs liens libres pour apprendre le C, notion par notion.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: bases | Les bases
 groupe: types | Types et conversions

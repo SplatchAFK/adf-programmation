@@ -1,9 +1,0 @@
-titre: La caisse ne tombe plus juste
-niveau: 3
-consigne: Soixante et un commits. Au début les prix étaient justes, à la fin ils sont faux. Trouve le premier commit qui a tout cassé : son nom de code est le drapeau.
-consigne: Attention, la liste a été refaite à la fin.
-piece: moteur
-apres: git/defi-recette
-notion: git/lire-historique
-notion: git/revenir-en-arriere
-empreinte: d17e6a4636c29c0648f2efeaa1372426b2b782fb4cfdba0124f33c6e6b131700

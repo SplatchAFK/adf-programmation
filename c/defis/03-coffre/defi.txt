@@ -1,7 +1,0 @@
-titre: Le coffre à quatre chiffres
-niveau: 3
-consigne: Le coffre s'ouvre avec un code de 0 à 9999, que personne n'a noté. Le programme est à toi : lis-le, change-le, ou fais-lui essayer tous les codes.
-piece: serrure
-apres: c/defi-phrase
-notion: c/boucle-for
-empreinte: 614210bcffa1a221507d6e512ba9881c4ae1c998d29a2127da55d886490e55b5

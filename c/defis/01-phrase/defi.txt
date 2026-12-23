@@ -1,6 +1,0 @@
-titre: La phrase cassée
-niveau: 1
-consigne: phrase.c doit afficher le drapeau, mais il ne compile pas. Lis les messages du compilateur, du premier au dernier, et répare.
-piece: moteur
-notion: c/premier-programme
-empreinte: a6904b8f68ab0248c81964dfa0f847c6598e855aa281ebe3e5fb3695efce165f
