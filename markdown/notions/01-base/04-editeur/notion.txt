@@ -1,0 +1,15 @@
+titre: Choisir où écrire
+genre: liens
+
+ressource: Markdown Guide, Tools | https://www.markdownguide.org/tools/ | anglais | cours | CC BY-SA
+ressource: Markdown Guide, Obsidian | https://www.markdownguide.org/tools/obsidian/ | anglais | cours | CC BY-SA
+ressource: Markdown Guide, Joplin | https://www.markdownguide.org/tools/joplin/ | anglais | cours | CC BY-SA
+ressource: Markdown Guide, Zettlr | https://www.markdownguide.org/tools/zettlr/ | anglais | cours | CC BY-SA
+ressource: Markdown Guide, StackEdit | https://www.markdownguide.org/tools/stackedit/ | anglais | cours | CC BY-SA
+ressource: Markdown Guide, VS Code | https://www.markdownguide.org/tools/vscode/ | anglais | cours | CC BY-SA
+ressource: Documentation de VS Code, Markdown and Visual Studio Code | https://code.visualstudio.com/docs/languages/markdown | anglais | cours | CC BY
+ressource: Wikipédia, Éditeur de texte | https://fr.wikipedia.org/wiki/%C3%89diteur_de_texte | français | article | CC BY-SA
+ressource: Wikipédia, Obsidian (logiciel) | https://fr.wikipedia.org/wiki/Obsidian_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Joplin (logiciel) | https://fr.wikipedia.org/wiki/Joplin_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, What you see is what you get | https://fr.wikipedia.org/wiki/What_you_see_is_what_you_get | français | article | CC BY-SA
+ressource: Zettlr, un éditeur libre pour écrire en Markdown | https://github.com/Zettlr/Zettlr | anglais | outil | GPL

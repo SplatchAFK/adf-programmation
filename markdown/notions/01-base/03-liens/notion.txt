@@ -9,5 +9,5 @@ ressource: Wikipédia, Hyperlien | https://fr.wikipedia.org/wiki/Hyperlien | fra
 ressource: Wikipédia, Alternative textuelle | https://fr.wikipedia.org/wiki/Alternative_textuelle | français | article | CC BY-SA
 ressource: Wikipedia, Hyperlink | https://en.wikipedia.org/wiki/Hyperlink | anglais | article | CC BY-SA
 ressource: Wikipedia, Alt attribute | https://en.wikipedia.org/wiki/Alt_attribute | anglais | article | CC BY-SA
-ressource: CommonMark, 6.3Links | https://spec.commonmark.org/0.31.2/#links | anglais | référence | CC BY-SA
-ressource: CommonMark, 6.4Images | https://spec.commonmark.org/0.31.2/#images | anglais | référence | CC BY-SA
+ressource: CommonMark, Links | https://spec.commonmark.org/0.31.2/#links | anglais | référence | CC BY-SA
+ressource: CommonMark, Images | https://spec.commonmark.org/0.31.2/#images | anglais | référence | CC BY-SA

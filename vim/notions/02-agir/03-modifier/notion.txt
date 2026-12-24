@@ -1,9 +1,12 @@
 titre: Couper, coller, répéter
 genre: liens
 
+ressource: Wikilivres, Prise en main | https://fr.wikibooks.org/wiki/Vi/Prise_en_main | français | cours | CC BY-SA
 ressource: Wikibooks, Basic tasks | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Basic_tasks | anglais | cours | CC BY-SA
 ressource: Wikibooks, Making your work easier | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Making_your_work_easier | anglais | cours | CC BY-SA
 ressource: Wiki de Gentoo, Vim/Guide | https://wiki.gentoo.org/wiki/Vim/Guide | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, Cut, Copy and Paste | https://github.com/swaroopch/byte-of-vim/blob/master/editing_basics.md#cut-copy-and-paste | anglais | cours | CC BY-SA
+ressource: Vim Galore, Registers | https://github.com/mhinz/vim-galore#registers | anglais | cours | CC BY-SA
 ressource: tldr, vim | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/vim.md | français | exemples | CC BY
 ressource: Learn X in Y minutes, Vim | https://learnxinyminutes.com/vim/ | anglais | exemples | CC BY-SA
 ressource: Wikipédia, Copier-coller | https://fr.wikipedia.org/wiki/Copier-coller | français | article | CC BY-SA

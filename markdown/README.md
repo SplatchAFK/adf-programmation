@@ -8,12 +8,21 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 |---|---|
 | CommonMark | CC BY-SA |
 | Documentation de GitHub | CC BY |
+| Documentation de GitLab | CC BY-SA |
+| Documentation de Hugo | Apache 2.0 |
+| Documentation de Jekyll | MIT |
+| Documentation de MkDocs | BSD |
 | Documentation de VS Code | CC BY |
+| GitHub Flavored Markdown | CC BY-SA |
 | Learn X in Y minutes | CC BY-SA |
+| Manuel de Pandoc | GPL |
 | Markdown Guide | CC BY-SA |
+| Markdownlint | MIT |
 | Programming Historian | CC BY |
+| Règles de markdownlint | MIT |
 | Wikilivres | CC BY-SA |
 | Wikipedia | CC BY-SA |
 | Wikipédia | CC BY-SA |
+| Zettlr | GPL |
 | tldr | CC BY |
 | web.dev | CC BY |

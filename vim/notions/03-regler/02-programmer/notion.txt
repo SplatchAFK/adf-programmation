@@ -3,6 +3,9 @@ genre: liens
 
 ressource: Wikibooks, Vim/Useful things for programmers to know | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/Useful_things_for_programmers_to_know | anglais | cours | CC BY-SA
 ressource: Wikibooks, Vim/Tips and Tricks | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/Tips_and_Tricks | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, Simple stuff | https://github.com/swaroopch/byte-of-vim/blob/master/programmer_editor.md#simple-stuff | anglais | cours | CC BY-SA
+ressource: Vim Galore, Managing plugins | https://github.com/mhinz/vim-galore#managing-plugins | anglais | cours | CC BY-SA
+ressource: Vim Galore, Quickfix and location lists | https://github.com/mhinz/vim-galore#quickfix-and-location-lists | anglais | cours | CC BY-SA
 ressource: tldr, nvim | https://github.com/tldr-pages/tldr/blob/main/pages/common/nvim.md | anglais | exemples | CC BY
 ressource: Wikipedia, Neovim | https://en.wikipedia.org/wiki/Neovim | anglais | article | CC BY-SA
 ressource: Wikipedia, Language Server Protocol | https://en.wikipedia.org/wiki/Language_Server_Protocol | anglais | article | CC BY-SA

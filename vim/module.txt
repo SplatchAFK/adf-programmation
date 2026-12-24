@@ -2,7 +2,7 @@ id: vim
 genre: cursus
 nom: L'éditeur Vim
 description: Écrire et modifier du texte sans jamais quitter le clavier.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: debut | Survivre
 groupe: agir | Agir vite

@@ -1,0 +1,13 @@
+titre: Annuler, refaire, remonter le temps
+genre: liens
+
+ressource: Linux Goffinet, L’éditeur de texte VI | https://linux.goffinet.org/administration/traitement-du-texte/editeur-de-texte-vi/ | français | cours | CC BY-SA
+ressource: A Byte of Vim, Time machine using undo/redo | https://github.com/swaroopch/byte-of-vim/blob/master/editing_basics.md#time-machine-using-undoredo | anglais | cours | CC BY-SA
+ressource: Vim Galore, Undo tree | https://github.com/mhinz/vim-galore#undo-tree | anglais | cours | CC BY-SA
+ressource: Vim Galore, Undo files | https://github.com/mhinz/vim-galore#undo-files | anglais | cours | CC BY-SA
+ressource: Vim Galore, Swap files | https://github.com/mhinz/vim-galore#swap-files | anglais | cours | CC BY-SA
+ressource: Wikibooks, Basic tasks | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Basic_tasks | anglais | cours | CC BY-SA
+ressource: Learn X in Y minutes, Vim | https://learnxinyminutes.com/vim/ | anglais | exemples | CC BY-SA
+ressource: Wikipédia, Annulation en informatique | https://fr.wikipedia.org/wiki/Annulation_en_informatique | français | article | CC BY-SA
+ressource: Wikipedia, Undo | https://en.wikipedia.org/wiki/Undo | anglais | article | CC BY-SA
+ressource: Vim Cheat Sheet, l'aide-mémoire de Vim | https://vim.rtorr.com/lang/fr_fr | français | référence | MIT

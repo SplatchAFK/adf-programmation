@@ -9,4 +9,4 @@ ressource: tldr, pandoc | https://github.com/tldr-pages/tldr/blob/main/pages/com
 ressource: Wikipédia, Coloration syntaxique | https://fr.wikipedia.org/wiki/Coloration_syntaxique | français | article | CC BY-SA
 ressource: Wikipédia, Markdown | https://fr.wikipedia.org/wiki/Markdown | français | article | CC BY-SA
 ressource: Wikipedia, Syntax highlighting | https://en.wikipedia.org/wiki/Syntax_highlighting | anglais | article | CC BY-SA
-ressource: CommonMark, 4.5Fenced code blocks | https://spec.commonmark.org/0.31.2/#fenced-code-blocks | anglais | référence | CC BY-SA
+ressource: CommonMark, Fenced code blocks | https://spec.commonmark.org/0.31.2/#fenced-code-blocks | anglais | référence | CC BY-SA

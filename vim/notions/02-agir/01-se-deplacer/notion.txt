@@ -1,10 +1,13 @@
 titre: Se déplacer sans la souris
 genre: liens
 
+ressource: Wikilivres, Prise en main | https://fr.wikibooks.org/wiki/Vi/Prise_en_main | français | cours | CC BY-SA
+ressource: Linux Goffinet, L’éditeur de texte VI | https://linux.goffinet.org/administration/traitement-du-texte/editeur-de-texte-vi/ | français | cours | CC BY-SA
 ressource: Wikibooks, Moving around | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Moving_around | anglais | cours | CC BY-SA
 ressource: Wikibooks, Vim/Basic navigation | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/Basic_navigation | anglais | cours | CC BY-SA
 ressource: Wikibooks, Appendix/Navigation | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Appendix/Navigation | anglais | cours | CC BY-SA
 ressource: Wiki de Gentoo, Vim/Guide | https://wiki.gentoo.org/wiki/Vim/Guide | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, Move your cursor, the Vim way | https://github.com/swaroopch/byte-of-vim/blob/master/moving_around.md#move-your-cursor-the-vim-way | anglais | cours | CC BY-SA
 ressource: tldr, vim | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/vim.md | français | exemples | CC BY
 ressource: Learn X in Y minutes, Vim | https://learnxinyminutes.com/vim/ | anglais | exemples | CC BY-SA
 ressource: Wikipédia, Vim | https://fr.wikipedia.org/wiki/Vim | français | article | CC BY-SA

@@ -1,0 +1,13 @@
+titre: Ouvrir plusieurs fichiers à la fois
+genre: liens
+
+ressource: A Byte of Vim, Multiple Buffers | https://github.com/swaroopch/byte-of-vim/blob/master/multiplicity.md#multiple-buffers | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, Multiple Windows | https://github.com/swaroopch/byte-of-vim/blob/master/multiplicity.md#multiple-windows | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, Multiple Tabs | https://github.com/swaroopch/byte-of-vim/blob/master/multiplicity.md#multiple-tabs | anglais | cours | CC BY-SA
+ressource: Vim Galore, Buffers, windows, tabs | https://github.com/mhinz/vim-galore#buffers-windows-tabs | anglais | cours | CC BY-SA
+ressource: Vim Galore, Argument list | https://github.com/mhinz/vim-galore#argument-list | anglais | cours | CC BY-SA
+ressource: Wikibooks, Vim/Tips and Tricks | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/Tips_and_Tricks | anglais | cours | CC BY-SA
+ressource: tldr, vim | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/vim.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Vim | https://learnxinyminutes.com/vim/ | anglais | exemples | CC BY-SA
+ressource: Wikipédia, Mémoire tampon | https://fr.wikipedia.org/wiki/M%C3%A9moire_tampon | français | article | CC BY-SA
+ressource: Vim Cheat Sheet, l'aide-mémoire de Vim | https://vim.rtorr.com/lang/fr_fr | français | référence | MIT

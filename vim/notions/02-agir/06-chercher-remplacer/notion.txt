@@ -6,5 +6,7 @@ ressource: Wikibooks, Advanced tasks | https://en.wikibooks.org/wiki/Learning_th
 ressource: Wikibooks, Details | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Details | anglais | cours | CC BY-SA
 ressource: Wikibooks, Syntaxes | https://en.wikibooks.org/wiki/Regular_Expressions/Syntaxes | anglais | cours | CC BY-SA
 ressource: Wiki de Gentoo, Vim/Guide | https://wiki.gentoo.org/wiki/Vim/Guide | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, A powerful search engine but not a dotcom | https://github.com/swaroopch/byte-of-vim/blob/master/editing_basics.md#a-powerful-search-engine-but-not-a-dotcom | anglais | cours | CC BY-SA
+ressource: Vim Galore, :global and :vglobal | https://github.com/mhinz/vim-galore#global-and-vglobal | anglais | cours | CC BY-SA
 ressource: tldr, vim | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/vim.md | français | exemples | CC BY
 ressource: Wikipédia, Expression régulière | https://fr.wikipedia.org/wiki/Expression_r%C3%A9guli%C3%A8re | français | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Trouver de l'aide sans quitter Vim
+genre: liens
+
+ressource: Linux Goffinet, L’éditeur de texte VI | https://linux.goffinet.org/administration/traitement-du-texte/editeur-de-texte-vi/ | français | cours | CC BY-SA
+ressource: Wikilivres, Découvrir Vi | https://fr.wikibooks.org/wiki/Vi/D%C3%A9couvrir_Vi | français | cours | CC BY-SA
+ressource: A Byte of Vim, L'aide de Vim, pas à pas | https://github.com/swaroopch/byte-of-vim/blob/master/help.md | anglais | cours | CC BY-SA
+ressource: Vim Galore, Getting help offline | https://github.com/mhinz/vim-galore#getting-help-offline | anglais | cours | CC BY-SA
+ressource: Vim Galore, Getting help online | https://github.com/mhinz/vim-galore#getting-help-online | anglais | cours | CC BY-SA
+ressource: Vim Galore, Cheatsheets | https://github.com/mhinz/vim-galore#cheatsheets | anglais | cours | CC BY-SA
+ressource: Wiki de Gentoo, Vim/Guide | https://wiki.gentoo.org/wiki/Vim/Guide | anglais | cours | CC BY-SA
+ressource: tldr, vimtutor | https://github.com/tldr-pages/tldr/blob/main/pages/common/vimtutor.md | anglais | exemples | CC BY
+ressource: Vim Cheat Sheet, l'aide-mémoire de Vim | https://vim.rtorr.com/lang/fr_fr | français | référence | MIT

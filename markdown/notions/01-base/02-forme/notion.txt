@@ -7,5 +7,5 @@ ressource: Markdown Guide, Basic Syntax | https://www.markdownguide.org/basic-sy
 ressource: Learn X in Y minutes, Markdown | https://learnxinyminutes.com/fr/markdown/ | français | exemples | CC BY-SA
 ressource: Wikipédia, Markdown | https://fr.wikipedia.org/wiki/Markdown | français | article | CC BY-SA
 ressource: Markdown Guide, Markdown Cheat Sheet | https://www.markdownguide.org/cheat-sheet/ | anglais | référence | CC BY-SA
-ressource: CommonMark, 4.2ATX headings | https://spec.commonmark.org/0.31.2/#atx-headings | anglais | référence | CC BY-SA
-ressource: CommonMark, 5.3Lists | https://spec.commonmark.org/0.31.2/#lists | anglais | référence | CC BY-SA
+ressource: CommonMark, ATX headings | https://spec.commonmark.org/0.31.2/#atx-headings | anglais | référence | CC BY-SA
+ressource: CommonMark, Lists | https://spec.commonmark.org/0.31.2/#lists | anglais | référence | CC BY-SA

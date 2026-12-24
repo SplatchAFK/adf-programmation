@@ -1,0 +1,15 @@
+titre: Éviter les pièges
+genre: liens
+
+ressource: Documentation de GitHub, Ignorer la mise en forme Markdown | https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#ignoring-markdown-formatting | français | cours | CC BY
+ressource: Documentation de GitHub, Sauts de ligne | https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#line-breaks | français | cours | CC BY
+ressource: Programming Historian, Débuter avec Markdown | https://programminghistorian.org/fr/lecons/debuter-avec-markdown | français | cours | CC BY
+ressource: Markdown Guide, Bien passer à la ligne | https://www.markdownguide.org/basic-syntax/#line-break-best-practices | anglais | cours | CC BY-SA
+ressource: Markdown Guide, Characters You Can Escape | https://www.markdownguide.org/basic-syntax/#characters-you-can-escape | anglais | cours | CC BY-SA
+ressource: Markdown Guide, Bien séparer les paragraphes | https://www.markdownguide.org/basic-syntax/#paragraph-best-practices | anglais | cours | CC BY-SA
+ressource: Learn X in Y minutes, Markdown | https://learnxinyminutes.com/fr/markdown/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Caractère d'échappement | https://fr.wikipedia.org/wiki/Caract%C3%A8re_d'%C3%A9chappement | français | article | CC BY-SA
+ressource: CommonMark, Hard line breaks | https://spec.commonmark.org/0.31.2/#hard-line-breaks | anglais | référence | CC BY-SA
+ressource: CommonMark, Backslash escapes | https://spec.commonmark.org/0.31.2/#backslash-escapes | anglais | référence | CC BY-SA
+ressource: Règles de markdownlint, Les règles, une par une | https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md | anglais | référence | MIT
+ressource: Markdownlint, l'outil qui repère les erreurs | https://github.com/DavidAnson/markdownlint | anglais | outil | MIT

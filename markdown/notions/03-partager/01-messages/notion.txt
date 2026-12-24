@@ -1,0 +1,14 @@
+titre: Mettre en forme ses messages
+genre: liens
+
+ressource: Documentation de GitHub, Mise en forme du texte | https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#styling-text | français | cours | CC BY
+ressource: Documentation de GitHub, Utilisation d’emojis | https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#using-emojis | français | cours | CC BY
+ressource: Documentation de GitHub, Alerts | https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts | français | cours | CC BY
+ressource: Markdown Guide, Discord | https://www.markdownguide.org/tools/discord/ | anglais | cours | CC BY-SA
+ressource: Markdown Guide, Slack | https://www.markdownguide.org/tools/slack/ | anglais | cours | CC BY-SA
+ressource: Markdown Guide, Reddit | https://www.markdownguide.org/tools/reddit/ | anglais | cours | CC BY-SA
+ressource: Markdown Guide, Mattermost | https://www.markdownguide.org/tools/mattermost/ | anglais | cours | CC BY-SA
+ressource: Learn X in Y minutes, Markdown | https://learnxinyminutes.com/fr/markdown/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Émoji | https://fr.wikipedia.org/wiki/%C3%89moji | français | article | CC BY-SA
+ressource: Markdown Guide, Markdown Cheat Sheet | https://www.markdownguide.org/cheat-sheet/ | anglais | référence | CC BY-SA
+ressource: CommonMark, Block quotes | https://spec.commonmark.org/0.31.2/#block-quotes | anglais | référence | CC BY-SA

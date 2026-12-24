@@ -1,9 +1,12 @@
 titre: Comprendre les modes
 genre: liens
 
+ressource: Wikilivres, Découvrir Vi | https://fr.wikibooks.org/wiki/Vi/D%C3%A9couvrir_Vi | français | cours | CC BY-SA
 ressource: Wikibooks, Vim/Modes | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/Modes | anglais | cours | CC BY-SA
 ressource: Wikibooks, Conventions | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Conventions | anglais | cours | CC BY-SA
 ressource: Wiki de Gentoo, Vim/Guide | https://wiki.gentoo.org/wiki/Vim/Guide | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, Introduction to Modes | https://github.com/swaroopch/byte-of-vim/blob/master/first_steps.md#introduction-to-modes | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, Types of modes | https://github.com/swaroopch/byte-of-vim/blob/master/modes.md#types-of-modes | anglais | cours | CC BY-SA
 ressource: Learn X in Y minutes, Vim | https://learnxinyminutes.com/vim/ | anglais | exemples | CC BY-SA
 ressource: Wikipédia, Vi | https://fr.wikipedia.org/wiki/Vi | français | article | CC BY-SA
 ressource: Wikipedia, Mode (user interface) | https://en.wikipedia.org/wiki/Mode_(user_interface) | anglais | article | CC BY-SA

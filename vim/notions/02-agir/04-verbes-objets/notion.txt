@@ -1,0 +1,12 @@
+titre: Combiner un verbe et un objet
+genre: liens
+
+ressource: Wikilivres, Prise en main | https://fr.wikibooks.org/wiki/Vi/Prise_en_main | français | cours | CC BY-SA
+ressource: Wikilivres, L'éditeur de texte vi | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/L'%C3%A9diteur_de_texte_vi | français | cours | CC BY-SA
+ressource: Linux Goffinet, L’éditeur de texte VI | https://linux.goffinet.org/administration/traitement-du-texte/editeur-de-texte-vi/ | français | cours | CC BY-SA
+ressource: Vim Galore, Motions, operators, text objects | https://github.com/mhinz/vim-galore#motions-operators-text-objects | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, Words, sentences, paragraphs | https://github.com/swaroopch/byte-of-vim/blob/master/moving_around.md#words-sentences-paragraphs | anglais | cours | CC BY-SA
+ressource: A Byte of Vim, Cut, Copy and Paste | https://github.com/swaroopch/byte-of-vim/blob/master/editing_basics.md#cut-copy-and-paste | anglais | cours | CC BY-SA
+ressource: Wiki de Gentoo, Vim/Guide | https://wiki.gentoo.org/wiki/Vim/Guide | anglais | cours | CC BY-SA
+ressource: Learn X in Y minutes, Vim | https://learnxinyminutes.com/vim/ | anglais | exemples | CC BY-SA
+ressource: Vim Cheat Sheet, l'aide-mémoire de Vim | https://vim.rtorr.com/lang/fr_fr | français | référence | MIT

@@ -1,0 +1,12 @@
+titre: Sélectionner avant d'agir
+genre: liens
+
+ressource: Linux Goffinet, L’éditeur de texte VI | https://linux.goffinet.org/administration/traitement-du-texte/editeur-de-texte-vi/ | français | cours | CC BY-SA
+ressource: A Byte of Vim, Visual mode | https://github.com/swaroopch/byte-of-vim/blob/master/modes.md#visual-mode | anglais | cours | CC BY-SA
+ressource: Wikibooks, Vim/Modes | https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/Modes | anglais | cours | CC BY-SA
+ressource: Vim Galore, Block insert | https://github.com/mhinz/vim-galore#block-insert | anglais | cours | CC BY-SA
+ressource: Vim Galore, Go to other end of selected text | https://github.com/mhinz/vim-galore#go-to-other-end-of-selected-text | anglais | cours | CC BY-SA
+ressource: Vim Galore, Don't lose selection when shifting sidewards | https://github.com/mhinz/vim-galore#dont-lose-selection-when-shifting-sidewards | anglais | cours | CC BY-SA
+ressource: Wiki de Gentoo, Vim/Guide | https://wiki.gentoo.org/wiki/Vim/Guide | anglais | cours | CC BY-SA
+ressource: Learn X in Y minutes, Vim | https://learnxinyminutes.com/vim/ | anglais | exemples | CC BY-SA
+ressource: Vim Cheat Sheet, l'aide-mémoire de Vim | https://vim.rtorr.com/lang/fr_fr | français | référence | MIT

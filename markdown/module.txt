@@ -2,7 +2,8 @@ id: markdown
 genre: cursus
 nom: Écrire en Markdown
 description: Mettre un texte en forme avec quelques signes simples.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: base | Les bases
 groupe: plus | Aller plus loin
+groupe: partager | Le partager

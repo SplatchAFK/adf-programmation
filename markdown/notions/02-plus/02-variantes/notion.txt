@@ -1,0 +1,13 @@
+titre: Pourquoi ça change d'un site à l'autre
+genre: liens
+
+ressource: Programming Historian, Débuter avec Markdown | https://programminghistorian.org/fr/lecons/debuter-avec-markdown | français | cours | CC BY
+ressource: Markdown Guide, Flavors of Markdown | https://www.markdownguide.org/getting-started/#flavors-of-markdown | anglais | cours | CC BY-SA
+ressource: Markdown Guide, Extended Syntax | https://www.markdownguide.org/extended-syntax/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Markdown | https://fr.wikipedia.org/wiki/Markdown | français | article | CC BY-SA
+ressource: Wikipédia, Langage de balisage léger | https://fr.wikipedia.org/wiki/Langage_de_balisage_l%C3%A9ger | français | article | CC BY-SA
+ressource: Wikipedia, Markdown | https://en.wikipedia.org/wiki/Markdown | anglais | article | CC BY-SA
+ressource: CommonMark, Why is a spec needed? | https://spec.commonmark.org/0.31.2/#why-is-a-spec-needed- | anglais | référence | CC BY-SA
+ressource: GitHub Flavored Markdown, la norme | https://github.github.com/gfm/ | anglais | référence | CC BY-SA
+ressource: Documentation de GitLab, GitLab Flavored Markdown (GLFM) | https://docs.gitlab.com/user/markdown/ | anglais | référence | CC BY-SA
+ressource: Manuel de Pandoc, Pandoc’s Markdown | https://pandoc.org/MANUAL.html#pandocs-markdown | anglais | référence | GPL
