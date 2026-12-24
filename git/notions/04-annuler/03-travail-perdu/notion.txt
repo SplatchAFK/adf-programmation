@@ -1,0 +1,10 @@
+titre: Retrouver un travail perdu (reflog)
+genre: liens
+
+ressource: Git Magic, Les leçons de l'histoire | https://crypto.stanford.edu/~blynn/gitmagic/intl/fr/ch05.html | français | cours | GPL
+ressource: CodeRefinery, Undoing and recovering | https://coderefinery.github.io/git-intro/recovering/ | anglais | cours | CC BY
+ressource: Git Katas, Save my commit | https://github.com/eficode-academy/git-katas/tree/master/save-my-commit | anglais | exercice | MIT
+ressource: tldr, git reflog | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-reflog.md | français | exemples | CC BY
+ressource: Git Flight Rules, J'ai supprimé ma branche par accident | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#jai-supprim%C3%A9-ma-branche-par-accident | français | question | CC BY-SA
+ressource: Git Flight Rules, J'ai fait un hard reset par accident | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#jai-fait-un-hard-reset-par-accident-et-je-veux-retrouver-mes-changements | français | question | CC BY-SA
+ressource: Documentation de Git, git reflog | https://git-scm.com/docs/git-reflog/fr | français | référence | GPL

@@ -1,0 +1,11 @@
+titre: Passer d'une branche à l'autre
+genre: liens
+
+ressource: OpenClassrooms, Appréhendez le système de branches | https://openclassrooms.com/fr/courses/7162856-gerez-du-code-avec-git-et-github/7475886-apprehendez-le-systeme-de-branches | français | cours | CC BY-SA
+ressource: Wikilivres, Gestion des branches | https://fr.wikibooks.org/wiki/Git/Branches | français | cours | CC BY-SA
+ressource: CodeRefinery, Branching and merging | https://coderefinery.github.io/git-intro/branches/ | anglais | exercice | CC BY
+ressource: Git Katas, Commit on wrong branch | https://github.com/eficode-academy/git-katas/tree/master/commit-on-wrong-branch | anglais | exercice | MIT
+ressource: Git Katas, Detached head | https://github.com/eficode-academy/git-katas/tree/master/detached-head | anglais | exercice | MIT
+ressource: tldr, git switch | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-switch.md | français | exemples | CC BY
+ressource: Git Flight Rules, J'ai fait des modifications sur la mauvaise branche | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#jai-fait-des-modifications-sur-la-mauvaise-branche | français | question | CC BY-SA
+ressource: Documentation de Git, git switch | https://git-scm.com/docs/git-switch/fr | français | référence | GPL

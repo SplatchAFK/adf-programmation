@@ -1,0 +1,10 @@
+titre: Ignorer des fichiers avec .gitignore
+genre: liens
+
+ressource: GitHub Docs, Ignorer des fichiers | https://docs.github.com/fr/get-started/git-basics/ignoring-files | français | cours | CC BY
+ressource: Software Carpentry, Ignoring Things | https://swcarpentry.github.io/git-novice/06-ignore.html | anglais | cours | CC BY
+ressource: CodeRefinery, What to avoid | https://coderefinery.github.io/git-intro/what-to-avoid/ | anglais | cours | CC BY
+ressource: Git Katas, Ignore | https://github.com/eficode-academy/git-katas/tree/master/ignore | anglais | exercice | MIT
+ressource: tldr, git check-ignore | https://github.com/tldr-pages/tldr/blob/main/pages/common/git-check-ignore.md | anglais | exemples | CC BY
+ressource: Documentation de Git, gitignore | https://git-scm.com/docs/gitignore/fr | français | référence | GPL
+ressource: Modèles de .gitignore, GitHub | https://github.com/github/gitignore | anglais | outil | CC0

@@ -1,0 +1,10 @@
+titre: Voir ce qui a changé (diff)
+genre: liens
+
+ressource: Software Carpentry, Exploring History | https://swcarpentry.github.io/git-novice/05-history.html | anglais | cours | CC BY
+ressource: CodeRefinery, Recording changes | https://coderefinery.github.io/git-intro/commits/ | anglais | exercice | CC BY
+ressource: Git Katas, Advanced diffs | https://github.com/eficode-academy/git-katas/tree/master/diff-advance | anglais | exercice | MIT
+ressource: tldr, git diff | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-diff.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Git | https://learnxinyminutes.com/fr/git/ | français | exemples | CC BY-SA
+ressource: Wikipédia, diff | https://fr.wikipedia.org/wiki/Diff | français | article | CC BY-SA
+ressource: Documentation de Git, git diff | https://git-scm.com/docs/git-diff/fr | français | référence | GPL

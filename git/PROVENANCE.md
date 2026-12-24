@@ -2,7 +2,7 @@
 
 La sélection et le classement des liens ont été faits pour ce projet. Aucun texte, exercice ou image des sites cités n'est recopié : seuls le titre des pages et leur adresse apparaissent.
 
-Dernière mise à jour : 23/12/2026. Licences lues sur ces pages :
+Dernière mise à jour : 24/12/2026. Licences lues sur ces pages :
 
 - https://openclassrooms.com/fr/courses/7162856-gerez-du-code-avec-git-et-github/ : CC BY-SA, https://openclassrooms.com/fr/courses/7162856-gerez-du-code-avec-git-et-github
 - https://crypto.stanford.edu/~blynn/gitmagic/ : GPL, https://crypto.stanford.edu/~blynn/gitmagic/intl/fr/
@@ -17,4 +17,6 @@ Dernière mise à jour : 23/12/2026. Licences lues sur ces pages :
 - https://git-scm.com/docs/ : GPL, https://github.com/git/git/blob/master/COPYING
 - https://learngitbranching.js.org/ : MIT, https://github.com/pcottle/learnGitBranching/blob/main/LICENSE.md
 - https://github.com/firstcontributions/first-contributions/ : MIT, https://github.com/firstcontributions/first-contributions/blob/main/LICENSE
+- https://www.conventionalcommits.org/fr/v1.0.0/ : CC BY, https://www.conventionalcommits.org/fr/v1.0.0/
+- https://github.com/github/gitignore : CC0, https://github.com/github/gitignore/blob/main/LICENSE
 - Wikipédia, Wikilivres, Wikiversité, Stack Overflow, Learn X in Y minutes : CC BY-SA. Rosetta Code : GNU FDL.

@@ -1,0 +1,11 @@
+titre: Copier un projet existant (clone)
+genre: liens
+
+ressource: GitHub Docs, Clonage d'un dépôt | https://docs.github.com/fr/repositories/creating-and-managing-repositories/cloning-a-repository | français | cours | CC BY
+ressource: Git Magic, Clonons gaiement | https://crypto.stanford.edu/~blynn/gitmagic/intl/fr/ch03.html | français | cours | GPL
+ressource: Software Carpentry, Collaborating | https://swcarpentry.github.io/git-novice/08-collab.html | anglais | cours | CC BY
+ressource: First Contributions | https://github.com/firstcontributions/first-contributions/blob/main/docs/translations/README.fr.md | français | exercice | MIT
+ressource: CodeRefinery, Copy and browse an existing project | https://coderefinery.github.io/git-intro/browsing/ | anglais | exercice | CC BY
+ressource: tldr, git clone | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-clone.md | français | exemples | CC BY
+ressource: Git Flight Rules, Je veux cloner un dépôt distant | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#je-veux-cloner-un-d%C3%A9p%C3%B4t-distant | français | question | CC BY-SA
+ressource: Documentation de Git, git clone | https://git-scm.com/docs/git-clone/fr | français | référence | GPL

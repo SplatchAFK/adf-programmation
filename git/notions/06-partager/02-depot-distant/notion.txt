@@ -1,0 +1,10 @@
+titre: Relier un dépôt distant (remote)
+genre: liens
+
+ressource: GitHub Docs, À propos des référentiels distants | https://docs.github.com/fr/get-started/git-basics/about-remote-repositories | français | cours | CC BY
+ressource: Software Carpentry, Remotes in GitHub | https://swcarpentry.github.io/git-novice/07-github.html | anglais | cours | CC BY
+ressource: Learn Git Branching, Push et Pull, dépôts gits distants | https://learngitbranching.js.org/?locale=fr_FR | français | exercice | MIT
+ressource: CodeRefinery, How to turn your project to a Git repo and share it | https://coderefinery.github.io/git-intro/sharing/ | anglais | exercice | CC BY
+ressource: GitHub Docs, Gestion de dépôts distants | https://docs.github.com/fr/get-started/git-basics/managing-remote-repositories | français | exemples | CC BY
+ressource: tldr, git remote | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-remote.md | français | exemples | CC BY
+ressource: Documentation de Git, git remote | https://git-scm.com/docs/git-remote/fr | français | référence | GPL

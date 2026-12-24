@@ -1,0 +1,9 @@
+titre: Mettre son travail de côté (stash)
+genre: liens
+
+ressource: CodeRefinery, Interrupted work | https://coderefinery.github.io/git-intro/interrupted/ | anglais | cours | CC BY
+ressource: Git Katas, Basic stashing | https://github.com/eficode-academy/git-katas/tree/master/basic-stashing | anglais | exercice | MIT
+ressource: tldr, git stash | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-stash.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Git | https://learnxinyminutes.com/fr/git/ | français | exemples | CC BY-SA
+ressource: Git Flight Rules, Remisage | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#remisage | français | question | CC BY-SA
+ressource: Documentation de Git, git stash | https://git-scm.com/docs/git-stash/fr | français | référence | GPL

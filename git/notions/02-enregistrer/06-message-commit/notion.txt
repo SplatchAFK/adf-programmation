@@ -1,0 +1,11 @@
+titre: Écrire un bon message de commit
+genre: liens
+
+ressource: Wikilivres, Écrire des messages de commit | https://fr.wikibooks.org/wiki/Git/Écrire_des_messages_de_commit | français | cours | CC BY-SA
+ressource: The Turing Way, The git commit Command | https://book.the-turing-way.org/reproducible-research/vcs/vcs-git-commit/ | anglais | cours | CC BY
+ressource: CodeRefinery, Recording changes | https://coderefinery.github.io/git-intro/commits/ | anglais | exercice | CC BY
+ressource: Git Katas, Bad commit | https://github.com/eficode-academy/git-katas/tree/master/bad-commit | anglais | exercice | MIT
+ressource: Git Flight Rules, J'ai commis une erreur dans un message de commit | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#jai-commis-une-erreur-dans-un-message-de-commit | français | question | CC BY-SA
+ressource: Wikipédia, Commit | https://fr.wikipedia.org/wiki/Commit | français | article | CC BY-SA
+ressource: Commits conventionnels | https://www.conventionalcommits.org/fr/v1.0.0/ | français | référence | CC BY
+ressource: Documentation de Git, git commit | https://git-scm.com/docs/git-commit/fr | français | référence | GPL

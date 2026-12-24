@@ -1,0 +1,11 @@
+titre: Corriger le dernier commit (amend)
+genre: liens
+
+ressource: GitHub Docs, Changement d'un message de commit | https://docs.github.com/fr/pull-requests/how-tos/commit-changes/changing-a-commit-message | français | cours | CC BY
+ressource: Learn Git Branching, Jongler avec les commits | https://learngitbranching.js.org/?locale=fr_FR | français | exercice | MIT
+ressource: CodeRefinery, Undoing and recovering | https://coderefinery.github.io/git-intro/recovering/ | anglais | exercice | CC BY
+ressource: Git Katas, Amend | https://github.com/eficode-academy/git-katas/tree/master/amend | anglais | exercice | MIT
+ressource: tldr, git commit | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-commit.md | français | exemples | CC BY
+ressource: Git Flight Rules, J'ai commis une erreur dans un message de commit | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#jai-commis-une-erreur-dans-un-message-de-commit | français | question | CC BY-SA
+ressource: Git Flight Rules, Je veux retirer un fichier du commit précédent | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#je-veux-retirer-un-fichier-du-commit-pr%C3%A9c%C3%A9dent | français | question | CC BY-SA
+ressource: Documentation de Git, git commit | https://git-scm.com/docs/git-commit/fr | français | référence | GPL

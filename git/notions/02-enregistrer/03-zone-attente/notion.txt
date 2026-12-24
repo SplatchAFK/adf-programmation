@@ -1,0 +1,11 @@
+titre: Comprendre la zone d'attente (staging)
+genre: liens
+
+ressource: CodeRefinery, Using the Git staging area | https://coderefinery.github.io/git-intro/staging-area/ | anglais | cours | CC BY
+ressource: Software Carpentry, Staging Area | https://swcarpentry.github.io/git-novice/04-changes.html#staging-area | anglais | cours | CC BY
+ressource: Git Katas, Basic staging | https://github.com/eficode-academy/git-katas/tree/master/basic-staging | anglais | exercice | MIT
+ressource: tldr, git add | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-add.md | français | exemples | CC BY
+ressource: Git Flight Rules, Indexation | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#indexation | français | question | CC BY-SA
+ressource: Git Flight Rules, Je veux indexer une partie d'un fichier, mais pas tout le fichier | https://github.com/k88hudson/git-flight-rules/blob/master/README_fr.md#je-veux-indexer-une-partie-dun-fichier-mais-pas-tout-le-fichier | français | question | CC BY-SA
+ressource: Documentation de Git, git add | https://git-scm.com/docs/git-add/fr | français | référence | GPL
+ressource: Documentation de Git, glossaire | https://git-scm.com/docs/gitglossary | anglais | référence | GPL

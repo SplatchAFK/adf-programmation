@@ -2,7 +2,7 @@ id: git
 genre: cursus
 nom: Git
 description: La mémoire de ton code. Tu peux tout essayer, puis revenir en arrière.
-version: 0.1.1
+version: 0.2.0
 base: 0.1.0
 groupe: debuter | Débuter
 groupe: enregistrer | Enregistrer

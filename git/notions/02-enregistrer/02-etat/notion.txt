@@ -1,0 +1,11 @@
+titre: Voir l'état du dépôt (status)
+genre: liens
+
+ressource: Wikilivres, Premiers pas | https://fr.wikibooks.org/wiki/Git/Premiers_pas | français | cours | CC BY-SA
+ressource: Software Carpentry, Tracking Changes | https://swcarpentry.github.io/git-novice/04-changes.html | anglais | cours | CC BY
+ressource: CodeRefinery, Recording changes | https://coderefinery.github.io/git-intro/commits/ | anglais | exercice | CC BY
+ressource: Git Katas, Basic commits | https://github.com/eficode-academy/git-katas/tree/master/basic-commits | anglais | exercice | MIT
+ressource: Git Katas, Basic staging | https://github.com/eficode-academy/git-katas/tree/master/basic-staging | anglais | exercice | MIT
+ressource: tldr, git status | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/git-status.md | français | exemples | CC BY
+ressource: Learn X in Y minutes, Git | https://learnxinyminutes.com/fr/git/ | français | exemples | CC BY-SA
+ressource: Documentation de Git, git status | https://git-scm.com/docs/git-status/fr | français | référence | GPL
