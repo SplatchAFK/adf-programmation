@@ -6,6 +6,6 @@ ressource: Learn X in Y minutes, YAML | https://learnxinyminutes.com/fr/yaml/ | 
 ressource: Wikipédia, YAML | https://fr.wikipedia.org/wiki/YAML | français | article | CC BY-SA
 ressource: Wikipedia, YAML | https://en.wikipedia.org/wiki/YAML | anglais | article | CC BY-SA
 ressource: Wikipedia, Pipeline (software) | https://en.wikipedia.org/wiki/Pipeline_(software) | anglais | article | CC BY-SA
-ressource: Documentation de GitHub, Syntaxe de flux de travail pour GitHub Actions | https://docs.github.com/fr/actions/reference/workflows-and-actions/workflow-syntax | français | référence | CC BY
+ressource: Documentation de GitHub, Syntaxe de flux de travail pour GitHub Actions | https://docs.github.com/fr/actions/reference/workflows-and-actions/workflow-syntax | anglais | référence | CC BY
 ressource: Documentation de GitLab, CI/CD pipelines | https://docs.gitlab.com/ci/pipelines/ | anglais | référence | CC BY-SA
 ressource: Documentation de GitLab, CI/CD YAML syntax reference | https://docs.gitlab.com/ci/yaml/ | anglais | référence | CC BY-SA

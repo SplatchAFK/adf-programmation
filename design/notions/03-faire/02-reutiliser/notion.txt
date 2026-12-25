@@ -1,9 +1,9 @@
 titre: Des pièces qui vont ensemble
 genre: liens
 
-ressource: web.dev, Learn CSS | https://web.dev/learn/css/?hl=fr | français | cours | CC BY
 ressource: React, Penser en React | https://fr.react.dev/learn/thinking-in-react | français | cours | CC BY
 ressource: web.dev, Propriétés personnalisées | https://web.dev/learn/css/custom-properties?hl=fr | français | cours | CC BY
+ressource: web.dev, Learn CSS | https://web.dev/learn/css/ | anglais | cours | CC BY
 ressource: Wikipédia, Charte graphique | https://fr.wikipedia.org/wiki/Charte_graphique | français | article | CC BY-SA
 ressource: Wikipédia, Système de design | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_design | français | article | CC BY-SA
 ressource: Wikipedia, Design system | https://en.wikipedia.org/wiki/Design_system | anglais | article | CC BY-SA

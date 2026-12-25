@@ -7,4 +7,4 @@ ressource: MDN, Setting up a Node development environment | https://developer.mo
 ressource: Documentation de Go, Writing Web Applications | https://go.dev/doc/articles/wiki/ | anglais | cours | CC BY
 ressource: Rosetta Code, Hello world/Web server | https://rosettacode.org/wiki/Hello_world/Web_server | anglais | exemples | GNU FDL
 ressource: Wikipédia, Node.js | https://fr.wikipedia.org/wiki/Node.js | français | article | CC BY-SA
-ressource: Documentation de Python, http.server --- serveurs HTTP | https://docs.python.org/fr/3.11/library/http.server.html | français | référence | PSF
+ressource: Documentation de Python, http.server --- serveurs HTTP | https://docs.python.org/fr/3.11/library/http.server.html | anglais | référence | PSF

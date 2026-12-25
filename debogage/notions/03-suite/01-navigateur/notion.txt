@@ -3,7 +3,7 @@ genre: liens
 
 ressource: MDN, Gérer les problèmes courants en JavaScript | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Debugging_JavaScript | français | cours | CC BY-SA
 ressource: MDN, Qu'est-ce que sont les outils de développement ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools | français | cours | CC BY-SA
-ressource: web.dev, Learn Performance | https://web.dev/learn/performance?hl=fr | français | cours | CC BY
+ressource: web.dev, Learn Performance | https://web.dev/learn/performance | anglais | cours | CC BY
 ressource: Wikipédia, Firebug | https://fr.wikipedia.org/wiki/Firebug | français | article | CC BY-SA
 ressource: Wikipedia, Web development tools | https://en.wikipedia.org/wiki/Web_development_tools | anglais | article | CC BY-SA
 ressource: Wikipedia, Debugging | https://en.wikipedia.org/wiki/Debugging | anglais | article | CC BY-SA

@@ -3,7 +3,7 @@ genre: liens
 
 ressource: Documentation de GitHub, Qu’est-ce que GitHub Pages ? | https://docs.github.com/fr/pages/getting-started-with-github-pages/what-is-github-pages | français | cours | CC BY
 ressource: Documentation de GitHub, Démarrage rapide pour les pages GitHub | https://docs.github.com/fr/pages/quickstart | français | cours | CC BY
-ressource: Documentation de GitHub, Création d’un site GitHub Pages | https://docs.github.com/fr/pages/getting-started-with-github-pages/creating-a-github-pages-site | français | cours | CC BY
+ressource: Documentation de GitHub, Création d’un site GitHub Pages | https://docs.github.com/fr/pages/getting-started-with-github-pages/creating-a-github-pages-site | anglais | cours | CC BY
 ressource: Programming Historian, Building a static website with Jekyll and GitHub Pages | https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages | anglais | cours | CC BY
 ressource: MDN, Publishing your website | https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/Upload_files_to_a_web_server | anglais | cours | CC BY-SA
 ressource: tldr, rsync | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/rsync.md | français | exemples | CC BY

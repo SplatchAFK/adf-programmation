@@ -2,7 +2,7 @@
 
 La sélection et le classement des liens ont été faits pour ce projet. Aucun texte, exercice ou image des sites cités n'est recopié : seuls le titre des pages et leur adresse apparaissent.
 
-Dernière mise à jour : 24/12/2026. Licences lues sur ces pages :
+Dernière mise à jour : 25/12/2026. Licences lues sur ces pages :
 
 - https://sourceware.org/gdb/current/onlinedocs/gdb.html/ : GNU FDL, https://sourceware.org/gdb/current/onlinedocs/gdb.html/
 - https://code.visualstudio.com/docs/ : CC BY, https://github.com/microsoft/vscode-docs/blob/main/LICENSE.md

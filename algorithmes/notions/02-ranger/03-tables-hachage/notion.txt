@@ -2,7 +2,7 @@ titre: Retrouver tout de suite avec une table
 genre: liens
 
 ressource: Wikibooks, Hash Tables | https://en.wikibooks.org/wiki/Data_Structures/Hash_Tables | anglais | cours | CC BY-SA
-ressource: JavaScript Algorithms, Hash table | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/hash-table/README.fr-FR.md | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Hash table | https://github.com/trekhleb/javascript-algorithms/blob/master/src/data-structures/hash-table/README.fr-FR.md | français | exemples | MIT
 ressource: Rosetta Code, Associative array/Creation | https://rosettacode.org/wiki/Associative_array/Creation | anglais | exemples | GNU FDL
 ressource: Rosetta Code, Hash from two arrays | https://rosettacode.org/wiki/Hash_from_two_arrays | anglais | exemples | GNU FDL
 ressource: Wikipédia, Table de hachage | https://fr.wikipedia.org/wiki/Table_de_hachage | français | article | CC BY-SA

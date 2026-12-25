@@ -2,7 +2,7 @@ id: serveur-web
 genre: cursus
 nom: Le côté serveur
 description: Ce qui se passe derrière la page.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: base | Répondre
 groupe: garder | Garder des données

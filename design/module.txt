@@ -2,7 +2,7 @@ id: design
 genre: cursus
 nom: Le design d'interface
 description: Des écrans clairs, beaux et faciles à comprendre.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: voir | Bien montrer
 groupe: utiliser | Facile à utiliser

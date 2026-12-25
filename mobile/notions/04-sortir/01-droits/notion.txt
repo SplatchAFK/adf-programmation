@@ -3,7 +3,7 @@ genre: liens
 
 ressource: Android Developers, Autorisations sur Android | https://developer.android.com/guide/topics/permissions/overview?hl=fr | français | cours | CC BY
 ressource: Android Developers, Consignes de sécurité | https://developer.android.com/privacy-and-security/security-tips?hl=fr | français | cours | CC BY
-ressource: web.dev, Learn Privacy | https://web.dev/learn/privacy/?hl=fr | français | cours | CC BY
+ressource: web.dev, Learn Privacy | https://web.dev/learn/privacy/ | anglais | cours | CC BY
 ressource: Wikipedia, Mobile security | https://en.wikipedia.org/wiki/Mobile_security | anglais | article | CC BY-SA
 ressource: OWASP, sécurité mobile, OWASP MASTG | https://mas.owasp.org/MASTG/ | anglais | référence | CC BY-SA
 ressource: OWASP Cheat Sheets, Mobile Application Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Application_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

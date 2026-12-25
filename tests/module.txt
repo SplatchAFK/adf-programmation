@@ -2,7 +2,7 @@ id: tests
 genre: cursus
 nom: Tester son code
 description: Laisser la machine vérifier à ta place, à chaque changement.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: idees | Les idées
 groupe: pratique | En pratique

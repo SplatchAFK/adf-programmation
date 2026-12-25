@@ -3,8 +3,8 @@ genre: liens
 
 ressource: Wikilivres, Intégration dans le processus de développement | https://fr.wikibooks.org/wiki/Introduction_au_test_logiciel/Int%C3%A9gration_dans_le_processus_de_d%C3%A9veloppement | français | cours | CC BY-SA
 ressource: Le langage Rust, L'organisation des tests | https://jimskapt.github.io/rust-book-fr/ch11-03-test-organization.html | français | cours | MIT
-ressource: web.dev, Learn Testing | https://web.dev/learn/testing?hl=fr | français | cours | CC BY
 ressource: Documentation de .NET, Test dans .NET | https://learn.microsoft.com/fr-fr/dotnet/core/testing/ | français | cours | CC BY
+ressource: web.dev, Learn Testing | https://web.dev/learn/testing | anglais | cours | CC BY
 ressource: Wikipédia, Test d'intégration | https://fr.wikipedia.org/wiki/Test_d'int%C3%A9gration | français | article | CC BY-SA
 ressource: Wikipédia, Tests système | https://fr.wikipedia.org/wiki/Tests_syst%C3%A8me | français | article | CC BY-SA
 ressource: Wikipédia, Test de validation | https://fr.wikipedia.org/wiki/Test_de_validation | français | article | CC BY-SA

@@ -3,8 +3,8 @@ genre: liens
 
 ressource: Zeste de Savoir, Piles et files | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/401_quelques-autres-structures-de-donnees-courantes/2025_piles-et-files/ | français | cours | CC BY-SA
 ressource: Exercism, Parenthèses équilibrées | https://exercism.org/fr/tracks/python/exercises/matching-brackets | français | exercice | MIT
-ressource: JavaScript Algorithms, Stack | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/stack/README.fr-FR.md | anglais | exemples | MIT
-ressource: JavaScript Algorithms, Queue | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/queue/README.fr-FR.md | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Stack | https://github.com/trekhleb/javascript-algorithms/blob/master/src/data-structures/stack/README.fr-FR.md | français | exemples | MIT
+ressource: JavaScript Algorithms, Queue | https://github.com/trekhleb/javascript-algorithms/blob/master/src/data-structures/queue/README.fr-FR.md | français | exemples | MIT
 ressource: JavaScript Algorithms, Valid parentheses | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/stack/valid-parentheses | anglais | exemples | MIT
 ressource: Rosetta Code, Stack | https://rosettacode.org/wiki/Stack | anglais | exemples | GNU FDL
 ressource: Rosetta Code, Queue/Definition | https://rosettacode.org/wiki/Queue/Definition | anglais | exemples | GNU FDL

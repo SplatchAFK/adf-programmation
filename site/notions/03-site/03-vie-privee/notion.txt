@@ -1,9 +1,9 @@
 titre: Respecter les visiteurs
 genre: liens
 
-ressource: web.dev, Learn Privacy | https://web.dev/learn/privacy/?hl=fr | français | cours | CC BY
 ressource: web.dev, Utilisez uniquement les données dont vous avez besoin | https://web.dev/learn/privacy/data?hl=fr | français | cours | CC BY
 ressource: MDN, La vie privée sur le Web | https://developer.mozilla.org/fr/docs/Web/Privacy | français | cours | CC BY-SA
+ressource: web.dev, Learn Privacy | https://web.dev/learn/privacy/ | anglais | cours | CC BY
 ressource: Wikipédia, Cookie (informatique) | https://fr.wikipedia.org/wiki/Cookie_(informatique) | français | article | CC BY-SA
 ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
 ressource: Wikipédia, Mentions légales | https://fr.wikipedia.org/wiki/Mentions_l%C3%A9gales | français | article | CC BY-SA

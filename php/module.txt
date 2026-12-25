@@ -2,7 +2,7 @@ id: php
 genre: cursus
 nom: Le langage PHP
 description: Il fait encore tourner une grande partie du web.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: debut | Premiers pas
 groupe: web | Répondre au navigateur

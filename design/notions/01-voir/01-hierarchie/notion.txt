@@ -1,8 +1,8 @@
 titre: Guider le regard
 genre: liens
 
-ressource: web.dev, Learn Responsive Design | https://web.dev/learn/design/?hl=fr | français | cours | CC BY
 ressource: web.dev, Mises en page avec macro | https://web.dev/learn/design/macro-layouts?hl=fr | français | cours | CC BY
+ressource: web.dev, Learn Responsive Design | https://web.dev/learn/design/ | anglais | cours | CC BY
 ressource: Wikipédia, Psychologie de la forme | https://fr.wikipedia.org/wiki/Psychologie_de_la_forme | français | article | CC BY-SA
 ressource: Wikipedia, Visual hierarchy | https://en.wikipedia.org/wiki/Visual_hierarchy | anglais | article | CC BY-SA
 ressource: Wikipedia, Principles of grouping | https://en.wikipedia.org/wiki/Principles_of_grouping | anglais | article | CC BY-SA

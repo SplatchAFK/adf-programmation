@@ -2,9 +2,9 @@ titre: Pour qui
 genre: liens
 
 ressource: web.dev, Qu'est-ce que l'accessibilité numérique et pourquoi est-ce important ? | https://web.dev/learn/accessibility/why?hl=fr | français | cours | CC BY
-ressource: web.dev, Learn Accessibility | https://web.dev/learn/accessibility/?hl=fr | français | cours | CC BY
 ressource: MDN, Qu'est ce que l'accessibilité? | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Accessibility/What_is_accessibility | français | cours | CC BY-SA
 ressource: Orange, accessibilité, Recommandations et outils pour accessibilité web Orange | https://a11y-guidelines.orange.com/fr/web/ | français | cours | CC BY-SA
+ressource: web.dev, Learn Accessibility | https://web.dev/learn/accessibility/ | anglais | cours | CC BY
 ressource: Wikipédia, Accessibilité du web | https://fr.wikipedia.org/wiki/Accessibilit%C3%A9_du_web | français | article | CC BY-SA
 ressource: Wikipédia, Handicap | https://fr.wikipedia.org/wiki/Handicap | français | article | CC BY-SA
 ressource: Wikipedia, Web accessibility | https://en.wikipedia.org/wiki/Web_accessibility | anglais | article | CC BY-SA

@@ -1,10 +1,10 @@
 titre: Penser petit écran
 genre: liens
 
-ressource: web.dev, Learn Responsive Design | https://web.dev/learn/design/?hl=fr | français | cours | CC BY
 ressource: Android Developers, Premiers pas avec les applications adaptatives | https://developer.android.com/develop/ui/compose/layouts/adaptive?hl=fr | français | cours | CC BY
 ressource: MDN, Responsive design | https://developer.mozilla.org/fr/docs/Learn_web_development/Core/CSS_layout/Responsive_Design | français | cours | CC BY-SA
 ressource: Android Developers, Créer des applications accessibles | https://developer.android.com/guide/topics/ui/accessibility?hl=fr | français | cours | CC BY
+ressource: web.dev, Learn Responsive Design | https://web.dev/learn/design/ | anglais | cours | CC BY
 ressource: Documentation de Flutter, Adaptive and responsive design in Flutter | https://docs.flutter.dev/ui/adaptive-responsive | anglais | cours | CC BY
 ressource: Wikipédia, Écran tactile | https://fr.wikipedia.org/wiki/%C3%89cran_tactile | français | article | CC BY-SA
 ressource: Wikipedia, Mobile app development | https://en.wikipedia.org/wiki/Mobile_app_development | anglais | article | CC BY-SA
