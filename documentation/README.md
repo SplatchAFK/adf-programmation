@@ -9,6 +9,9 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 | Clean Code Python | MIT |
 | Commits conventionnels | CC BY |
 | Documentation de GitHub | CC BY |
+| Documentation de Hugo | Apache 2.0 |
+| Documentation de Jekyll | MIT |
+| Documentation de MkDocs | BSD |
 | Gestion sémantique de version | CC BY |
 | Google | CC BY |
 | Guides open source | CC BY |

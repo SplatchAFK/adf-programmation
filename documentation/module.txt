@@ -2,7 +2,7 @@ id: documentation
 genre: cursus
 nom: Écrire une documentation
 description: Expliquer ton travail pour qu'il serve vraiment.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: ecrire | Écrire
 groupe: code | Dans le code

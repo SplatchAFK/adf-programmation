@@ -1,0 +1,11 @@
+titre: Montrer avec un exemple
+genre: liens
+
+ressource: Markdown Guide, Basic Syntax | https://www.markdownguide.org/basic-syntax/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Didacticiel | https://fr.wikipedia.org/wiki/Didacticiel | français | article | CC BY-SA
+ressource: Wikipédia, Hello world | https://fr.wikipedia.org/wiki/Hello_world | français | article | CC BY-SA
+ressource: Wikipédia, Capture d'écran | https://fr.wikipedia.org/wiki/Capture_d'%C3%A9cran | français | article | CC BY-SA
+ressource: Wikipedia, Tutorial | https://en.wikipedia.org/wiki/Tutorial | anglais | article | CC BY-SA
+ressource: Wikipedia, Hello, world | https://en.wikipedia.org/wiki/Hello,_world | anglais | article | CC BY-SA
+ressource: Wikipedia, Minimal reproducible example | https://en.wikipedia.org/wiki/Minimal_reproducible_example | anglais | article | CC BY-SA
+ressource: Google, guides de style, Documentation Best Practices | https://google.github.io/styleguide/docguide/best_practices.html | anglais | référence | CC BY

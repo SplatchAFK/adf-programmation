@@ -347,7 +347,7 @@ int main(int nombre, char **mots)
 		{"le résumé par mois", "the summary by month", {5, 30}, 5, 0, {[NOTER] = 5, [JOUR] = 5, [RESUME] = 2, [EFFACER] = 1}},
 		{"annuler", "undoing", {5, 30}, 6, 0, {[NOTER] = 6, [EFFACER] = 3, [ANNULER] = 6, [CHERCHER] = 2, [RESUME] = 1}},
 		{"des erreurs", "errors", {5, 24}, 6, 55, {[NOTER] = 4, [JOUR] = 2, [CHERCHER] = 2, [EFFACER] = 3, [ANNULER] = 3, [ETIQUETTES] = 1, [RESUME] = 1}},
-		{"un an de bord", "a year on board", {140, 270}, 14, 4, {[NOTER] = 20, [JOUR] = 6, [CHERCHER] = 5, [EFFACER] = 3, [ANNULER] = 3, [ETIQUETTES] = 1, [RESUME] = 1}}};
+		{"un an de bord", "a year on board", {120, 220}, 14, 4, {[NOTER] = 20, [JOUR] = 6, [CHERCHER] = 5, [EFFACER] = 3, [ANNULER] = 3, [ETIQUETTES] = 1, [RESUME] = 1}}};
 	if (!commencer(nombre, mots)) {
 		premier_exemple();
 		ecrire_cas(&RECETTES[3]);

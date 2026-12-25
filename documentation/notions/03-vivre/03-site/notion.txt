@@ -1,0 +1,10 @@
+titre: En faire un site
+genre: liens
+
+ressource: Documentation de GitHub, Qu’est-ce que GitHub Pages ? | https://docs.github.com/fr/pages/getting-started-with-github-pages/what-is-github-pages | français | cours | CC BY
+ressource: Documentation de MkDocs, Getting Started with MkDocs | https://www.mkdocs.org/getting-started/ | anglais | cours | BSD
+ressource: Documentation de Hugo, Quick start | https://gohugo.io/getting-started/quick-start/ | anglais | cours | Apache 2.0
+ressource: Documentation de Jekyll, Jekyll | https://jekyllrb.com/docs/ | anglais | cours | MIT
+ressource: Wikipédia, Générateur de site statique | https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9rateur_de_site_statique | français | article | CC BY-SA
+ressource: Wikipedia, Static site generator | https://en.wikipedia.org/wiki/Static_site_generator | anglais | article | CC BY-SA
+ressource: Wikipedia, Read the Docs | https://en.wikipedia.org/wiki/Read_the_Docs | anglais | article | CC BY-SA

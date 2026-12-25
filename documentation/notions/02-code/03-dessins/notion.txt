@@ -1,0 +1,12 @@
+titre: Un dessin qui explique
+genre: liens
+
+ressource: Documentation de GitHub, Création de diagrammes | https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams | français | cours | CC BY
+ressource: Wikipédia, Diagramme de séquence | https://fr.wikipedia.org/wiki/Diagramme_de_s%C3%A9quence | français | article | CC BY-SA
+ressource: Wikipédia, Organigramme de programmation | https://fr.wikipedia.org/wiki/Organigramme_de_programmation | français | article | CC BY-SA
+ressource: Wikipédia, UML (informatique) | https://fr.wikipedia.org/wiki/UML_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Diagram | https://en.wikipedia.org/wiki/Diagram | anglais | article | CC BY-SA
+ressource: Wikipedia, Flowchart | https://en.wikipedia.org/wiki/Flowchart | anglais | article | CC BY-SA
+ressource: Wikipedia, Unified Modeling Language | https://en.wikipedia.org/wiki/Unified_Modeling_Language | anglais | article | CC BY-SA
+ressource: Wikipedia, Graphviz | https://en.wikipedia.org/wiki/Graphviz | anglais | article | CC BY-SA
+ressource: Wikipedia, PlantUML | https://en.wikipedia.org/wiki/PlantUML | anglais | article | CC BY-SA
