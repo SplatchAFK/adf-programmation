@@ -1,0 +1,15 @@
+langages: tous
+variante: marque # @ + %
+variante: premier 1 10 100 500
+variante: maximum 3 4 5 7
+variante: barre | - > :
+notion: python/texte
+notion: python/listes
+notion: python/dictionnaires
+notion: python/fonctions
+notion: python/erreurs
+notion: structures/piles-files
+ailleurs: Python, le tutoriel officiel | https://docs.python.org/fr/3/tutorial/ | français
+ailleurs: Python, le guide du tri | https://docs.python.org/fr/3/howto/sorting.html | français
+ailleurs: Python, le module datetime | https://docs.python.org/fr/3/library/datetime.html | français
+ailleurs: Python, le module json | https://docs.python.org/fr/3/library/json.html | français

@@ -1,0 +1,6 @@
+id: projet-carnet
+genre: projet
+nom: Le carnet de bord
+description: Un petit carnet en ligne de commande, en Python, qui retrouve tout en une recherche.
+version: 0.1.0
+base: 0.1.0
