@@ -2,7 +2,7 @@ id: structures
 genre: cursus
 nom: Les structures de données
 description: Choisir la bonne boîte pour ranger ses informations.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: base | Les boîtes simples
 groupe: retrouver | Retrouver vite

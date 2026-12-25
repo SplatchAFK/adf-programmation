@@ -7,5 +7,4 @@ ressource: Exercism, Jeux de cartes | https://exercism.org/fr/tracks/python/exer
 ressource: JavaScript Algorithms, Linked list | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/linked-list | anglais | exemples | MIT
 ressource: Rosetta Code, Arrays | https://rosettacode.org/wiki/Arrays | anglais | exemples | GNU FDL
 ressource: Wikipédia, Tableau (structure de données) | https://fr.wikipedia.org/wiki/Tableau_(structure_de_donn%C3%A9es) | français | article | CC BY-SA
-ressource: Wikipédia, Tableau croisé dynamique | https://fr.wikipedia.org/wiki/Tableau_crois%C3%A9_dynamique | français | article | CC BY-SA
 ressource: Wikipedia, Dynamic array | https://en.wikipedia.org/wiki/Dynamic_array | anglais | article | CC BY-SA
