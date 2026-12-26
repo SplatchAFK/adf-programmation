@@ -6,6 +6,7 @@ Une famille de modules de l'Atlas des fous : les langages, le web et les outils 
 |---|---|
 | `algorithmes` | Les algorithmes |
 | `mobile` | Applications mobiles |
+| `projet-carnet` | Le carnet de bord |
 | `debogage` | Chasser les bugs |
 | `compilateurs` | Comment naît un langage |
 | `site` | Créer un site |
@@ -14,6 +15,7 @@ Une famille de modules de l'Atlas des fous : les langages, le web et les outils 
 | `design` | Le design d'interface |
 | `expressions` | Les expressions régulières |
 | `git` | Git |
+| `idees-informatique` | Les grandes idées de l'informatique |
 | `composants` | Interfaces par composants |
 | `automatisation` | Intégration continue |
 | `vim` | L'éditeur Vim |
@@ -31,6 +33,7 @@ Une famille de modules de l'Atlas des fous : les langages, le web et les outils 
 | `mise-en-ligne` | Mettre un site en ligne |
 | `fonctionnel` | La programmation fonctionnelle |
 | `objets` | La programmation objet |
+| `python-avance` | Python avancé |
 | `projet-radio` | La radio brouillée |
 | `projet-git` | Refais Git |
 | `projet-serveur` | Refais un serveur web |
