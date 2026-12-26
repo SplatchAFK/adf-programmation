@@ -6,6 +6,6 @@ ressource: Systèmes informatiques, UCLouvain, Sémaphores POSIX | https://sites
 ressource: Wikipédia, Sémaphore (informatique) | https://fr.wikipedia.org/wiki/S%C3%A9maphore_(informatique) | français | article | CC BY-SA
 ressource: Wikipedia, Monitor (synchronization) | https://en.wikipedia.org/wiki/Monitor_(synchronization) | anglais | article | CC BY-SA
 ressource: Wikipedia, Semaphore (programming) | https://en.wikipedia.org/wiki/Semaphore_(programming) | anglais | article | CC BY-SA
-ressource: Wikipedia, Producer–consumer problem | https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Producer-consumer problem | https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem | anglais | article | CC BY-SA
 ressource: Wikipedia, Spurious wakeup | https://en.wikipedia.org/wiki/Spurious_wakeup | anglais | article | CC BY-SA
 ressource: cppreference, Cnd_wait | https://en.cppreference.com/c/thread/cnd_wait | anglais | référence | CC BY-SA

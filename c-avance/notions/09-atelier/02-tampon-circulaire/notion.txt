@@ -6,6 +6,6 @@ ressource: Exercism, Tampon circulaire | https://exercism.org/fr/tracks/c/exerci
 ressource: Rosetta Code, Queue/Definition | https://rosettacode.org/wiki/Queue/Definition | anglais | exemples | GNU FDL
 ressource: Wikipédia, Buffer circulaire | https://fr.wikipedia.org/wiki/Buffer_circulaire | français | article | CC BY-SA
 ressource: Wikipedia, Circular buffer | https://en.wikipedia.org/wiki/Circular_buffer | anglais | article | CC BY-SA
-ressource: Wikipedia, Producer–consumer problem | https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Producer-consumer problem | https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem | anglais | article | CC BY-SA
 ressource: Wikipedia, FIFO (computing and electronics) | https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics) | anglais | article | CC BY-SA
 ressource: Noyau Linux, Circular Buffers | https://docs.kernel.org/core-api/circular-buffers.html | anglais | référence | GPL
