@@ -5,7 +5,7 @@ ressource: Wikibooks, Tradeoffs | https://en.wikibooks.org/wiki/Data_Structures/
 ressource: Rosetta Code, Anonymous recursion | https://rosettacode.org/wiki/Anonymous_recursion | anglais | exemples | GNU FDL
 ressource: Wikipédia, Compromis temps-mémoire | https://fr.wikipedia.org/wiki/Compromis_temps-m%C3%A9moire | français | article | CC BY-SA
 ressource: Wikipédia, Mémoïsation | https://fr.wikipedia.org/wiki/M%C3%A9mo%C3%AFsation | français | article | CC BY-SA
-ressource: Wikipedia, Space–time tradeoff | https://en.wikipedia.org/wiki/Space%E2%80%93time_tradeoff | anglais | article | CC BY-SA
+ressource: Wikipedia, Space-time tradeoff | https://en.wikipedia.org/wiki/Space%E2%80%93time_tradeoff | anglais | article | CC BY-SA
 ressource: Wikipedia, Memoization | https://en.wikipedia.org/wiki/Memoization | anglais | article | CC BY-SA
 ressource: Wikipedia, Lookup table | https://en.wikipedia.org/wiki/Lookup_table | anglais | article | CC BY-SA
 ressource: Wikipedia, Precomputation | https://en.wikipedia.org/wiki/Precomputation | anglais | article | CC BY-SA

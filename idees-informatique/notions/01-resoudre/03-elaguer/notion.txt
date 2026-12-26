@@ -8,4 +8,4 @@ ressource: Wikipédia, Séparation et évaluation | https://fr.wikipedia.org/wik
 ressource: Wikipédia, Élagage alpha-bêta | https://fr.wikipedia.org/wiki/%C3%89lagage_alpha-b%C3%AAta | français | article | CC BY-SA
 ressource: Wikipédia, Algorithme minimax | https://fr.wikipedia.org/wiki/Algorithme_minimax | français | article | CC BY-SA
 ressource: Wikipedia, Branch and bound | https://en.wikipedia.org/wiki/Branch_and_bound | anglais | article | CC BY-SA
-ressource: Wikipedia, Alpha–beta pruning | https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning | anglais | article | CC BY-SA
+ressource: Wikipedia, Alpha-beta pruning | https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning | anglais | article | CC BY-SA

@@ -6,6 +6,6 @@ ressource: Exercism, Compte bancaire | https://exercism.org/fr/tracks/python/exe
 ressource: Rosetta Code, Synchronous concurrency | https://rosettacode.org/wiki/Synchronous_concurrency | anglais | exemples | GNU FDL
 ressource: Wikipédia, Exclusion mutuelle | https://fr.wikipedia.org/wiki/Exclusion_mutuelle | français | article | CC BY-SA
 ressource: Wikipedia, Race condition | https://en.wikipedia.org/wiki/Race_condition | anglais | article | CC BY-SA
-ressource: Wikipedia, Producer–consumer problem | https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Producer-consumer problem | https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem | anglais | article | CC BY-SA
 ressource: Documentation de Python, Verrous | https://docs.python.org/fr/3.11/library/threading.html#lock-objects | français | référence | PSF
 ressource: Documentation de Python, queue - File synchronisée | https://docs.python.org/fr/3.11/library/queue.html | français | référence | PSF

@@ -2,7 +2,7 @@ id: python-avance
 genre: cursus
 nom: Python avancé
 description: Décorateurs, générateurs, asyncio, vitesse : ce qui sépare un script d'un vrai programme.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: fonctions | Des fonctions qui fabriquent des fonctions
 groupe: flux | Traiter sans tout charger
