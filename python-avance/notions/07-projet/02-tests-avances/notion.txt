@@ -1,0 +1,10 @@
+titre: Des tests avec des fixtures et des faux objets
+genre: liens
+
+ressource: Documentation de pytest, How to use fixtures | https://docs.pytest.org/en/stable/how-to/fixtures.html | anglais | cours | MIT
+ressource: Documentation de pytest, How to monkeypatch/mock modules and environments | https://docs.pytest.org/en/stable/how-to/monkeypatch.html | anglais | cours | MIT
+ressource: Documentation de pytest, How to use temporary directories and files in tests | https://docs.pytest.org/en/stable/how-to/tmp_path.html | anglais | cours | MIT
+ressource: Wikipédia, Mock (programmation orientée objet) | https://fr.wikipedia.org/wiki/Mock_(programmation_orient%C3%A9e_objet) | français | article | CC BY-SA
+ressource: Wikipedia, Mock object | https://en.wikipedia.org/wiki/Mock_object | anglais | article | CC BY-SA
+ressource: Wikipedia, Test fixture | https://en.wikipedia.org/wiki/Test_fixture | anglais | article | CC BY-SA
+ressource: Documentation de Python, unittest.mock - Bibliothèque d'objets simulacres | https://docs.python.org/fr/3.11/library/unittest.mock.html | français | référence | PSF

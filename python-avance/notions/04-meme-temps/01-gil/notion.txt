@@ -1,0 +1,10 @@
+titre: Le GIL : un seul à la fois
+genre: liens
+
+ressource: Scientific Python Lectures, Interfacing with C | https://lectures.scientific-python.org/advanced/interfacing_with_c/interfacing_with_c.html | anglais | cours | CC BY
+ressource: Wikipedia, Global interpreter lock | https://en.wikipedia.org/wiki/Global_interpreter_lock | anglais | article | CC BY-SA
+ressource: Wikipedia, Thread (computing) | https://en.wikipedia.org/wiki/Thread_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, CPU-bound | https://en.wikipedia.org/wiki/CPU-bound | anglais | article | CC BY-SA
+ressource: Wikipedia, I/O bound | https://en.wikipedia.org/wiki/I/O_bound | anglais | article | CC BY-SA
+ressource: Documentation de Python, Sujet précédent | https://docs.python.org/fr/3.11/glossary.html#term-global-interpreter-lock | français | référence | PSF
+ressource: Documentation de Python, threading - Parallélisme basé sur les fils d’exécution (threads) | https://docs.python.org/fr/3.11/library/threading.html | français | référence | PSF

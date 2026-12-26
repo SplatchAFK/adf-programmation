@@ -1,0 +1,12 @@
+titre: Lire et écrire du JSON et du CSV
+genre: liens
+
+ressource: Wikibooks, Files | https://en.wikibooks.org/wiki/Python_Programming/Files | anglais | cours | CC BY-SA
+ressource: Learn Python, Sérialisation | https://www.learnpython.org/fr/Serialization | français | exercice | Apache 2.0
+ressource: Exercism, Grand livre | https://exercism.org/fr/tracks/python/exercises/ledger | français | exercice | MIT
+ressource: Rosetta Code, JSON | https://rosettacode.org/wiki/JSON | anglais | exemples | GNU FDL
+ressource: Rosetta Code, CSV data manipulation | https://rosettacode.org/wiki/CSV_data_manipulation | anglais | exemples | GNU FDL
+ressource: Wikipédia, JavaScript Object Notation | https://fr.wikipedia.org/wiki/JavaScript_Object_Notation | français | article | CC BY-SA
+ressource: Wikipédia, Comma-separated values | https://fr.wikipedia.org/wiki/Comma-separated_values | français | article | CC BY-SA
+ressource: Documentation de Python, json - Encodage et décodage JSON | https://docs.python.org/fr/3.11/library/json.html | français | référence | PSF
+ressource: Documentation de Python, csv - Lecture et écriture de fichiers CSV | https://docs.python.org/fr/3.11/library/csv.html | français | référence | PSF

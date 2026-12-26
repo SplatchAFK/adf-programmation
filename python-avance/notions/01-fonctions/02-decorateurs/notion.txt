@@ -1,0 +1,11 @@
+titre: Les décorateurs
+genre: liens
+
+ressource: Wikibooks, Decorators | https://en.wikibooks.org/wiki/Python_Programming/Decorators | anglais | cours | CC BY-SA
+ressource: Scientific Python Lectures, Decorators# | https://lectures.scientific-python.org/advanced/advanced_python/index.html#decorators | anglais | cours | CC BY
+ressource: Learn Python, Décorateurs | https://www.learnpython.org/fr/Decorators | français | exercice | Apache 2.0
+ressource: Rosetta Code, Function composition | https://rosettacode.org/wiki/Function_composition | anglais | exemples | GNU FDL
+ressource: Learn X in Y minutes, Python | https://learnxinyminutes.com/python/ | anglais | exemples | CC BY-SA
+ressource: Wikipedia, Decorator pattern | https://en.wikipedia.org/wiki/Decorator_pattern | anglais | article | CC BY-SA
+ressource: Documentation de Python, functools - Fonctions d'ordre supérieur et opérations sur des objets appelables | https://docs.python.org/fr/3.11/library/functools.html | français | référence | PSF
+ressource: Documentation de Python, Définition de fonctions | https://docs.python.org/fr/3.11/reference/compound_stmts.html#function-definitions | français | référence | PSF

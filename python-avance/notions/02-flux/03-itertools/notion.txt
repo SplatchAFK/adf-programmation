@@ -1,0 +1,11 @@
+titre: Combiner des flux avec itertools
+genre: liens
+
+ressource: Documentation de Python, Le module itertools | https://docs.python.org/fr/3.11/howto/functional.html#the-itertools-module | français | cours | PSF
+ressource: Wikibooks, Loops | https://en.wikibooks.org/wiki/Python_Programming/Loops | anglais | cours | CC BY-SA
+ressource: Exercism, Poker | https://exercism.org/fr/tracks/python/exercises/poker | français | exercice | MIT
+ressource: Exercism, Yacht | https://exercism.org/fr/tracks/python/exercises/yacht | français | exercice | MIT
+ressource: Rosetta Code, Combinations | https://rosettacode.org/wiki/Combinations | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Permutations | https://rosettacode.org/wiki/Permutations | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Cartesian product of two or more lists | https://rosettacode.org/wiki/Cartesian_product_of_two_or_more_lists | anglais | exemples | GNU FDL
+ressource: Documentation de Python, itertools - Fonctions créant des itérateurs pour boucler efficacement | https://docs.python.org/fr/3.11/library/itertools.html | français | référence | PSF

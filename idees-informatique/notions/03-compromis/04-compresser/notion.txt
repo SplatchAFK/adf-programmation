@@ -1,0 +1,12 @@
+titre: Dire la même chose en plus court
+genre: liens
+
+ressource: Wikibooks, Data Compression | https://en.wikibooks.org/wiki/Data_Compression | anglais | cours | CC BY-SA
+ressource: Exercism, Codage par plages | https://exercism.org/fr/tracks/python/exercises/run-length-encoding | français | exercice | MIT
+ressource: Rosetta Code, Huffman coding | https://rosettacode.org/wiki/Huffman_coding | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Run-length encoding | https://rosettacode.org/wiki/Run-length_encoding | anglais | exemples | GNU FDL
+ressource: Wikipédia, Compression de données | https://fr.wikipedia.org/wiki/Compression_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Codage de Huffman | https://fr.wikipedia.org/wiki/Codage_de_Huffman | français | article | CC BY-SA
+ressource: Wikipédia, Entropie de Shannon | https://fr.wikipedia.org/wiki/Entropie_de_Shannon | français | article | CC BY-SA
+ressource: Wikipedia, Data compression | https://en.wikipedia.org/wiki/Data_compression | anglais | article | CC BY-SA
+ressource: Wikipedia, Lossy compression | https://en.wikipedia.org/wiki/Lossy_compression | anglais | article | CC BY-SA

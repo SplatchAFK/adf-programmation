@@ -1,0 +1,10 @@
+titre: Publier son paquet
+genre: liens
+
+ressource: Make a README | https://www.makeareadme.com/ | anglais | cours | MIT
+ressource: Wikipedia, Python Package Index | https://en.wikipedia.org/wiki/Python_Package_Index | anglais | article | CC BY-SA
+ressource: Wikipedia, Package manager | https://en.wikipedia.org/wiki/Package_manager | anglais | article | CC BY-SA
+ressource: Wikipedia, Dependency hell | https://en.wikipedia.org/wiki/Dependency_hell | anglais | article | CC BY-SA
+ressource: Documentation de Python, Distribuer des modules Python | https://docs.python.org/fr/3.11/distributing/index.html | français | référence | PSF
+ressource: Documentation de Python, zipapp - Gestion des archives zip exécutables Python | https://docs.python.org/fr/3.11/library/zipapp.html | français | référence | PSF
+ressource: Gestion sémantique de version | https://semver.org/lang/fr/ | français | référence | CC BY

@@ -1,0 +1,10 @@
+titre: Les classes de données
+genre: liens
+
+ressource: Documentation de mypy, Additional features | https://mypy.readthedocs.io/en/stable/additional_features.html | anglais | cours | MIT
+ressource: Exercism, Construction d'un arbre | https://exercism.org/fr/tracks/python/exercises/tree-building | français | exercice | MIT
+ressource: Rosetta Code, Compound data type | https://rosettacode.org/wiki/Compound_data_type | anglais | exemples | GNU FDL
+ressource: Wikipedia, Record (computer science) | https://en.wikipedia.org/wiki/Record_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Value object | https://en.wikipedia.org/wiki/Value_object | anglais | article | CC BY-SA
+ressource: Documentation de Python, dataclasses --- Data Classes | https://docs.python.org/fr/3.11/library/dataclasses.html | français | référence | PSF
+ressource: Documentation de Python, enum - Énumérations | https://docs.python.org/fr/3.11/library/enum.html | français | référence | PSF

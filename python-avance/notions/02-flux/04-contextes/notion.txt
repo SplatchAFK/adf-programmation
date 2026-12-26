@@ -1,0 +1,11 @@
+titre: with, et ce qui se passe derrière
+genre: liens
+
+ressource: Wikibooks, Context Managers | https://en.wikibooks.org/wiki/Python_Programming/Context_Managers | anglais | cours | CC BY-SA
+ressource: Scientific Python Lectures, Context managers | https://lectures.scientific-python.org/advanced/advanced_python/index.html#context-managers | anglais | cours | CC BY
+ressource: Exercism, PaaS I/O | https://exercism.org/fr/tracks/python/exercises/paasio | français | exercice | MIT
+ressource: Wikipedia, Resource acquisition is initialization | https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization | anglais | article | CC BY-SA
+ressource: Wikipedia, Dispose pattern | https://en.wikipedia.org/wiki/Dispose_pattern | anglais | article | CC BY-SA
+ressource: Documentation de Python, contextlib - Utilitaires pour les contextes s'appuyant sur l'instruction with | https://docs.python.org/fr/3.11/library/contextlib.html | français | référence | PSF
+ressource: Documentation de Python, Gestionnaire de contexte With | https://docs.python.org/fr/3.11/reference/datamodel.html#with-statement-context-managers | français | référence | PSF
+ressource: Documentation de Python, L'instruction with | https://docs.python.org/fr/3.11/reference/compound_stmts.html#the-with-statement | français | référence | PSF

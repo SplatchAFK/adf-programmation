@@ -1,0 +1,10 @@
+titre: Tester une règle, pas un exemple
+genre: liens
+
+ressource: Documentation de pytest, How to parametrize fixtures and test functions | https://docs.pytest.org/en/stable/how-to/parametrize.html | anglais | cours | MIT
+ressource: Wikipedia, Property testing | https://en.wikipedia.org/wiki/Property_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, QuickCheck | https://en.wikipedia.org/wiki/QuickCheck | anglais | article | CC BY-SA
+ressource: Wikipedia, Fuzzing | https://en.wikipedia.org/wiki/Fuzzing | anglais | article | CC BY-SA
+ressource: Wikipedia, Software testing | https://en.wikipedia.org/wiki/Software_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Mutation testing | https://en.wikipedia.org/wiki/Mutation_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Test oracle | https://en.wikipedia.org/wiki/Test_oracle | anglais | article | CC BY-SA

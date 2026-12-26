@@ -1,0 +1,10 @@
+titre: Calculer par blocs avec NumPy
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Module NumPy | https://python.sdv.u-pariscite.fr/20_module_numpy/ | français | cours | CC BY-SA
+ressource: Scientific Python Lectures, NumPy: creating and manipulating numerical data | https://lectures.scientific-python.org/intro/numpy/index.html | anglais | cours | CC BY
+ressource: Scientific Python Lectures, Advanced NumPy | https://lectures.scientific-python.org/advanced/advanced_numpy/index.html | anglais | cours | CC BY
+ressource: Wikipédia, NumPy | https://fr.wikipedia.org/wiki/NumPy | français | article | CC BY-SA
+ressource: Wikipedia, NumPy | https://en.wikipedia.org/wiki/NumPy | anglais | article | CC BY-SA
+ressource: Wikipedia, Array programming | https://en.wikipedia.org/wiki/Array_programming | anglais | article | CC BY-SA
+ressource: Wikipedia, Vectorization (mathematics) | https://en.wikipedia.org/wiki/Vectorization_(mathematics) | anglais | article | CC BY-SA

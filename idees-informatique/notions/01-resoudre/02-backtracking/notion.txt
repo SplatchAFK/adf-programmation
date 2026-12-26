@@ -1,0 +1,13 @@
+titre: Revenir en arrière, le backtracking
+genre: liens
+
+ressource: Wikibooks, Backtracking | https://en.wikibooks.org/wiki/Algorithms/Backtracking | anglais | cours | CC BY-SA
+ressource: Rosetta Code, N-queens problem | https://rosettacode.org/wiki/N-queens_problem | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Sudoku | https://rosettacode.org/wiki/Sudoku | anglais | exemples | GNU FDL
+ressource: The Algorithms, N_queens.py | https://github.com/TheAlgorithms/Python/blob/master/backtracking/n_queens.py | anglais | exemples | MIT
+ressource: The Algorithms, Sudoku.py | https://github.com/TheAlgorithms/Python/blob/master/backtracking/sudoku.py | anglais | exemples | MIT
+ressource: JavaScript Algorithms, N queens | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/uncategorized/n-queens | anglais | exemples | MIT
+ressource: Wikipédia, Retour sur trace | https://fr.wikipedia.org/wiki/Retour_sur_trace | français | article | CC BY-SA
+ressource: Wikipédia, Problème des huit dames | https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_huit_dames | français | article | CC BY-SA
+ressource: Wikipedia, Backtracking | https://en.wikipedia.org/wiki/Backtracking | anglais | article | CC BY-SA
+ressource: Wikipedia, Eight queens puzzle | https://en.wikipedia.org/wiki/Eight_queens_puzzle | anglais | article | CC BY-SA

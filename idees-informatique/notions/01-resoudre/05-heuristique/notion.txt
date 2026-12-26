@@ -1,0 +1,11 @@
+titre: Se contenter d'assez bon, l'heuristique
+genre: liens
+
+ressource: Wikibooks, Hill Climbing | https://en.wikibooks.org/wiki/Algorithms/Hill_Climbing | anglais | cours | CC BY-SA
+ressource: Rosetta Code, A* search algorithm | https://rosettacode.org/wiki/A*_search_algorithm | anglais | exemples | GNU FDL
+ressource: Wikipédia, Heuristique (mathématiques) | https://fr.wikipedia.org/wiki/Heuristique_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme A* | https://fr.wikipedia.org/wiki/Algorithme_A* | français | article | CC BY-SA
+ressource: Wikipédia, Métaheuristique | https://fr.wikipedia.org/wiki/M%C3%A9taheuristique | français | article | CC BY-SA
+ressource: Wikipedia, Heuristic (computer science) | https://en.wikipedia.org/wiki/Heuristic_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, A* search algorithm | https://en.wikipedia.org/wiki/A*_search_algorithm | anglais | article | CC BY-SA
+ressource: Wikipedia, Local search (optimization) | https://en.wikipedia.org/wiki/Local_search_(optimization) | anglais | article | CC BY-SA

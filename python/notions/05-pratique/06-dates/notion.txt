@@ -1,0 +1,11 @@
+titre: Calculer avec des dates
+genre: liens
+
+ressource: Wikibooks, Library Modules | https://en.wikibooks.org/wiki/Python_Programming/Library_Modules | anglais | cours | CC BY-SA
+ressource: Exercism, Gigaseconde | https://exercism.org/fr/tracks/python/exercises/gigasecond | français | exercice | MIT
+ressource: Exercism, Rencontre | https://exercism.org/fr/tracks/python/exercises/meetup | français | exercice | MIT
+ressource: Rosetta Code, Date format | https://rosettacode.org/wiki/Date_format | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Date manipulation | https://rosettacode.org/wiki/Date_manipulation | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Day of the week | https://rosettacode.org/wiki/Day_of_the_week | anglais | exemples | GNU FDL
+ressource: Wikipédia, ISO 8601 | https://fr.wikipedia.org/wiki/ISO_8601 | français | article | CC BY-SA
+ressource: Documentation de Python, datetime - Types de base pour la date et l'heure | https://docs.python.org/fr/3.11/library/datetime.html | français | référence | PSF

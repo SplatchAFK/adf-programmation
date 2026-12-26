@@ -1,0 +1,10 @@
+titre: Prendre un morceau, à l'endroit ou à l'envers
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Listes | https://python.sdv.u-pariscite.fr/04_listes/ | français | cours | CC BY-SA
+ressource: A Byte of Python, Data Structures | https://python.swaroopch.com/data_structures.html | anglais | cours | CC BY-SA
+ressource: Exercism, Séries | https://exercism.org/fr/tracks/python/exercises/series | français | exercice | MIT
+ressource: Exercism, Matrice | https://exercism.org/fr/tracks/python/exercises/matrix | français | exercice | MIT
+ressource: Rosetta Code, Array concatenation | https://rosettacode.org/wiki/Array_concatenation | anglais | exemples | GNU FDL
+ressource: Wikipedia, Array slicing | https://en.wikipedia.org/wiki/Array_slicing | anglais | article | CC BY-SA
+ressource: Documentation de Python, Listes | https://docs.python.org/fr/3.11/tutorial/introduction.html#lists | français | référence | PSF

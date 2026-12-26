@@ -7,12 +7,20 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 | Site | Licence |
 |---|---|
 | A Byte of Python | CC BY-SA |
+| Clean Code Python | MIT |
 | Cours de Python | CC BY-SA |
 | Documentation de Python | PSF |
+| Documentation de mypy | MIT |
+| Documentation de pytest | MIT |
 | Exercism | MIT |
+| Google | CC BY |
 | Learn Python | Apache 2.0 |
 | Learn X in Y minutes | CC BY-SA |
+| MDN | CC BY-SA |
 | Rosetta Code | GNU FDL |
+| Scientific Python Lectures | CC BY |
 | Software Carpentry | CC BY |
+| Wikibooks | CC BY-SA |
 | Wikilivres | CC BY-SA |
+| Wikipedia | CC BY-SA |
 | Wikipédia | CC BY-SA |

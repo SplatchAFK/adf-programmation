@@ -1,0 +1,10 @@
+titre: Un environnement par projet
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Modules | https://python.sdv.u-pariscite.fr/09_modules/ | français | cours | CC BY-SA
+ressource: Wikipédia, Pip (gestionnaire de paquets) | https://fr.wikipedia.org/wiki/Pip_(gestionnaire_de_paquets) | français | article | CC BY-SA
+ressource: Wikipedia, Pip (package manager) | https://en.wikipedia.org/wiki/Pip_(package_manager) | anglais | article | CC BY-SA
+ressource: Wikipedia, Virtual environment software | https://en.wikipedia.org/wiki/Virtual_environment_software | anglais | article | CC BY-SA
+ressource: Documentation de Python, Environnements virtuels et paquets | https://docs.python.org/fr/3.11/tutorial/venv.html | français | référence | PSF
+ressource: Documentation de Python, venv - Création d'environnements virtuels | https://docs.python.org/fr/3.11/library/venv.html | français | référence | PSF
+ressource: Documentation de Python, Installation de modules Python | https://docs.python.org/fr/3.11/installing/index.html | français | référence | PSF

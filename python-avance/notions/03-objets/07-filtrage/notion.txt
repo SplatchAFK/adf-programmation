@@ -1,0 +1,10 @@
+titre: match : trier selon la forme
+genre: liens
+
+ressource: Documentation de Python, L'instruction match | https://docs.python.org/fr/3.11/tutorial/controlflow.html#match-statements | français | cours | PSF
+ressource: Wikibooks, Conditional Statements | https://en.wikibooks.org/wiki/Python_Programming/Conditional_Statements | anglais | cours | CC BY-SA
+ressource: Exercism, Bavard | https://exercism.org/fr/tracks/python/exercises/wordy | français | exercice | MIT
+ressource: Exercism, Analyse de SGF | https://exercism.org/fr/tracks/python/exercises/sgf-parsing | français | exercice | MIT
+ressource: Rosetta Code, Algebraic data types | https://rosettacode.org/wiki/Algebraic_data_types | anglais | exemples | GNU FDL
+ressource: Wikipédia, Filtrage par motif | https://fr.wikipedia.org/wiki/Filtrage_par_motif | français | article | CC BY-SA
+ressource: Wikipedia, Pattern matching | https://en.wikipedia.org/wiki/Pattern_matching | anglais | article | CC BY-SA

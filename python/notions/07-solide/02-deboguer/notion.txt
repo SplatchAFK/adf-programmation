@@ -1,0 +1,10 @@
+titre: Arrêter le programme et regarder dedans
+genre: liens
+
+ressource: Documentation de Python, Tutoriel sur la journalisation | https://docs.python.org/fr/3.11/howto/logging.html | français | cours | PSF
+ressource: Scientific Python Lectures, Debugging code | https://lectures.scientific-python.org/advanced/debugging/index.html | anglais | cours | CC BY
+ressource: Rosetta Code, Assertions | https://rosettacode.org/wiki/Assertions | anglais | exemples | GNU FDL
+ressource: Wikipédia, Débogueur | https://fr.wikipedia.org/wiki/D%C3%A9bogueur | français | article | CC BY-SA
+ressource: Wikipedia, Debugger | https://en.wikipedia.org/wiki/Debugger | anglais | article | CC BY-SA
+ressource: Documentation de Python, pdb - Le débogueur Python | https://docs.python.org/fr/3.11/library/pdb.html | français | référence | PSF
+ressource: Documentation de Python, logging - Fonctionnalités de journalisation pour Python | https://docs.python.org/fr/3.11/library/logging.html | français | référence | PSF

@@ -1,0 +1,11 @@
+titre: Qui libère la mémoire
+genre: liens
+
+ressource: Scientific Python Lectures, Advanced NumPy | https://lectures.scientific-python.org/advanced/advanced_numpy/index.html | anglais | cours | CC BY
+ressource: Wikipedia, Reference counting | https://en.wikipedia.org/wiki/Reference_counting | anglais | article | CC BY-SA
+ressource: Wikipedia, Garbage collection (computer science) | https://en.wikipedia.org/wiki/Garbage_collection_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Weak reference | https://en.wikipedia.org/wiki/Weak_reference | anglais | article | CC BY-SA
+ressource: Documentation de Python, gc - Interface du ramasse-miettes | https://docs.python.org/fr/3.11/library/gc.html | français | référence | PSF
+ressource: Documentation de Python, tracemalloc --- Trace memory allocations | https://docs.python.org/fr/3.11/library/tracemalloc.html | français | référence | PSF
+ressource: Documentation de Python, weakref --- Weak references | https://docs.python.org/fr/3.11/library/weakref.html | français | référence | PSF
+ressource: Documentation de Python, Sujet précédent | https://docs.python.org/fr/3.11/library/sys.html#sys.getrefcount | français | référence | PSF

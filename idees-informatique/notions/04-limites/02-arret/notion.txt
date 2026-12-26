@@ -1,0 +1,11 @@
+titre: Le problème de l'arrêt
+genre: liens
+
+ressource: Wikibooks, Halting problem | https://en.wikibooks.org/wiki/A-level_Computing/AQA/Paper_1/Theory_of_computation/Halting_problem | anglais | cours | CC BY-SA
+ressource: Wikipédia, Problème de l'arrêt | https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_l'arr%C3%AAt | français | article | CC BY-SA
+ressource: Wikipédia, Décidabilité | https://fr.wikipedia.org/wiki/D%C3%A9cidabilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Théorème de Rice | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Rice | français | article | CC BY-SA
+ressource: Wikipedia, Halting problem | https://en.wikipedia.org/wiki/Halting_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Undecidable problem | https://en.wikipedia.org/wiki/Undecidable_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Rice's theorem | https://en.wikipedia.org/wiki/Rice's_theorem | anglais | article | CC BY-SA
+ressource: Wikipedia, Busy beaver | https://en.wikipedia.org/wiki/Busy_beaver | anglais | article | CC BY-SA

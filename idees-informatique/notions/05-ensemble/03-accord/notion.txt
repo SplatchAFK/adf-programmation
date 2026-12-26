@@ -1,0 +1,11 @@
+titre: Se mettre d'accord à distance
+genre: liens
+
+ressource: System Design Primer | https://github.com/donnemartin/system-design-primer | anglais | cours | CC BY
+ressource: Wikipédia, Théorème CAP | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_CAP | français | article | CC BY-SA
+ressource: Wikipédia, Problème des généraux byzantins | https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_g%C3%A9n%C3%A9raux_byzantins | français | article | CC BY-SA
+ressource: Wikipedia, Two Generals' Problem | https://en.wikipedia.org/wiki/Two_Generals'_Problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Consensus (computer science) | https://en.wikipedia.org/wiki/Consensus_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Byzantine fault | https://en.wikipedia.org/wiki/Byzantine_fault | anglais | article | CC BY-SA
+ressource: Wikipedia, CAP theorem | https://en.wikipedia.org/wiki/CAP_theorem | anglais | article | CC BY-SA
+ressource: Wikipedia, Raft (algorithm) | https://en.wikipedia.org/wiki/Raft_(algorithm) | anglais | article | CC BY-SA

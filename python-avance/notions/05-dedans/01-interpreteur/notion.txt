@@ -1,0 +1,11 @@
+titre: L'interpréteur et le bytecode
+genre: liens
+
+ressource: Wikibooks, Reflection | https://en.wikibooks.org/wiki/Python_Programming/Reflection | anglais | cours | CC BY-SA
+ressource: Wikipédia, Bytecode | https://fr.wikipedia.org/wiki/Bytecode | français | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, Lines or LessA Python Interpreter Written in Python | https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html | anglais | article | CC BY
+ressource: Wikipedia, Bytecode | https://en.wikipedia.org/wiki/Bytecode | anglais | article | CC BY-SA
+ressource: Wikipedia, CPython | https://en.wikipedia.org/wiki/CPython | anglais | article | CC BY-SA
+ressource: Wikipedia, Stack machine | https://en.wikipedia.org/wiki/Stack_machine | anglais | article | CC BY-SA
+ressource: Wikipedia, Interpreter (computing) | https://en.wikipedia.org/wiki/Interpreter_(computing) | anglais | article | CC BY-SA
+ressource: Documentation de Python, dis - Désassembleur pour le code intermédiaire de Python | https://docs.python.org/fr/3.11/library/dis.html | français | référence | PSF

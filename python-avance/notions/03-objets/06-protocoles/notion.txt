@@ -1,0 +1,10 @@
+titre: Typer sans héritage : les protocoles
+genre: liens
+
+ressource: Documentation de mypy, Protocols and structural subtyping | https://mypy.readthedocs.io/en/stable/protocols.html | anglais | cours | MIT
+ressource: Documentation de mypy, Generics | https://mypy.readthedocs.io/en/stable/generics.html | anglais | cours | MIT
+ressource: Wikipédia, Duck typing | https://fr.wikipedia.org/wiki/Duck_typing | français | article | CC BY-SA
+ressource: Wikipedia, Duck typing | https://en.wikipedia.org/wiki/Duck_typing | anglais | article | CC BY-SA
+ressource: Wikipedia, Structural type system | https://en.wikipedia.org/wiki/Structural_type_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Generic programming | https://en.wikipedia.org/wiki/Generic_programming | anglais | article | CC BY-SA
+ressource: Documentation de Python, Protocoles | https://docs.python.org/fr/3.11/library/typing.html#typing.Protocol | français | référence | PSF

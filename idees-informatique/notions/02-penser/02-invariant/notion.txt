@@ -1,0 +1,11 @@
+titre: Ce qui reste toujours vrai, l'invariant
+genre: liens
+
+ressource: Wikibooks, Introduction | https://en.wikibooks.org/wiki/Algorithms/Introduction | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Binary search | https://rosettacode.org/wiki/Binary_search | anglais | exemples | GNU FDL
+ressource: Wikipédia, Invariant de boucle | https://fr.wikipedia.org/wiki/Invariant_de_boucle | français | article | CC BY-SA
+ressource: Wikipédia, Logique de Hoare | https://fr.wikipedia.org/wiki/Logique_de_Hoare | français | article | CC BY-SA
+ressource: Wikipedia, Loop invariant | https://en.wikipedia.org/wiki/Loop_invariant | anglais | article | CC BY-SA
+ressource: Wikipedia, Invariant (mathematics) | https://en.wikipedia.org/wiki/Invariant_(mathematics) | anglais | article | CC BY-SA
+ressource: Wikipedia, Correctness (computer science) | https://en.wikipedia.org/wiki/Correctness_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Design by contract | https://en.wikipedia.org/wiki/Design_by_contract | anglais | article | CC BY-SA

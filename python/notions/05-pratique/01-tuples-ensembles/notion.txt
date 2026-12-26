@@ -1,0 +1,11 @@
+titre: Les tuples et les ensembles
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Conteneurs | https://python.sdv.u-pariscite.fr/14_conteneurs/ | français | cours | CC BY-SA
+ressource: Wikilivres, Tuples | https://fr.wikibooks.org/wiki/Programmation_Python/Tuples | français | cours | CC BY-SA
+ressource: Wikilivres, Ensembles | https://fr.wikibooks.org/wiki/Programmation_Python/Ensembles | français | cours | CC BY-SA
+ressource: Learn Python, Ensembles | https://www.learnpython.org/fr/Sets | français | exercice | Apache 2.0
+ressource: Rosetta Code, Set | https://rosettacode.org/wiki/Set | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Remove duplicate elements | https://rosettacode.org/wiki/Remove_duplicate_elements | anglais | exemples | GNU FDL
+ressource: Documentation de Python, Ensembles | https://docs.python.org/fr/3.11/tutorial/datastructures.html#sets | français | référence | PSF
+ressource: Documentation de Python, n-uplets et séquences | https://docs.python.org/fr/3.11/tutorial/datastructures.html#tuples-and-sequences | français | référence | PSF

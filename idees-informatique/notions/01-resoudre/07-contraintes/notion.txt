@@ -1,0 +1,11 @@
+titre: Décrire les règles, laisser chercher
+genre: liens
+
+ressource: Wikibooks, Backtracking | https://en.wikibooks.org/wiki/Algorithms/Backtracking | anglais | cours | CC BY-SA
+ressource: Exercism, Énigme du zèbre | https://exercism.org/fr/tracks/python/exercises/zebra-puzzle | français | exercice | MIT
+ressource: Rosetta Code, Zebra puzzle | https://rosettacode.org/wiki/Zebra_puzzle | anglais | exemples | GNU FDL
+ressource: Wikipédia, Programmation par contraintes | https://fr.wikipedia.org/wiki/Programmation_par_contraintes | français | article | CC BY-SA
+ressource: Wikipédia, Problème de satisfaction de contraintes | https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_satisfaction_de_contraintes | français | article | CC BY-SA
+ressource: Wikipedia, Constraint satisfaction problem | https://en.wikipedia.org/wiki/Constraint_satisfaction_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Constraint programming | https://en.wikipedia.org/wiki/Constraint_programming | anglais | article | CC BY-SA
+ressource: Wikipedia, Boolean satisfiability problem | https://en.wikipedia.org/wiki/Boolean_satisfiability_problem | anglais | article | CC BY-SA

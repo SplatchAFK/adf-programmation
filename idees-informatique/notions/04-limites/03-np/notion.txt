@@ -1,0 +1,11 @@
+titre: Facile à vérifier, dur à trouver
+genre: liens
+
+ressource: Wikibooks, Comparing algorithms | https://en.wikibooks.org/wiki/A-level_Computing/AQA/Paper_1/Theory_of_computation/Comparing_algorithms | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Knapsack problem | https://rosettacode.org/wiki/Knapsack_problem | anglais | exemples | GNU FDL
+ressource: Wikipédia, Problème P ≟ NP | https://fr.wikipedia.org/wiki/Probl%C3%A8me_P_%E2%89%9F_NP | français | article | CC BY-SA
+ressource: Wikipédia, Problème NP-complet | https://fr.wikipedia.org/wiki/Probl%C3%A8me_NP-complet | français | article | CC BY-SA
+ressource: Wikipédia, Problème du voyageur de commerce | https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_voyageur_de_commerce | français | article | CC BY-SA
+ressource: Wikipedia, P versus NP problem | https://en.wikipedia.org/wiki/P_versus_NP_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, NP-completeness | https://en.wikipedia.org/wiki/NP-completeness | anglais | article | CC BY-SA
+ressource: Wikipedia, Travelling salesman problem | https://en.wikipedia.org/wiki/Travelling_salesman_problem | anglais | article | CC BY-SA

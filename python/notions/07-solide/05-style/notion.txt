@@ -1,0 +1,10 @@
+titre: Un code que les autres peuvent lire
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Bonnes pratiques en programmation Python | https://python.sdv.u-pariscite.fr/16_bonnes_pratiques/ | français | cours | CC BY-SA
+ressource: A Byte of Python, Object Oriented Programming | https://python.swaroopch.com/oop.html | anglais | cours | CC BY-SA
+ressource: Clean Code Python | https://github.com/zedr/clean-code-python | anglais | exemples | MIT
+ressource: Wikipedia, Zen of Python | https://en.wikipedia.org/wiki/Zen_of_Python | anglais | article | CC BY-SA
+ressource: Wikipedia, Coding conventions | https://en.wikipedia.org/wiki/Coding_conventions | anglais | article | CC BY-SA
+ressource: Documentation de Python, Aparté : le style de codage | https://docs.python.org/fr/3.11/tutorial/controlflow.html#intermezzo-coding-style | français | référence | PSF
+ressource: Google, guides de style, Google Python Style Guide | https://google.github.io/styleguide/pyguide.html | anglais | référence | CC BY

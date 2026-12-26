@@ -1,0 +1,10 @@
+titre: Dire quel type on attend
+genre: liens
+
+ressource: Documentation de mypy, Getting started | https://mypy.readthedocs.io/en/stable/getting_started.html | anglais | cours | MIT
+ressource: Documentation de mypy, Type hints cheat sheet | https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html | anglais | cours | MIT
+ressource: Rosetta Code, Type detection | https://rosettacode.org/wiki/Type_detection | anglais | exemples | GNU FDL
+ressource: Wikipedia, Type signature | https://en.wikipedia.org/wiki/Type_signature | anglais | article | CC BY-SA
+ressource: Wikipedia, Type system | https://en.wikipedia.org/wiki/Type_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Gradual typing | https://en.wikipedia.org/wiki/Gradual_typing | anglais | article | CC BY-SA
+ressource: Documentation de Python, typing - Prise en charge des annotations de type | https://docs.python.org/fr/3.11/library/typing.html | français | référence | PSF

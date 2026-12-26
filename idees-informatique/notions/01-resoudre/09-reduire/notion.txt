@@ -1,0 +1,10 @@
+titre: Transformer un problème en un autre
+genre: liens
+
+ressource: CP-Algorithms, Check whether a graph is bipartite | https://cp-algorithms.com/graph/bipartite-check.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, 2-SAT | https://cp-algorithms.com/graph/2SAT.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Réduction (complexité) | https://fr.wikipedia.org/wiki/R%C3%A9duction_(complexit%C3%A9) | français | article | CC BY-SA
+ressource: Wikipédia, Problème de décision | https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_d%C3%A9cision | français | article | CC BY-SA
+ressource: Wikipedia, Reduction (complexity) | https://en.wikipedia.org/wiki/Reduction_(complexity) | anglais | article | CC BY-SA
+ressource: Wikipedia, Polynomial-time reduction | https://en.wikipedia.org/wiki/Polynomial-time_reduction | anglais | article | CC BY-SA
+ressource: Wikipedia, Problem solving | https://en.wikipedia.org/wiki/Problem_solving | anglais | article | CC BY-SA

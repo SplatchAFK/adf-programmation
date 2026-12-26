@@ -1,0 +1,11 @@
+titre: Garder sous la main, le cache
+genre: liens
+
+ressource: Wikibooks, Cache | https://en.wikibooks.org/wiki/Microprocessor_Design/Cache | anglais | cours | CC BY-SA
+ressource: System Design Primer | https://github.com/donnemartin/system-design-primer | anglais | cours | CC BY
+ressource: The Algorithms, Lru_cache.py | https://github.com/TheAlgorithms/Python/blob/master/other/lru_cache.py | anglais | exemples | MIT
+ressource: Wikipédia, Mémoire cache | https://fr.wikipedia.org/wiki/M%C3%A9moire_cache | français | article | CC BY-SA
+ressource: Wikipedia, Cache (computing) | https://en.wikipedia.org/wiki/Cache_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Cache replacement policies | https://en.wikipedia.org/wiki/Cache_replacement_policies | anglais | article | CC BY-SA
+ressource: Wikipedia, Cache invalidation | https://en.wikipedia.org/wiki/Cache_invalidation | anglais | article | CC BY-SA
+ressource: Wikipedia, Locality of reference | https://en.wikipedia.org/wiki/Locality_of_reference | anglais | article | CC BY-SA

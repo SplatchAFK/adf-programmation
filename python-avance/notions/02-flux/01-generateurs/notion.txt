@@ -1,0 +1,9 @@
+titre: Les générateurs et yield
+genre: liens
+
+ressource: Documentation de Python, Générateurs | https://docs.python.org/fr/3.11/tutorial/classes.html#generators | français | cours | PSF
+ressource: Scientific Python Lectures, Generators# | https://lectures.scientific-python.org/advanced/advanced_python/index.html#generators | anglais | cours | CC BY
+ressource: Learn Python, Générateurs | https://www.learnpython.org/fr/Generators | français | exercice | Apache 2.0
+ressource: Rosetta Code, Generator/Exponential | https://rosettacode.org/wiki/Generator/Exponential | anglais | exemples | GNU FDL
+ressource: Wikipédia, Générateur (informatique) | https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9rateur_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Generator (computer programming) | https://en.wikipedia.org/wiki/Generator_(computer_programming) | anglais | article | CC BY-SA

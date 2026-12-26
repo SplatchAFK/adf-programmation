@@ -1,0 +1,11 @@
+titre: Passer par un intermédiaire
+genre: liens
+
+ressource: Wikibooks, Pointers and arrays | https://en.wikibooks.org/wiki/C_programming/Pointers_and_arrays | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Pointers and references | https://rosettacode.org/wiki/Pointers_and_references | anglais | exemples | GNU FDL
+ressource: Wikipédia, Référence (programmation) | https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rence_(programmation) | français | article | CC BY-SA
+ressource: Wikipedia, Indirection | https://en.wikipedia.org/wiki/Indirection | anglais | article | CC BY-SA
+ressource: Wikipedia, Pointer (computer programming) | https://en.wikipedia.org/wiki/Pointer_(computer_programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Virtual memory | https://en.wikipedia.org/wiki/Virtual_memory | anglais | article | CC BY-SA
+ressource: Wikipedia, Symbolic link | https://en.wikipedia.org/wiki/Symbolic_link | anglais | article | CC BY-SA
+ressource: Wikipedia, Dependency injection | https://en.wikipedia.org/wiki/Dependency_injection | anglais | article | CC BY-SA

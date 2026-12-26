@@ -1,0 +1,10 @@
+titre: Tester avec pytest
+genre: liens
+
+ressource: Documentation de pytest, Get Started | https://docs.pytest.org/en/stable/getting-started.html | anglais | cours | MIT
+ressource: Documentation de pytest, How to write and report assertions in tests | https://docs.pytest.org/en/stable/how-to/assert.html | anglais | cours | MIT
+ressource: Documentation de pytest, How to parametrize fixtures and test functions | https://docs.pytest.org/en/stable/how-to/parametrize.html | anglais | cours | MIT
+ressource: Rosetta Code, Test a function | https://rosettacode.org/wiki/Test_a_function | anglais | exemples | GNU FDL
+ressource: Wikipédia, Test unitaire | https://fr.wikipedia.org/wiki/Test_unitaire | français | article | CC BY-SA
+ressource: Documentation de Python, unittest - Framework de tests unitaires | https://docs.python.org/fr/3.11/library/unittest.html | français | référence | PSF
+ressource: Documentation de Python, doctest - Exemples de tests interactifs en Python | https://docs.python.org/fr/3.11/library/doctest.html | français | référence | PSF

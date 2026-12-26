@@ -1,0 +1,10 @@
+titre: Se promener dans les dossiers
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Fichiers | https://python.sdv.u-pariscite.fr/07_fichiers/ | français | cours | CC BY-SA
+ressource: Rosetta Code, Walk a directory/Recursively | https://rosettacode.org/wiki/Walk_a_directory/Recursively | anglais | exemples | GNU FDL
+ressource: Rosetta Code, File size | https://rosettacode.org/wiki/File_size | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Check that file exists | https://rosettacode.org/wiki/Check_that_file_exists | anglais | exemples | GNU FDL
+ressource: Wikipedia, Path (computing) | https://en.wikipedia.org/wiki/Path_(computing) | anglais | article | CC BY-SA
+ressource: Documentation de Python, pathlib - Chemins de système de fichiers orientés objet | https://docs.python.org/fr/3.11/library/pathlib.html | français | référence | PSF
+ressource: Documentation de Python, shutil --- Opérations de haut niveau sur les fichiers | https://docs.python.org/fr/3.11/library/shutil.html | français | référence | PSF

@@ -1,0 +1,11 @@
+titre: Deux repères qui avancent ensemble
+genre: liens
+
+ressource: Wikibooks, LinkedLists | https://en.wikibooks.org/wiki/Data_Structures/LinkedLists | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Minimum stack / Minimum queue | https://cp-algorithms.com/data_structures/stack_queue_modification.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Floyd's Linked List Cycle Finding Algorithm | https://cp-algorithms.com/others/tortoise_and_hare.html | anglais | cours | CC BY-SA
+ressource: Exercism, Les œufs d'Eliud | https://exercism.org/fr/tracks/python/exercises/eliuds-eggs | français | exercice | MIT
+ressource: Rosetta Code, Cycle detection | https://rosettacode.org/wiki/Cycle_detection | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme du lièvre et de la tortue | https://fr.wikipedia.org/wiki/Algorithme_du_li%C3%A8vre_et_de_la_tortue | français | article | CC BY-SA
+ressource: Wikipedia, Sliding window protocol | https://en.wikipedia.org/wiki/Sliding_window_protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Cycle detection | https://en.wikipedia.org/wiki/Cycle_detection | anglais | article | CC BY-SA

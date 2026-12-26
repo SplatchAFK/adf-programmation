@@ -1,0 +1,11 @@
+titre: Cacher les détails, l'abstraction
+genre: liens
+
+ressource: Wikibooks, Abstraction and automation | https://en.wikibooks.org/wiki/A-level_Computing/AQA/Paper_1/Theory_of_computation/Abstraction_and_automation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Abstraction (informatique) | https://fr.wikipedia.org/wiki/Abstraction_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Pensée computationnelle | https://fr.wikipedia.org/wiki/Pens%C3%A9e_computationnelle | français | article | CC BY-SA
+ressource: Wikipedia, Abstraction (computer science) | https://en.wikipedia.org/wiki/Abstraction_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Leaky abstraction | https://en.wikipedia.org/wiki/Leaky_abstraction | anglais | article | CC BY-SA
+ressource: Wikipedia, Abstraction layer | https://en.wikipedia.org/wiki/Abstraction_layer | anglais | article | CC BY-SA
+ressource: Wikipedia, Information hiding | https://en.wikipedia.org/wiki/Information_hiding | anglais | article | CC BY-SA
+ressource: Wikipedia, Computational thinking | https://en.wikipedia.org/wiki/Computational_thinking | anglais | article | CC BY-SA

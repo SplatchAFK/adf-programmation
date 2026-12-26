@@ -1,0 +1,11 @@
+titre: Se servir du hasard
+genre: liens
+
+ressource: Wikibooks, Randomization | https://en.wikibooks.org/wiki/Algorithms/Randomization | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Monte Carlo methods | https://rosettacode.org/wiki/Monte_Carlo_methods | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme probabiliste | https://fr.wikipedia.org/wiki/Algorithme_probabiliste | français | article | CC BY-SA
+ressource: Wikipédia, Méthode de Monte-Carlo | https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Monte-Carlo | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme de Las Vegas | https://fr.wikipedia.org/wiki/Algorithme_de_Las_Vegas | français | article | CC BY-SA
+ressource: Wikipedia, Randomized algorithm | https://en.wikipedia.org/wiki/Randomized_algorithm | anglais | article | CC BY-SA
+ressource: Wikipedia, Monte Carlo method | https://en.wikipedia.org/wiki/Monte_Carlo_method | anglais | article | CC BY-SA
+ressource: Wikipedia, Las Vegas algorithm | https://en.wikipedia.org/wiki/Las_Vegas_algorithm | anglais | article | CC BY-SA

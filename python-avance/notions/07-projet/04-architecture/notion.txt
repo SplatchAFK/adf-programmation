@@ -1,0 +1,10 @@
+titre: Organiser un projet qui grandit
+genre: liens
+
+ressource: Wikibooks, Idioms | https://en.wikibooks.org/wiki/Python_Programming/Idioms | anglais | cours | CC BY-SA
+ressource: Clean Code Python | https://github.com/zedr/clean-code-python | anglais | exemples | MIT
+ressource: Wikipédia, Architecture logicielle | https://fr.wikipedia.org/wiki/Architecture_logicielle | français | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, Lines or LessIntroduction | https://aosabook.org/en/500L/introduction.html | anglais | article | CC BY
+ressource: Wikipedia, Hexagonal architecture | https://en.wikipedia.org/wiki/Hexagonal_architecture | anglais | article | CC BY-SA
+ressource: Wikipedia, Separation of concerns | https://en.wikipedia.org/wiki/Separation_of_concerns | anglais | article | CC BY-SA
+ressource: Wikipedia, Dependency injection | https://en.wikipedia.org/wiki/Dependency_injection | anglais | article | CC BY-SA

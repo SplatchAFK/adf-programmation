@@ -1,0 +1,10 @@
+titre: Récupérer une page ou une API
+genre: liens
+
+ressource: MDN, Overview of HTTP | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview | anglais | cours | CC BY-SA
+ressource: Rosetta Code, HTTP | https://rosettacode.org/wiki/HTTP | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Web scraping | https://rosettacode.org/wiki/Web_scraping | anglais | exemples | GNU FDL
+ressource: Wikipédia, Web scraping | https://fr.wikipedia.org/wiki/Web_scraping | français | article | CC BY-SA
+ressource: Wikipedia, Web scraping | https://en.wikipedia.org/wiki/Web_scraping | anglais | article | CC BY-SA
+ressource: Documentation de Python, Guide pratique : récupérer des ressources web en utilisant le module urllib | https://docs.python.org/fr/3.11/howto/urllib2.html | français | référence | PSF
+ressource: Documentation de Python, urllib.request --- Extensible library for opening URLs | https://docs.python.org/fr/3.11/library/urllib.request.html | français | référence | PSF

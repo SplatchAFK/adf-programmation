@@ -1,0 +1,10 @@
+titre: Se souvenir d'un résultat : lru_cache
+genre: liens
+
+ressource: Scientific Python Lectures, Optimizing code | https://lectures.scientific-python.org/advanced/optimizing/index.html | anglais | cours | CC BY
+ressource: Rosetta Code, Fibonacci sequence | https://rosettacode.org/wiki/Fibonacci_sequence | anglais | exemples | GNU FDL
+ressource: The Algorithms, Lru_cache.py | https://github.com/TheAlgorithms/Python/blob/master/other/lru_cache.py | anglais | exemples | MIT
+ressource: Wikipédia, Mémoïsation | https://fr.wikipedia.org/wiki/M%C3%A9mo%C3%AFsation | français | article | CC BY-SA
+ressource: Wikipedia, Memoization | https://en.wikipedia.org/wiki/Memoization | anglais | article | CC BY-SA
+ressource: Wikipedia, Cache replacement policies | https://en.wikipedia.org/wiki/Cache_replacement_policies | anglais | article | CC BY-SA
+ressource: Documentation de Python, Objets partial | https://docs.python.org/fr/3.11/library/functools.html#functools.lru_cache | français | référence | PSF

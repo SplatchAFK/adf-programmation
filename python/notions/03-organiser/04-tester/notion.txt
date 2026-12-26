@@ -6,5 +6,5 @@ ressource: Wikilivres, Tests | https://fr.wikibooks.org/wiki/Programmation_Pytho
 ressource: Software Carpentry, Defensive Programming | https://swcarpentry.github.io/python-novice-inflammation/10-defensive.html | anglais | cours | CC BY
 ressource: Rosetta Code, Test a function, Python | https://rosettacode.org/wiki/Test_a_function#Python | anglais | exemples | GNU FDL
 ressource: Wikipédia, Test unitaire | https://fr.wikipedia.org/wiki/Test_unitaire | français | article | CC BY-SA
-ressource: Documentation de Python, doctest : Exemples de tests interactifs en Python | https://docs.python.org/fr/3.11/library/doctest.html | français | référence | PSF
-ressource: Documentation de Python, unittest : Framework de tests unitaires | https://docs.python.org/fr/3.11/library/unittest.html | français | référence | PSF
+ressource: Documentation de Python, doctest - Exemples de tests interactifs en Python | https://docs.python.org/fr/3.11/library/doctest.html | français | référence | PSF
+ressource: Documentation de Python, unittest - Framework de tests unitaires | https://docs.python.org/fr/3.11/library/unittest.html | français | référence | PSF

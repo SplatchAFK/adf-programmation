@@ -1,0 +1,12 @@
+titre: En dire trop pour réparer
+genre: liens
+
+ressource: Computer Networks, A Systems Approach, Error Detection | https://book.systemsapproach.org/direct/error.html | anglais | cours | CC BY
+ressource: Exercism, Luhn | https://exercism.org/fr/tracks/python/exercises/luhn | français | exercice | MIT
+ressource: Rosetta Code, Luhn test of credit card numbers | https://rosettacode.org/wiki/Luhn_test_of_credit_card_numbers | anglais | exemples | GNU FDL
+ressource: Wikipédia, Code correcteur | https://fr.wikipedia.org/wiki/Code_correcteur | français | article | CC BY-SA
+ressource: Wikipédia, Somme de contrôle | https://fr.wikipedia.org/wiki/Somme_de_contr%C3%B4le | français | article | CC BY-SA
+ressource: Wikipédia, Code de Hamming (7,4) | https://fr.wikipedia.org/wiki/Code_de_Hamming_(7,4) | français | article | CC BY-SA
+ressource: Wikipedia, Error correction code | https://en.wikipedia.org/wiki/Error_correction_code | anglais | article | CC BY-SA
+ressource: Wikipedia, Checksum | https://en.wikipedia.org/wiki/Checksum | anglais | article | CC BY-SA
+ressource: Wikipedia, Redundancy (engineering) | https://en.wikipedia.org/wiki/Redundancy_(engineering) | anglais | article | CC BY-SA

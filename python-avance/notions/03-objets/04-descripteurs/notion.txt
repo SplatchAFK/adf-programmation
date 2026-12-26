@@ -1,0 +1,10 @@
+titre: Propriétés et descripteurs
+genre: liens
+
+ressource: Documentation de Python, Guide pour l'utilisation des descripteurs | https://docs.python.org/fr/3.11/howto/descriptor.html | français | cours | PSF
+ressource: Wikibooks, Classes | https://en.wikibooks.org/wiki/Python_Programming/Classes | anglais | cours | CC BY-SA
+ressource: Wikipedia, Property (programming) | https://en.wikipedia.org/wiki/Property_(programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Mutator method | https://en.wikipedia.org/wiki/Mutator_method | anglais | article | CC BY-SA
+ressource: Wikipedia, Attribute (programming) | https://en.wikipedia.org/wiki/Attribute_(programming) | anglais | article | CC BY-SA
+ressource: Documentation de Python, Sujet précédent | https://docs.python.org/fr/3.11/library/functions.html#property | français | référence | PSF
+ressource: Documentation de Python, Implémentation de descripteurs | https://docs.python.org/fr/3.11/reference/datamodel.html#implementing-descriptors | français | référence | PSF

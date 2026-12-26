@@ -1,0 +1,11 @@
+titre: Plusieurs choses à la fois
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Exclusion mutuelle | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Threads/coordination.html#exclusion-mutuelle | français | cours | CC BY-SA
+ressource: Rosetta Code, Concurrent computing | https://rosettacode.org/wiki/Concurrent_computing | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Dining philosophers | https://rosettacode.org/wiki/Dining_philosophers | anglais | exemples | GNU FDL
+ressource: Wikipédia, Programmation concurrente | https://fr.wikipedia.org/wiki/Programmation_concurrente | français | article | CC BY-SA
+ressource: Wikipédia, Situation de compétition | https://fr.wikipedia.org/wiki/Situation_de_comp%C3%A9tition | français | article | CC BY-SA
+ressource: Wikipédia, Interblocage | https://fr.wikipedia.org/wiki/Interblocage | français | article | CC BY-SA
+ressource: Wikipedia, Concurrent computing | https://en.wikipedia.org/wiki/Concurrent_computing | anglais | article | CC BY-SA
+ressource: Wikipedia, Race condition | https://en.wikipedia.org/wiki/Race_condition | anglais | article | CC BY-SA

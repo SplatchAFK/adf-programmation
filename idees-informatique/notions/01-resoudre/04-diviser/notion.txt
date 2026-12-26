@@ -1,0 +1,10 @@
+titre: Diviser pour régner
+genre: liens
+
+ressource: CP-Algorithms, Divide and Conquer DP | https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html | anglais | cours | CC BY-SA
+ressource: Wikibooks, Divide and Conquer | https://en.wikibooks.org/wiki/Algorithms/Divide_and_Conquer | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Sorting algorithms/Merge sort | https://rosettacode.org/wiki/Sorting_algorithms/Merge_sort | anglais | exemples | GNU FDL
+ressource: The Algorithms, Max_subarray.py | https://github.com/TheAlgorithms/Python/blob/master/divide_and_conquer/max_subarray.py | anglais | exemples | MIT
+ressource: Wikipédia, Diviser pour régner (informatique) | https://fr.wikipedia.org/wiki/Diviser_pour_r%C3%A9gner_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Tri fusion | https://fr.wikipedia.org/wiki/Tri_fusion | français | article | CC BY-SA
+ressource: Wikipedia, Divide-and-conquer algorithm | https://en.wikipedia.org/wiki/Divide-and-conquer_algorithm | anglais | article | CC BY-SA

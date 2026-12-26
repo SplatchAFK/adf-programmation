@@ -7,4 +7,4 @@ ressource: Learn Python, Expressions régulières | https://www.learnpython.org/
 ressource: Rosetta Code, Regular expressions, Python | https://rosettacode.org/wiki/Regular_expressions#Python | anglais | exemples | GNU FDL
 ressource: Wikipédia, Expression régulière | https://fr.wikipedia.org/wiki/Expression_r%C3%A9guli%C3%A8re | français | article | CC BY-SA
 ressource: Documentation de Python, Guide des expressions régulières | https://docs.python.org/fr/3.11/howto/regex.html | français | référence | PSF
-ressource: Documentation de Python, re : Opérations à base d'expressions rationnelles | https://docs.python.org/fr/3.11/library/re.html | français | référence | PSF
+ressource: Documentation de Python, re - Opérations à base d'expressions rationnelles | https://docs.python.org/fr/3.11/library/re.html | français | référence | PSF

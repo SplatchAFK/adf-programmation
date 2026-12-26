@@ -1,0 +1,12 @@
+titre: Ce que fait la boucle d'événements
+genre: liens
+
+ressource: Wikibooks, Sockets | https://en.wikibooks.org/wiki/Python_Programming/Sockets | anglais | cours | CC BY-SA
+ressource: Wikipedia, Event loop | https://en.wikipedia.org/wiki/Event_loop | anglais | article | CC BY-SA
+ressource: Wikipedia, Asynchronous I/O | https://en.wikipedia.org/wiki/Asynchronous_I/O | anglais | article | CC BY-SA
+ressource: Wikipedia, Reactor pattern | https://en.wikipedia.org/wiki/Reactor_pattern | anglais | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, Lines or LessA Web Crawler With asyncio Coroutines | https://aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html | anglais | article | CC BY
+ressource: Documentation de Python, Guide pratique : programmation avec les sockets | https://docs.python.org/fr/3.11/howto/sockets.html | français | référence | PSF
+ressource: Documentation de Python, Boucle d'évènements | https://docs.python.org/fr/3.11/library/asyncio-eventloop.html | français | référence | PSF
+ressource: Documentation de Python, Programmer avec asyncio | https://docs.python.org/fr/3.11/library/asyncio-dev.html | français | référence | PSF
+ressource: Documentation de Python, selectors --- High-level I/O multiplexing | https://docs.python.org/fr/3.11/library/selectors.html | français | référence | PSF

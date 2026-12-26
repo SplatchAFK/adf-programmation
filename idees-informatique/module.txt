@@ -1,0 +1,11 @@
+id: idees-informatique
+genre: cursus
+nom: Les grandes idées de l'informatique
+description: Backtracking, invariant, cache, machine de Turing : les idées qui servent dans tous les langages.
+version: 0.1.0
+base: 0.1.0
+groupe: resoudre | Des façons de résoudre un problème
+groupe: penser | Penser comme une machine
+groupe: compromis | Choisir, c'est renoncer
+groupe: limites | Ce qu'une machine ne pourra jamais faire
+groupe: ensemble | Faire travailler plusieurs machines

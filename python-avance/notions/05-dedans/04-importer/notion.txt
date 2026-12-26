@@ -1,0 +1,9 @@
+titre: Ce que fait vraiment import
+genre: liens
+
+ressource: Documentation de Python, Modules | https://docs.python.org/fr/3.11/tutorial/modules.html | français | cours | PSF
+ressource: Wikibooks, Modules | https://en.wikibooks.org/wiki/Python_Programming/Modules | anglais | cours | CC BY-SA
+ressource: Wikipedia, Modular programming | https://en.wikipedia.org/wiki/Modular_programming | anglais | article | CC BY-SA
+ressource: Wikipedia, Circular dependency | https://en.wikipedia.org/wiki/Circular_dependency | anglais | article | CC BY-SA
+ressource: Documentation de Python, Le système d'importation | https://docs.python.org/fr/3.11/reference/import.html | français | référence | PSF
+ressource: Documentation de Python, importlib --- The implementation of import | https://docs.python.org/fr/3.11/library/importlib.html | français | référence | PSF

@@ -1,0 +1,11 @@
+titre: Créer ses propres erreurs
+genre: liens
+
+ressource: Documentation de Python, Exceptions définies par l'utilisateur | https://docs.python.org/fr/3.11/tutorial/errors.html#user-defined-exceptions | français | cours | PSF
+ressource: Wikibooks, Exceptions | https://en.wikibooks.org/wiki/Python_Programming/Exceptions | anglais | cours | CC BY-SA
+ressource: Learn Python, Gestion des exceptions | https://www.learnpython.org/fr/Exception_Handling | français | exercice | Apache 2.0
+ressource: Exercism, Gestion des erreurs | https://exercism.org/fr/tracks/python/exercises/error-handling | français | exercice | MIT
+ressource: Rosetta Code, Exceptions | https://rosettacode.org/wiki/Exceptions | anglais | exemples | GNU FDL
+ressource: Wikipedia, Exception handling | https://en.wikipedia.org/wiki/Exception_handling | anglais | article | CC BY-SA
+ressource: Documentation de Python, Déclencher des exceptions | https://docs.python.org/fr/3.11/tutorial/errors.html#raising-exceptions | français | référence | PSF
+ressource: Documentation de Python, Exceptions natives | https://docs.python.org/fr/3.11/library/exceptions.html | français | référence | PSF

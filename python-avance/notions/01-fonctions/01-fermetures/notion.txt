@@ -1,0 +1,11 @@
+titre: Une fonction qui se souvient
+genre: liens
+
+ressource: Documentation de Python, Portées et espaces de nommage en Python | https://docs.python.org/fr/3.11/tutorial/classes.html#python-scopes-and-namespaces | français | cours | PSF
+ressource: Wikibooks, Scoping | https://en.wikibooks.org/wiki/Python_Programming/Scoping | anglais | cours | CC BY-SA
+ressource: Learn Python, Fermetures | https://www.learnpython.org/fr/Closures | français | exercice | Apache 2.0
+ressource: Rosetta Code, Closures/Value capture | https://rosettacode.org/wiki/Closures/Value_capture | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Accumulator factory | https://rosettacode.org/wiki/Accumulator_factory | anglais | exemples | GNU FDL
+ressource: Rosetta Code, First-class functions | https://rosettacode.org/wiki/First-class_functions | anglais | exemples | GNU FDL
+ressource: Wikipédia, Fermeture (informatique) | https://fr.wikipedia.org/wiki/Fermeture_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Closure (computer programming) | https://en.wikipedia.org/wiki/Closure_(computer_programming) | anglais | article | CC BY-SA

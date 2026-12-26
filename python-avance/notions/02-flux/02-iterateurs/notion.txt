@@ -1,0 +1,10 @@
+titre: Rendre son objet parcourable
+genre: liens
+
+ressource: Scientific Python Lectures, Iterators# | https://lectures.scientific-python.org/advanced/advanced_python/index.html#iterators | anglais | cours | CC BY
+ressource: Exercism, Ensemble personnalisé | https://exercism.org/fr/tracks/python/exercises/custom-set | français | exercice | MIT
+ressource: Wikipédia, Itérateur | https://fr.wikipedia.org/wiki/It%C3%A9rateur | français | article | CC BY-SA
+ressource: Wikipedia, Iterator pattern | https://en.wikipedia.org/wiki/Iterator_pattern | anglais | article | CC BY-SA
+ressource: Wikipedia, Iterator | https://en.wikipedia.org/wiki/Iterator | anglais | article | CC BY-SA
+ressource: Documentation de Python, Itérateurs | https://docs.python.org/fr/3.11/tutorial/classes.html#iterators | français | référence | PSF
+ressource: Documentation de Python, Les types itérateurs | https://docs.python.org/fr/3.11/library/stdtypes.html#iterator-types | français | référence | PSF

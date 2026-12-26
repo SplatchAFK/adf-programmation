@@ -1,0 +1,11 @@
+titre: Trier selon ce qu'on veut
+genre: liens
+
+ressource: Documentation de Python, Guide pour le tri | https://docs.python.org/fr/3.11/howto/sorting.html | français | cours | PSF
+ressource: Wikibooks, Lists | https://en.wikibooks.org/wiki/Python_Programming/Lists | anglais | cours | CC BY-SA
+ressource: Exercism, École primaire | https://exercism.org/fr/tracks/python/exercises/grade-school | français | exercice | MIT
+ressource: Exercism, Meilleurs scores | https://exercism.org/fr/tracks/python/exercises/high-scores | français | exercice | MIT
+ressource: Rosetta Code, Sort using a custom comparator | https://rosettacode.org/wiki/Sort_using_a_custom_comparator | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Sort an integer array | https://rosettacode.org/wiki/Sort_an_integer_array | anglais | exemples | GNU FDL
+ressource: Wikipedia, Timsort | https://en.wikipedia.org/wiki/Timsort | anglais | article | CC BY-SA
+ressource: Documentation de Python, Sujet précédent | https://docs.python.org/fr/3.11/library/functions.html#sorted | français | référence | PSF

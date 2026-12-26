@@ -1,0 +1,10 @@
+titre: Refaire sans rien casser, l'idempotence
+genre: liens
+
+ressource: MDN, Idempotent | https://developer.mozilla.org/en-US/docs/Glossary/Idempotent | anglais | cours | CC BY-SA
+ressource: Wikipédia, Idempotence | https://fr.wikipedia.org/wiki/Idempotence | français | article | CC BY-SA
+ressource: Wikipédia, Transaction informatique | https://fr.wikipedia.org/wiki/Transaction_informatique | français | article | CC BY-SA
+ressource: Wikipedia, Eventual consistency | https://en.wikipedia.org/wiki/Eventual_consistency | anglais | article | CC BY-SA
+ressource: Wikipedia, Idempotence | https://en.wikipedia.org/wiki/Idempotence | anglais | article | CC BY-SA
+ressource: Wikipedia, Database transaction | https://en.wikipedia.org/wiki/Database_transaction | anglais | article | CC BY-SA
+ressource: Wikipedia, Fault tolerance | https://en.wikipedia.org/wiki/Fault_tolerance | anglais | article | CC BY-SA

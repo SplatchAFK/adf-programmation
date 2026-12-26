@@ -1,0 +1,11 @@
+titre: Les métaclasses
+genre: liens
+
+ressource: Wikibooks, Metaclasses | https://en.wikibooks.org/wiki/Python_Programming/Metaclasses | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Metaprogramming | https://rosettacode.org/wiki/Metaprogramming | anglais | exemples | GNU FDL
+ressource: Wikipédia, Métaclasse | https://fr.wikipedia.org/wiki/M%C3%A9taclasse | français | article | CC BY-SA
+ressource: Wikipedia, Metaclass | https://en.wikipedia.org/wiki/Metaclass | anglais | article | CC BY-SA
+ressource: Wikipedia, Metaprogramming | https://en.wikipedia.org/wiki/Metaprogramming | anglais | article | CC BY-SA
+ressource: Wikipedia, Reflective programming | https://en.wikipedia.org/wiki/Reflective_programming | anglais | article | CC BY-SA
+ressource: Documentation de Python, Métaclasses | https://docs.python.org/fr/3.11/reference/datamodel.html#metaclasses | français | référence | PSF
+ressource: Documentation de Python, Sujet précédent | https://docs.python.org/fr/3.11/library/functions.html#type | français | référence | PSF

@@ -1,0 +1,9 @@
+titre: Faire un vrai outil en ligne de commande
+genre: liens
+
+ressource: Wikilivres, Modules | https://fr.wikibooks.org/wiki/Programmation_Python/Modules | français | cours | CC BY-SA
+ressource: Exercism, Grep | https://exercism.org/fr/tracks/python/exercises/grep | français | exercice | MIT
+ressource: Rosetta Code, Command-line arguments | https://rosettacode.org/wiki/Command-line_arguments | anglais | exemples | GNU FDL
+ressource: Wikipedia, Command-line interface | https://en.wikipedia.org/wiki/Command-line_interface | anglais | article | CC BY-SA
+ressource: Documentation de Python, Tutoriel argparse | https://docs.python.org/fr/3.11/howto/argparse.html | français | référence | PSF
+ressource: Documentation de Python, argparse -- Analyseur d'arguments, d'options, et de sous-commandes de ligne de commande | https://docs.python.org/fr/3.11/library/argparse.html | français | référence | PSF

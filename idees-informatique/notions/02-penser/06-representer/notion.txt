@@ -1,0 +1,10 @@
+titre: Tout est un nombre
+genre: liens
+
+ressource: Wikiversité, Introduction à l'informatique | https://fr.wikiversity.org/wiki/Introduction_%C3%A0_l'informatique | français | cours | CC BY-SA
+ressource: Rosetta Code, Character codes | https://rosettacode.org/wiki/Character_codes | anglais | exemples | GNU FDL
+ressource: Wikipédia, Codage de l'information | https://fr.wikipedia.org/wiki/Codage_de_l'information | français | article | CC BY-SA
+ressource: Wikipédia, Système binaire | https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire | français | article | CC BY-SA
+ressource: Wikipédia, Numérisation | https://fr.wikipedia.org/wiki/Num%C3%A9risation | français | article | CC BY-SA
+ressource: Wikipedia, Data type | https://en.wikipedia.org/wiki/Data_type | anglais | article | CC BY-SA
+ressource: Wikipedia, Character encoding | https://en.wikipedia.org/wiki/Character_encoding | anglais | article | CC BY-SA

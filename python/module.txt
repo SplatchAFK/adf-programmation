@@ -2,9 +2,12 @@ id: python
 genre: cursus
 nom: Le langage Python
 description: Peu de lignes, beaucoup de résultats : le langage pour automatiser ce qui t'ennuie.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: premiers-pas | Premiers pas
 groupe: donnees | Répéter et ranger
 groupe: organiser | Organiser son code
 groupe: aller-plus-loin | Aller plus loin
+groupe: pratique | Écrire comme on parle Python
+groupe: outils | Les outils de tous les jours
+groupe: solide | Du code sur lequel on peut compter

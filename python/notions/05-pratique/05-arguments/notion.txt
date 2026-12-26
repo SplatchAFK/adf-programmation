@@ -1,0 +1,10 @@
+titre: Des arguments par défaut, nommés, en nombre libre
+genre: liens
+
+ressource: Wikilivres, Fonctions | https://fr.wikibooks.org/wiki/Programmation_Python/Fonctions | français | cours | CC BY-SA
+ressource: Learn Python, Arguments Multiples de Fonction | https://www.learnpython.org/fr/Multiple_Function_Arguments | français | exercice | Apache 2.0
+ressource: Rosetta Code, Named parameters | https://rosettacode.org/wiki/Named_parameters | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Optional parameters | https://rosettacode.org/wiki/Optional_parameters | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Variadic function | https://rosettacode.org/wiki/Variadic_function | anglais | exemples | GNU FDL
+ressource: Wikipedia, Named parameter | https://en.wikipedia.org/wiki/Named_parameter | anglais | article | CC BY-SA
+ressource: Documentation de Python, Davantage sur la définition des fonctions | https://docs.python.org/fr/3.11/tutorial/controlflow.html#more-on-defining-functions | français | référence | PSF

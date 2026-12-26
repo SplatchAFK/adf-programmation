@@ -1,0 +1,10 @@
+titre: async et await
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Syllabus LEPL1503/LINFO1252 | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Threads/threads.html | français | cours | CC BY-SA
+ressource: Wikipédia, Coroutine | https://fr.wikipedia.org/wiki/Coroutine | français | article | CC BY-SA
+ressource: Wikipedia, Async/await | https://en.wikipedia.org/wiki/Async/await | anglais | article | CC BY-SA
+ressource: Wikipedia, Coroutine | https://en.wikipedia.org/wiki/Coroutine | anglais | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, Lines or LessA Web Crawler With asyncio Coroutines | https://aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html | anglais | article | CC BY
+ressource: Documentation de Python, Coroutines et tâches | https://docs.python.org/fr/3.11/library/asyncio-task.html | français | référence | PSF
+ressource: Documentation de Python, asyncio - Entrées/Sorties asynchrones | https://docs.python.org/fr/3.11/library/asyncio.html | français | référence | PSF

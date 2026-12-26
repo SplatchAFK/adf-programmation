@@ -1,0 +1,10 @@
+titre: Construire une liste en une ligne
+genre: liens
+
+ressource: Wikilivres, Listes | https://fr.wikibooks.org/wiki/Programmation_Python/Listes | français | cours | CC BY-SA
+ressource: Learn Python, Compréhensions de listes | https://www.learnpython.org/fr/List_Comprehensions | français | exercice | Apache 2.0
+ressource: Exercism, ETL | https://exercism.org/fr/tracks/python/exercises/etl | français | exercice | MIT
+ressource: Rosetta Code, List comprehensions | https://rosettacode.org/wiki/List_comprehensions | anglais | exemples | GNU FDL
+ressource: Learn X in Y minutes, Python | https://learnxinyminutes.com/python/ | anglais | exemples | CC BY-SA
+ressource: Wikipedia, List comprehension | https://en.wikipedia.org/wiki/List_comprehension | anglais | article | CC BY-SA
+ressource: Documentation de Python, Listes en compréhension | https://docs.python.org/fr/3.11/tutorial/datastructures.html#list-comprehensions | français | référence | PSF

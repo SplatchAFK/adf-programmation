@@ -1,0 +1,11 @@
+titre: Tout essayer, la force brute
+genre: liens
+
+ressource: Wikibooks, Backtracking | https://en.wikibooks.org/wiki/Algorithms/Backtracking | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Generating all $K$-combinations | https://cp-algorithms.com/combinatorics/generating_combinations.html | anglais | cours | CC BY-SA
+ressource: Exercism, Alphamétique | https://exercism.org/fr/tracks/python/exercises/alphametics | français | exercice | MIT
+ressource: Rosetta Code, Combinations | https://rosettacode.org/wiki/Combinations | anglais | exemples | GNU FDL
+ressource: Wikipédia, Recherche exhaustive | https://fr.wikipedia.org/wiki/Recherche_exhaustive | français | article | CC BY-SA
+ressource: Wikipédia, Explosion combinatoire | https://fr.wikipedia.org/wiki/Explosion_combinatoire | français | article | CC BY-SA
+ressource: Wikipedia, Brute-force search | https://en.wikipedia.org/wiki/Brute-force_search | anglais | article | CC BY-SA
+ressource: Wikipedia, Combinatorial explosion | https://en.wikipedia.org/wiki/Combinatorial_explosion | anglais | article | CC BY-SA

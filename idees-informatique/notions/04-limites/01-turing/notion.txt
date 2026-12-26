@@ -1,0 +1,11 @@
+titre: La machine de Turing
+genre: liens
+
+ressource: Vikidia, Alan Turing | https://fr.vikidia.org/wiki/Alan_Turing | français | cours | CC BY-SA
+ressource: Wikibooks, Halting problem | https://en.wikibooks.org/wiki/A-level_Computing/AQA/Paper_1/Theory_of_computation/Halting_problem | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Universal Turing machine | https://rosettacode.org/wiki/Universal_Turing_machine | anglais | exemples | GNU FDL
+ressource: Wikipédia, Machine de Turing | https://fr.wikipedia.org/wiki/Machine_de_Turing | français | article | CC BY-SA
+ressource: Wikipédia, Thèse de Church | https://fr.wikipedia.org/wiki/Th%C3%A8se_de_Church | français | article | CC BY-SA
+ressource: Wikipédia, Alan Turing | https://fr.wikipedia.org/wiki/Alan_Turing | français | article | CC BY-SA
+ressource: Wikipedia, Turing machine | https://en.wikipedia.org/wiki/Turing_machine | anglais | article | CC BY-SA
+ressource: Wikipedia, Turing completeness | https://en.wikipedia.org/wiki/Turing_completeness | anglais | article | CC BY-SA

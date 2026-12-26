@@ -1,0 +1,11 @@
+titre: Reconnaître une chose à son empreinte
+genre: liens
+
+ressource: Wikibooks, Hash Tables | https://en.wikibooks.org/wiki/Data_Structures/Hash_Tables | anglais | cours | CC BY-SA
+ressource: Wikipédia, Fonction de hachage | https://fr.wikipedia.org/wiki/Fonction_de_hachage | français | article | CC BY-SA
+ressource: Wikipédia, Arbre de Merkle | https://fr.wikipedia.org/wiki/Arbre_de_Merkle | français | article | CC BY-SA
+ressource: Wikipédia, Filtre de Bloom | https://fr.wikipedia.org/wiki/Filtre_de_Bloom | français | article | CC BY-SA
+ressource: Wikipedia, Hash function | https://en.wikipedia.org/wiki/Hash_function | anglais | article | CC BY-SA
+ressource: Wikipedia, Merkle tree | https://en.wikipedia.org/wiki/Merkle_tree | anglais | article | CC BY-SA
+ressource: Wikipedia, Content-addressable storage | https://en.wikipedia.org/wiki/Content-addressable_storage | anglais | article | CC BY-SA
+ressource: Wikipedia, Bloom filter | https://en.wikipedia.org/wiki/Bloom_filter | anglais | article | CC BY-SA

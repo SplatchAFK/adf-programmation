@@ -1,0 +1,11 @@
+titre: Ne calculer que si on en a besoin
+genre: liens
+
+ressource: Documentation de Python, Générateurs | https://docs.python.org/fr/3.11/howto/functional.html#generators | français | cours | PSF
+ressource: Rosetta Code, Lazy evaluation | https://rosettacode.org/wiki/Lazy_evaluation | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Generator/Exponential | https://rosettacode.org/wiki/Generator/Exponential | anglais | exemples | GNU FDL
+ressource: Wikipédia, Évaluation paresseuse | https://fr.wikipedia.org/wiki/%C3%89valuation_paresseuse | français | article | CC BY-SA
+ressource: Wikipedia, Lazy evaluation | https://en.wikipedia.org/wiki/Lazy_evaluation | anglais | article | CC BY-SA
+ressource: Wikipedia, Lazy loading | https://en.wikipedia.org/wiki/Lazy_loading | anglais | article | CC BY-SA
+ressource: Wikipedia, Generator (computer programming) | https://en.wikipedia.org/wiki/Generator_(computer_programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Short-circuit evaluation | https://en.wikipedia.org/wiki/Short-circuit_evaluation | anglais | article | CC BY-SA

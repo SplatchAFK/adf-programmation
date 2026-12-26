@@ -1,0 +1,11 @@
+titre: Comment un dictionnaire va si vite
+genre: liens
+
+ressource: Wikibooks, Hash Tables | https://en.wikibooks.org/wiki/Data_Structures/Hash_Tables | anglais | cours | CC BY-SA
+ressource: Wikipédia, Table de hachage | https://fr.wikipedia.org/wiki/Table_de_hachage | français | article | CC BY-SA
+ressource: Wikipedia, Hash table | https://en.wikipedia.org/wiki/Hash_table | anglais | article | CC BY-SA
+ressource: Wikipedia, Open addressing | https://en.wikipedia.org/wiki/Open_addressing | anglais | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, Lines or LessDBDB: Dog Bed Database | https://aosabook.org/en/500L/dbdb-dog-bed-database.html | anglais | article | CC BY
+ressource: Wikipedia, Collision attack | https://en.wikipedia.org/wiki/Collision_attack | anglais | article | CC BY-SA
+ressource: Documentation de Python, Les types de correspondances - dict | https://docs.python.org/fr/3.11/library/stdtypes.html#mapping-types-dict | français | référence | PSF
+ressource: Documentation de Python, Comment les dictionnaires sont-ils implémentés dans CPython ? | https://docs.python.org/fr/3.11/faq/design.html#how-are-dictionaries-implemented-in-cpython | français | référence | PSF

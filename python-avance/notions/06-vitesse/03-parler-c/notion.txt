@@ -1,0 +1,10 @@
+titre: Appeler du C depuis Python
+genre: liens
+
+ressource: Scientific Python Lectures, Interfacing with C | https://lectures.scientific-python.org/advanced/interfacing_with_c/interfacing_with_c.html | anglais | cours | CC BY
+ressource: Rosetta Code, Call a foreign-language function | https://rosettacode.org/wiki/Call_a_foreign-language_function | anglais | exemples | GNU FDL
+ressource: Wikipedia, Cython | https://en.wikipedia.org/wiki/Cython | anglais | article | CC BY-SA
+ressource: Wikipedia, Foreign function interface | https://en.wikipedia.org/wiki/Foreign_function_interface | anglais | article | CC BY-SA
+ressource: Documentation de Python, ctypes - Bibliothèque Python d'appels à des fonctions externes | https://docs.python.org/fr/3.11/library/ctypes.html | français | référence | PSF
+ressource: Documentation de Python, Étendre Python en C ou C++ | https://docs.python.org/fr/3.11/extending/extending.html | français | référence | PSF
+ressource: Documentation de Python, Tutoriel : définir des types dans des extensions | https://docs.python.org/fr/3.11/extending/newtypes_tutorial.html | français | référence | PSF

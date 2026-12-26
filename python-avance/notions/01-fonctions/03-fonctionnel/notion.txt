@@ -1,0 +1,12 @@
+titre: Penser en fonctions
+genre: liens
+
+ressource: Documentation de Python, Guide pratique : programmation fonctionnelle | https://docs.python.org/fr/3.11/howto/functional.html | français | cours | PSF
+ressource: Wikibooks, Functions | https://en.wikibooks.org/wiki/Python_Programming/Functions | anglais | cours | CC BY-SA
+ressource: Learn Python, Carte, Filtre, Réduire | https://www.learnpython.org/fr/Map%2C_Filter%2C_Reduce | français | exercice | Apache 2.0
+ressource: Exercism, Opérations sur les tableaux | https://exercism.org/fr/tracks/python/exercises/list-ops | français | exercice | MIT
+ressource: Rosetta Code, Currying | https://rosettacode.org/wiki/Currying | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Partial function application | https://rosettacode.org/wiki/Partial_function_application | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Higher-order functions | https://rosettacode.org/wiki/Higher-order_functions | anglais | exemples | GNU FDL
+ressource: Wikipédia, Programmation fonctionnelle | https://fr.wikipedia.org/wiki/Programmation_fonctionnelle | français | article | CC BY-SA
+ressource: Documentation de Python, functools - Fonctions d'ordre supérieur et opérations sur des objets appelables | https://docs.python.org/fr/3.11/library/functools.html | français | référence | PSF
