@@ -1,0 +1,11 @@
+titre: La mémoire virtuelle, page par page
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Fonctionnement de la mémoire virtuelle | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/MemoireVirtuelle/vmem.html#fonctionnement-de-la-memoire-virtuelle | français | cours | CC BY-SA
+ressource: Systèmes informatiques, UCLouvain, Utilisations de la mémoire virtuelle | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/MemoireVirtuelle/vmem.html#utilisations-de-la-memoire-virtuelle | français | cours | CC BY-SA
+ressource: Wikipédia, Mémoire virtuelle | https://fr.wikipedia.org/wiki/M%C3%A9moire_virtuelle | français | article | CC BY-SA
+ressource: Wikipedia, Virtual memory | https://en.wikipedia.org/wiki/Virtual_memory | anglais | article | CC BY-SA
+ressource: Wikipedia, Page table | https://en.wikipedia.org/wiki/Page_table | anglais | article | CC BY-SA
+ressource: Wikipedia, Page fault | https://en.wikipedia.org/wiki/Page_fault | anglais | article | CC BY-SA
+ressource: Wikipedia, Copy-on-write | https://en.wikipedia.org/wiki/Copy-on-write | anglais | article | CC BY-SA
+ressource: Wikipedia, Translation lookaside buffer | https://en.wikipedia.org/wiki/Translation_lookaside_buffer | anglais | article | CC BY-SA

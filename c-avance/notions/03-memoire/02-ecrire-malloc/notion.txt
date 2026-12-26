@@ -1,0 +1,11 @@
+titre: Écrire son propre malloc
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Syllabus LEPL1503/LINFO1252 | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/malloc_implementation.html | français | cours | CC BY-SA
+ressource: Systèmes informatiques, UCLouvain, Algorithmes | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/malloc_implementation.html#algorithmes | français | cours | CC BY-SA
+ressource: Wikipedia, C dynamic memory allocation | https://en.wikipedia.org/wiki/C_dynamic_memory_allocation | anglais | article | CC BY-SA
+ressource: Wikipedia, Memory management | https://en.wikipedia.org/wiki/Memory_management | anglais | article | CC BY-SA
+ressource: Wikipedia, Free list | https://en.wikipedia.org/wiki/Free_list | anglais | article | CC BY-SA
+ressource: Wikipedia, Buddy memory allocation | https://en.wikipedia.org/wiki/Buddy_memory_allocation | anglais | article | CC BY-SA
+ressource: Wikipedia, Slab allocation | https://en.wikipedia.org/wiki/Slab_allocation | anglais | article | CC BY-SA
+ressource: Manuel d'OpenBSD, Malloc(3) | https://man.openbsd.org/malloc.3 | anglais | référence | BSD

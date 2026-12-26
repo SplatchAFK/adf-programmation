@@ -1,0 +1,10 @@
+titre: _Generic : choisir selon le type
+genre: liens
+
+ressource: Wikibooks, C programming | https://en.wikibooks.org/wiki/C_programming | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Polymorphic copy | https://rosettacode.org/wiki/Polymorphic_copy | anglais | exemples | GNU FDL
+ressource: Wikipedia, C11 (C standard revision) | https://en.wikipedia.org/wiki/C11_(C_standard_revision) | anglais | article | CC BY-SA
+ressource: Wikipedia, Generic programming | https://en.wikipedia.org/wiki/Generic_programming | anglais | article | CC BY-SA
+ressource: Wikipedia, Function overloading | https://en.wikipedia.org/wiki/Function_overloading | anglais | article | CC BY-SA
+ressource: Wikipedia, Type system | https://en.wikipedia.org/wiki/Type_system | anglais | article | CC BY-SA
+ressource: cppreference, Generic selection (since C11) | https://en.cppreference.com/c/language/generic | anglais | référence | CC BY-SA

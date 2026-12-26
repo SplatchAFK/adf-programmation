@@ -1,0 +1,11 @@
+titre: Les opérations atomiques
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Utilisation d’instructions atomiques | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Threads/spinlocks.html#utilisation-d-instructions-atomiques | français | cours | CC BY-SA
+ressource: Rosetta Code, Atomic updates | https://rosettacode.org/wiki/Atomic_updates | anglais | exemples | GNU FDL
+ressource: Wikipédia, Atomicité (informatique) | https://fr.wikipedia.org/wiki/Atomicit%C3%A9_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Linearizability | https://en.wikipedia.org/wiki/Linearizability | anglais | article | CC BY-SA
+ressource: Wikipedia, Compare-and-swap | https://en.wikipedia.org/wiki/Compare-and-swap | anglais | article | CC BY-SA
+ressource: Wikipedia, Fetch-and-add | https://en.wikipedia.org/wiki/Fetch-and-add | anglais | article | CC BY-SA
+ressource: cppreference, Atomic operations library | https://en.cppreference.com/c/atomic | anglais | référence | CC BY-SA
+ressource: cppreference, Atomic types | https://en.cppreference.com/c/language/atomic | anglais | référence | CC BY-SA

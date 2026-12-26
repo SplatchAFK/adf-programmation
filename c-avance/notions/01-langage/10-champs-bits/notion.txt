@@ -1,0 +1,10 @@
+titre: Les champs de bits et les masques
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Les expressions de manipulation de bits | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/datatypes.html#les-expressions-de-manipulation-de-bits | français | cours | CC BY-SA
+ressource: CP-Algorithms, Bit manipulation | https://cp-algorithms.com/algebra/bit-manipulation.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Bitwise operations | https://rosettacode.org/wiki/Bitwise_operations | anglais | exemples | GNU FDL
+ressource: Wikipedia, Bit field | https://en.wikipedia.org/wiki/Bit_field | anglais | article | CC BY-SA
+ressource: Wikipedia, Mask (computing) | https://en.wikipedia.org/wiki/Mask_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Bit manipulation | https://en.wikipedia.org/wiki/Bit_manipulation | anglais | article | CC BY-SA
+ressource: cppreference, Bit-fields | https://en.cppreference.com/c/language/bit_field | anglais | référence | CC BY-SA

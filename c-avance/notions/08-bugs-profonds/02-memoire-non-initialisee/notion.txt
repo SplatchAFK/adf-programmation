@@ -1,0 +1,11 @@
+titre: Lire une valeur jamais écrite
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Le segment des données non-initialisées | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/malloc.html#le-segment-des-donnees-non-initialisees | français | cours | CC BY-SA
+ressource: Wikipedia, Uninitialized variable | https://en.wikipedia.org/wiki/Uninitialized_variable | anglais | article | CC BY-SA
+ressource: Wikipedia, Memory debugger | https://en.wikipedia.org/wiki/Memory_debugger | anglais | article | CC BY-SA
+ressource: Wikipedia, Code sanitizer | https://en.wikipedia.org/wiki/Code_sanitizer | anglais | article | CC BY-SA
+ressource: Wikipedia, Memory safety | https://en.wikipedia.org/wiki/Memory_safety | anglais | article | CC BY-SA
+ressource: Documentation de Clang, MemorySanitizer# | https://clang.llvm.org/docs/MemorySanitizer.html | anglais | référence | Apache 2.0
+ressource: Manuel de Valgrind, Memcheck: a memory error detector | https://valgrind.org/docs/manual/mc-manual.html | anglais | référence | GNU FDL
+ressource: cppreference, Initialization | https://en.cppreference.com/c/language/initialization | anglais | référence | CC BY-SA

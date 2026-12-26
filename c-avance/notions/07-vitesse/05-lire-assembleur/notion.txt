@@ -1,0 +1,11 @@
+titre: Lire l'assembleur que ton code produit
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Syllabus LEPL1503/LINFO1252 | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Assembleur/memory.html | français | cours | CC BY-SA
+ressource: Systèmes informatiques, UCLouvain, Les instructions de saut | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Assembleur/memory.html#les-instructions-de-saut | français | cours | CC BY-SA
+ressource: Wikilivres, X86 | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86 | français | cours | CC BY-SA
+ressource: Wikibooks, X86 Assembly | https://en.wikibooks.org/wiki/X86_Assembly | anglais | cours | CC BY-SA
+ressource: Reverse Engineering for Beginners, "Reverse Engineering for Beginners" book | https://beginners.re/ | anglais | cours | CC BY-SA
+ressource: Wikipedia, List of x86 instructions | https://en.wikipedia.org/wiki/List_of_x86_instructions | anglais | article | CC BY-SA
+ressource: Wikipedia, Disassembler | https://en.wikipedia.org/wiki/Disassembler | anglais | article | CC BY-SA
+ressource: Compiler Explorer, voir l'assembleur en direct | https://github.com/compiler-explorer/compiler-explorer | anglais | outil | BSD

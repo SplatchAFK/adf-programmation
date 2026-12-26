@@ -1,0 +1,12 @@
+titre: Ce que le compilateur a le droit de changer
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Variables volatile | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Threads/coordination.html#variables-volatile | français | cours | CC BY-SA
+ressource: Wikibooks, Particularities of C | https://en.wikibooks.org/wiki/C_programming/Particularities_of_C | anglais | cours | CC BY-SA
+ressource: Wikipedia, Unspecified behavior | https://en.wikipedia.org/wiki/Unspecified_behavior | anglais | article | CC BY-SA
+ressource: Wikipedia, Undefined behavior | https://en.wikipedia.org/wiki/Undefined_behavior | anglais | article | CC BY-SA
+ressource: Wikipedia, As-if rule | https://en.wikipedia.org/wiki/As-if_rule | anglais | article | CC BY-SA
+ressource: Wikipedia, Optimizing compiler | https://en.wikipedia.org/wiki/Optimizing_compiler | anglais | article | CC BY-SA
+ressource: cppreference, As-if rule | https://en.cppreference.com/c/language/as_if | anglais | référence | CC BY-SA
+ressource: cppreference, Undefined behavior | https://en.cppreference.com/c/language/behavior | anglais | référence | CC BY-SA
+ressource: Documentation de Clang, UndefinedBehaviorSanitizer# | https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html | anglais | référence | Apache 2.0

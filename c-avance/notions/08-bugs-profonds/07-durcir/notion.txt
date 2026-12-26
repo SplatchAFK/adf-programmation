@@ -1,0 +1,11 @@
+titre: Compiler un programme plus dur à attaquer
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, La pile (ou stack) | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/malloc.html#la-pile-ou-stack | français | cours | CC BY-SA
+ressource: Wikipédia, Address space layout randomization | https://fr.wikipedia.org/wiki/Address_space_layout_randomization | français | article | CC BY-SA
+ressource: Wikipedia, Buffer overflow protection | https://en.wikipedia.org/wiki/Buffer_overflow_protection | anglais | article | CC BY-SA
+ressource: Wikipedia, Address space layout randomization | https://en.wikipedia.org/wiki/Address_space_layout_randomization | anglais | article | CC BY-SA
+ressource: Wikipedia, Position-independent code | https://en.wikipedia.org/wiki/Position-independent_code | anglais | article | CC BY-SA
+ressource: Wikipedia, Executable-space protection | https://en.wikipedia.org/wiki/Executable-space_protection | anglais | article | CC BY-SA
+ressource: Documentation de Clang, SafeStack# | https://clang.llvm.org/docs/SafeStack.html | anglais | référence | Apache 2.0
+ressource: Documentation de Clang, Control Flow Integrity# | https://clang.llvm.org/docs/ControlFlowIntegrity.html | anglais | référence | Apache 2.0

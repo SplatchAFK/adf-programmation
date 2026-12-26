@@ -1,0 +1,9 @@
+titre: Fabriquer une bibliothèque, statique ou partagée
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Les librairies | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Threads/processus.html#les-librairies | français | cours | CC BY-SA
+ressource: Wikipédia, Bibliothèque logicielle | https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_logicielle | français | article | CC BY-SA
+ressource: Wikipedia, Static library | https://en.wikipedia.org/wiki/Static_library | anglais | article | CC BY-SA
+ressource: Wikipedia, Shared library | https://en.wikipedia.org/wiki/Shared_library | anglais | article | CC BY-SA
+ressource: Wikipedia, Dynamic linker | https://en.wikipedia.org/wiki/Dynamic_linker | anglais | article | CC BY-SA
+ressource: Wikipedia, Static build | https://en.wikipedia.org/wiki/Static_build | anglais | article | CC BY-SA

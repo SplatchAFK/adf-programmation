@@ -1,0 +1,10 @@
+titre: Trouver une course entre threads
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Coordination entre threads | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Threads/threads2.html#coordination-entre-threads | français | cours | CC BY-SA
+ressource: Wikipedia, Code sanitizer | https://en.wikipedia.org/wiki/Code_sanitizer | anglais | article | CC BY-SA
+ressource: Wikipedia, Race condition | https://en.wikipedia.org/wiki/Race_condition | anglais | article | CC BY-SA
+ressource: Wikipedia, Heisenbug | https://en.wikipedia.org/wiki/Heisenbug | anglais | article | CC BY-SA
+ressource: Documentation de Clang, ThreadSanitizer# | https://clang.llvm.org/docs/ThreadSanitizer.html | anglais | référence | Apache 2.0
+ressource: Manuel de Valgrind, Helgrind: a thread error detector | https://valgrind.org/docs/manual/hg-manual.html | anglais | référence | GNU FDL
+ressource: Manuel de Valgrind, DRD: a thread error detector | https://valgrind.org/docs/manual/drd-manual.html | anglais | référence | GNU FDL

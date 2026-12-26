@@ -1,0 +1,11 @@
+titre: Les options d'optimisation, de -O0 à -O3
+genre: liens
+
+ressource: Wikibooks, Basics of compilation | https://en.wikibooks.org/wiki/C_programming/Basics_of_compilation | anglais | cours | CC BY-SA
+ressource: Wikipedia, Optimizing compiler | https://en.wikipedia.org/wiki/Optimizing_compiler | anglais | article | CC BY-SA
+ressource: Wikipedia, Interprocedural optimization | https://en.wikipedia.org/wiki/Interprocedural_optimization | anglais | article | CC BY-SA
+ressource: Wikipedia, Profile-guided optimization | https://en.wikipedia.org/wiki/Profile-guided_optimization | anglais | article | CC BY-SA
+ressource: Wikipedia, Loop unrolling | https://en.wikipedia.org/wiki/Loop_unrolling | anglais | article | CC BY-SA
+ressource: Wikipedia, Dead-code elimination | https://en.wikipedia.org/wiki/Dead-code_elimination | anglais | article | CC BY-SA
+ressource: Wikipedia, Tail call | https://en.wikipedia.org/wiki/Tail_call | anglais | article | CC BY-SA
+ressource: Documentation de Clang, Clang - the Clang C, C++, and Objective-C compiler# | https://clang.llvm.org/docs/CommandGuide/clang.html | anglais | référence | Apache 2.0

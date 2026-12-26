@@ -1,0 +1,11 @@
+titre: Écrire une fonction à nombre d'arguments variable
+genre: liens
+
+ressource: Wikibooks, Stdarg.h | https://en.wikibooks.org/wiki/C_programming/stdarg.h | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Variadic function | https://rosettacode.org/wiki/Variadic_function | anglais | exemples | GNU FDL
+ressource: Wikipédia, Fonction variadique | https://fr.wikipedia.org/wiki/Fonction_variadique | français | article | CC BY-SA
+ressource: Wikipedia, Variadic function | https://en.wikipedia.org/wiki/Variadic_function | anglais | article | CC BY-SA
+ressource: Wikipedia, Stdarg.h | https://en.wikipedia.org/wiki/Stdarg.h | anglais | article | CC BY-SA
+ressource: Wikipedia, Uncontrolled format string | https://en.wikipedia.org/wiki/Uncontrolled_format_string | anglais | article | CC BY-SA
+ressource: cppreference, Variadic arguments | https://en.cppreference.com/c/language/variadic | anglais | référence | CC BY-SA
+ressource: cppreference, Variadic functions | https://en.cppreference.com/c/variadic | anglais | référence | CC BY-SA

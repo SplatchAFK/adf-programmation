@@ -1,0 +1,12 @@
+titre: Trouver des bugs sans lancer le programme
+genre: liens
+
+ressource: Wikibooks, Common practices | https://en.wikibooks.org/wiki/C_programming/Common_practices | anglais | cours | CC BY-SA
+ressource: Wikipédia, Analyse statique de programmes | https://fr.wikipedia.org/wiki/Analyse_statique_de_programmes | français | article | CC BY-SA
+ressource: Wikipedia, Static program analysis | https://en.wikipedia.org/wiki/Static_program_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Lint (software) | https://en.wikipedia.org/wiki/Lint_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Abstract interpretation | https://en.wikipedia.org/wiki/Abstract_interpretation | anglais | article | CC BY-SA
+ressource: Wikipedia, Symbolic execution | https://en.wikipedia.org/wiki/Symbolic_execution | anglais | article | CC BY-SA
+ressource: Wikipedia, Cppcheck | https://en.wikipedia.org/wiki/Cppcheck | anglais | article | CC BY-SA
+ressource: Documentation de Clang, Clang Static Analyzer# | https://clang.llvm.org/docs/ClangStaticAnalyzer.html | anglais | référence | Apache 2.0
+ressource: cppreference, Analyzability | https://en.cppreference.com/c/language/analyzability | anglais | référence | CC BY-SA

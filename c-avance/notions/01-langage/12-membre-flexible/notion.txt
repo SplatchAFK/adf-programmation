@@ -1,0 +1,9 @@
+titre: Une structure qui se termine par un tableau
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Les structures | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/datatypes.html#les-structures | français | cours | CC BY-SA
+ressource: Wikipedia, Flexible array member | https://en.wikipedia.org/wiki/Flexible_array_member | anglais | article | CC BY-SA
+ressource: Wikipedia, Data structure alignment | https://en.wikipedia.org/wiki/Data_structure_alignment | anglais | article | CC BY-SA
+ressource: Wikipedia, Variable-length array | https://en.wikipedia.org/wiki/Variable-length_array | anglais | article | CC BY-SA
+ressource: cppreference, Struct declaration | https://en.cppreference.com/c/language/struct | anglais | référence | CC BY-SA
+ressource: Noyau Linux, Zero-length and one-element arrays | https://docs.kernel.org/process/deprecated.html#zero-length-and-one-element-arrays | anglais | référence | GPL

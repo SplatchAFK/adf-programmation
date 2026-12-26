@@ -1,0 +1,11 @@
+titre: Un même code pour plusieurs systèmes
+genre: liens
+
+ressource: Wikilivres, Préprocesseur | https://fr.wikibooks.org/wiki/Programmation_C/Pr%C3%A9processeur | français | cours | CC BY-SA
+ressource: Wikibooks, Preprocessor directives and macros | https://en.wikibooks.org/wiki/C_programming/Preprocessor_directives_and_macros | anglais | cours | CC BY-SA
+ressource: Wikipedia, Conditional compilation | https://en.wikipedia.org/wiki/Conditional_compilation | anglais | article | CC BY-SA
+ressource: Wikipedia, Cross-platform software | https://en.wikipedia.org/wiki/Cross-platform_software | anglais | article | CC BY-SA
+ressource: Wikipedia, Include guard | https://en.wikipedia.org/wiki/Include_guard | anglais | article | CC BY-SA
+ressource: Wikipedia, Assertion (software development) | https://en.wikipedia.org/wiki/Assertion_(software_development) | anglais | article | CC BY-SA
+ressource: cppreference, Conditional inclusion | https://en.cppreference.com/c/preprocessor/conditional | anglais | référence | CC BY-SA
+ressource: cppreference, Static assertion (since C11) | https://en.cppreference.com/c/language/static_assert | anglais | référence | CC BY-SA

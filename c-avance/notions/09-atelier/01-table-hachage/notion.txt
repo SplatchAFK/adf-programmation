@@ -1,0 +1,11 @@
+titre: Une table de hachage en C
+genre: liens
+
+ressource: Wikibooks, Hash Tables | https://en.wikibooks.org/wiki/Data_Structures/Hash_Tables | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Associative array/Creation, C | https://rosettacode.org/wiki/Associative_array/Creation#C | anglais | exemples | GNU FDL
+ressource: Wikipédia, Table de hachage | https://fr.wikipedia.org/wiki/Table_de_hachage | français | article | CC BY-SA
+ressource: Wikipedia, Hash table | https://en.wikipedia.org/wiki/Hash_table | anglais | article | CC BY-SA
+ressource: Wikipedia, Open addressing | https://en.wikipedia.org/wiki/Open_addressing | anglais | article | CC BY-SA
+ressource: Wikipedia, Linear probing | https://en.wikipedia.org/wiki/Linear_probing | anglais | article | CC BY-SA
+ressource: Wikipedia, Fowler–Noll–Vo hash function | https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, SQLite: Documentation | https://sqlite.org/src/doc/trunk/README.md | anglais | référence | domaine public

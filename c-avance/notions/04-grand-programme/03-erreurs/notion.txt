@@ -1,0 +1,11 @@
+titre: Gérer les erreurs et tout nettoyer
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Traitement des erreurs | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/linker.html#traitement-des-erreurs | français | cours | CC BY-SA
+ressource: Wikipedia, Errno.h | https://en.wikipedia.org/wiki/Errno.h | anglais | article | CC BY-SA
+ressource: Wikipedia, Setjmp.h | https://en.wikipedia.org/wiki/Setjmp.h | anglais | article | CC BY-SA
+ressource: Wikipedia, Error code | https://en.wikipedia.org/wiki/Error_code | anglais | article | CC BY-SA
+ressource: cppreference, Goto statement | https://en.cppreference.com/c/language/goto | anglais | référence | CC BY-SA
+ressource: cppreference, Errno | https://en.cppreference.com/c/error/errno | anglais | référence | CC BY-SA
+ressource: Noyau Linux, 7) Centralized exiting of functions | https://docs.kernel.org/process/coding-style.html#centralized-exiting-of-functions | anglais | référence | GPL
+ressource: cppreference, Setjmp | https://en.cppreference.com/c/program/setjmp | anglais | référence | CC BY-SA

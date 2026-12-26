@@ -1,0 +1,12 @@
+titre: Écrire un petit analyseur de texte
+genre: liens
+
+ressource: Wikibooks, Syntax Analysis | https://en.wikibooks.org/wiki/Compiler_Construction/Syntax_Analysis | anglais | cours | CC BY-SA
+ressource: Exercism, Parenthèses équilibrées | https://exercism.org/fr/tracks/c/exercises/matching-brackets | français | exercice | MIT
+ressource: Rosetta Code, Arithmetic evaluation | https://rosettacode.org/wiki/Arithmetic_evaluation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Analyse syntaxique | https://fr.wikipedia.org/wiki/Analyse_syntaxique | français | article | CC BY-SA
+ressource: Wikipedia, Recursive descent parser | https://en.wikipedia.org/wiki/Recursive_descent_parser | anglais | article | CC BY-SA
+ressource: Wikipedia, Lexical analysis | https://en.wikipedia.org/wiki/Lexical_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Operator-precedence parser | https://en.wikipedia.org/wiki/Operator-precedence_parser | anglais | article | CC BY-SA
+ressource: Wikipedia, Shunting yard algorithm | https://en.wikipedia.org/wiki/Shunting_yard_algorithm | anglais | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, The Performance of Open Source SoftwareParsing XML at the Speed of Light | https://aosabook.org/en/posa/parsing-xml-at-the-speed-of-light.html | anglais | article | CC BY

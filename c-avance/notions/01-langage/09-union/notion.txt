@@ -1,0 +1,10 @@
+titre: L'union : plusieurs lectures d'une même case
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Unions et énumérations | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/malloc.html#unions-et-enumerations | français | cours | CC BY-SA
+ressource: Wikilivres, Types avancés | https://fr.wikibooks.org/wiki/Programmation_C/Types_avanc%C3%A9s | français | cours | CC BY-SA
+ressource: Wikibooks, Advanced data types | https://en.wikibooks.org/wiki/C_programming/Advanced_data_types | anglais | cours | CC BY-SA
+ressource: Wikipedia, Union type | https://en.wikipedia.org/wiki/Union_type | anglais | article | CC BY-SA
+ressource: Wikipedia, Tagged union | https://en.wikipedia.org/wiki/Tagged_union | anglais | article | CC BY-SA
+ressource: Wikipedia, Type punning | https://en.wikipedia.org/wiki/Type_punning | anglais | article | CC BY-SA
+ressource: cppreference, Union declaration | https://en.cppreference.com/c/language/union | anglais | référence | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Pourquoi un if peut coûter cher
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Les instructions de saut | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Assembleur/memory.html#les-instructions-de-saut | français | cours | CC BY-SA
+ressource: Wikipédia, Prédiction de branchement | https://fr.wikipedia.org/wiki/Pr%C3%A9diction_de_branchement | français | article | CC BY-SA
+ressource: Wikipedia, Branch predictor | https://en.wikipedia.org/wiki/Branch_predictor | anglais | article | CC BY-SA
+ressource: Wikipedia, Instruction pipelining | https://en.wikipedia.org/wiki/Instruction_pipelining | anglais | article | CC BY-SA
+ressource: Wikipedia, Speculative execution | https://en.wikipedia.org/wiki/Speculative_execution | anglais | article | CC BY-SA
+ressource: Wikipedia, Hazard (computer architecture) | https://en.wikipedia.org/wiki/Hazard_(computer_architecture) | anglais | article | CC BY-SA
+ressource: Wikipedia, Branch (computer science) | https://en.wikipedia.org/wiki/Branch_(computer_science) | anglais | article | CC BY-SA

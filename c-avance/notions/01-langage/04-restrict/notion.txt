@@ -1,0 +1,9 @@
+titre: restrict : promettre qu'un pointeur est seul
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Les pointeurs | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/datatypes.html#les-pointeurs | français | cours | CC BY-SA
+ressource: Wikibooks, Pointers and arrays | https://en.wikibooks.org/wiki/C_programming/Pointers_and_arrays | anglais | cours | CC BY-SA
+ressource: Wikipedia, Restrict | https://en.wikipedia.org/wiki/Restrict | anglais | article | CC BY-SA
+ressource: Wikipedia, Aliasing (computing) | https://en.wikipedia.org/wiki/Aliasing_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Pointer (computer programming) | https://en.wikipedia.org/wiki/Pointer_(computer_programming) | anglais | article | CC BY-SA
+ressource: cppreference, Restrict type qualifier (since C99) | https://en.cppreference.com/c/language/restrict | anglais | référence | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Écrire une macro sans piège
+genre: liens
+
+ressource: Wikilivres, Préprocesseur | https://fr.wikibooks.org/wiki/Programmation_C/Pr%C3%A9processeur | français | cours | CC BY-SA
+ressource: Wikibooks, Preprocessor directives and macros | https://en.wikibooks.org/wiki/C_programming/Preprocessor_directives_and_macros | anglais | cours | CC BY-SA
+ressource: Wikipédia, Préprocesseur C | https://fr.wikipedia.org/wiki/Pr%C3%A9processeur_C | français | article | CC BY-SA
+ressource: Wikipedia, C preprocessor | https://en.wikipedia.org/wiki/C_preprocessor | anglais | article | CC BY-SA
+ressource: Wikipedia, Hygienic macro | https://en.wikipedia.org/wiki/Hygienic_macro | anglais | article | CC BY-SA
+ressource: cppreference, Replacing text macros | https://en.cppreference.com/c/preprocessor/replace | anglais | référence | CC BY-SA
+ressource: Noyau Linux, 12) Macros, Enums and RTL | https://docs.kernel.org/process/coding-style.html#macros-enums-and-rtl | anglais | référence | GPL

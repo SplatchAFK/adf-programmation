@@ -1,0 +1,10 @@
+titre: L'aliasing strict : deux pointeurs, une même case
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Les pointeurs | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/datatypes.html#les-pointeurs | français | cours | CC BY-SA
+ressource: Wikibooks, Pointers and arrays | https://en.wikibooks.org/wiki/C_programming/Pointers_and_arrays | anglais | cours | CC BY-SA
+ressource: Wikipedia, Aliasing (computing) | https://en.wikipedia.org/wiki/Aliasing_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Type punning | https://en.wikipedia.org/wiki/Type_punning | anglais | article | CC BY-SA
+ressource: cppreference, Objects and alignment | https://en.cppreference.com/c/language/object | anglais | référence | CC BY-SA
+ressource: Documentation de Clang, TypeSanitizer# | https://clang.llvm.org/docs/TypeSanitizer.html | anglais | référence | Apache 2.0
+ressource: Noyau Linux, Why the “volatile” type class should not be used | https://docs.kernel.org/process/volatile-considered-harmful.html | anglais | référence | GPL

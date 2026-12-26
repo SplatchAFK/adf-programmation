@@ -1,0 +1,10 @@
+titre: Recevoir un signal sans rien casser
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Traitement de signaux | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Fichiers/fichiers-signaux.html#traitement-de-signaux | français | cours | CC BY-SA
+ressource: Systèmes informatiques, UCLouvain, Envoi de signaux | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Fichiers/fichiers-signaux.html#envoi-de-signaux | français | cours | CC BY-SA
+ressource: Rosetta Code, Handle a signal | https://rosettacode.org/wiki/Handle_a_signal | anglais | exemples | GNU FDL
+ressource: Wikipédia, Signal (informatique) | https://fr.wikipedia.org/wiki/Signal_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Signal (IPC) | https://en.wikipedia.org/wiki/Signal_(IPC) | anglais | article | CC BY-SA
+ressource: Wikipedia, Reentrancy (computing) | https://en.wikipedia.org/wiki/Reentrancy_(computing) | anglais | article | CC BY-SA
+ressource: cppreference, Signal | https://en.cppreference.com/c/program/signal | anglais | référence | CC BY-SA

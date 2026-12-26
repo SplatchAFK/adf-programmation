@@ -1,0 +1,10 @@
+titre: Mesurer ce que tes tests n'essaient jamais
+genre: liens
+
+ressource: Documentation de Clang, Source-based Code Coverage# | https://clang.llvm.org/docs/SourceBasedCodeCoverage.html | anglais | cours | Apache 2.0
+ressource: Wikipédia, Couverture de code | https://fr.wikipedia.org/wiki/Couverture_de_code | français | article | CC BY-SA
+ressource: Wikipedia, Code coverage | https://en.wikipedia.org/wiki/Code_coverage | anglais | article | CC BY-SA
+ressource: Wikipedia, Gcov | https://en.wikipedia.org/wiki/Gcov | anglais | article | CC BY-SA
+ressource: Wikipedia, Mutation testing | https://en.wikipedia.org/wiki/Mutation_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Modified condition/decision coverage | https://en.wikipedia.org/wiki/Modified_condition/decision_coverage | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, How SQLite Is Tested | https://sqlite.org/testing.html | anglais | référence | domaine public

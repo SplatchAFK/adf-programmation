@@ -1,0 +1,11 @@
+titre: Les descripteurs de fichiers
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Utilisation des fichiers | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Fichiers/fichiers.html#utilisation-des-fichiers | français | cours | CC BY-SA
+ressource: Rosetta Code, File input/output | https://rosettacode.org/wiki/File_input/output | anglais | exemples | GNU FDL
+ressource: Wikipédia, Descripteur de fichier | https://fr.wikipedia.org/wiki/Descripteur_de_fichier | français | article | CC BY-SA
+ressource: Wikipedia, File descriptor | https://en.wikipedia.org/wiki/File_descriptor | anglais | article | CC BY-SA
+ressource: Wikipedia, Everything is a file | https://en.wikipedia.org/wiki/Everything_is_a_file | anglais | article | CC BY-SA
+ressource: Wikipedia, System call | https://en.wikipedia.org/wiki/System_call | anglais | article | CC BY-SA
+ressource: Manuel d'OpenBSD, Open(2) | https://man.openbsd.org/open.2 | anglais | référence | BSD
+ressource: Manuel d'OpenBSD, Dup(2) | https://man.openbsd.org/dup.2 | anglais | référence | BSD

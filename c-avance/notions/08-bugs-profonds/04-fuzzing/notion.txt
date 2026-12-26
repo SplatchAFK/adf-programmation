@@ -1,0 +1,10 @@
+titre: Le fuzzing : des millions d'entrées bizarres
+genre: liens
+
+ressource: Documentation de LLVM, LibFuzzer - a library for coverage-guided fuzz testing.# | https://llvm.org/docs/LibFuzzer.html | anglais | cours | Apache 2.0
+ressource: Wikipédia, Fuzzing | https://fr.wikipedia.org/wiki/Fuzzing | français | article | CC BY-SA
+ressource: Wikipedia, Fuzzing | https://en.wikipedia.org/wiki/Fuzzing | anglais | article | CC BY-SA
+ressource: Wikipedia, American Fuzzy Lop (software) | https://en.wikipedia.org/wiki/American_Fuzzy_Lop_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Code coverage | https://en.wikipedia.org/wiki/Code_coverage | anglais | article | CC BY-SA
+ressource: Documentation de Clang, SanitizerCoverage# | https://clang.llvm.org/docs/SanitizerCoverage.html | anglais | référence | Apache 2.0
+ressource: AFL++, l'outil de fuzzing | https://github.com/AFLplusplus/AFLplusplus | anglais | outil | Apache 2.0

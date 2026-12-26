@@ -1,0 +1,10 @@
+titre: Le type opaque : cacher l'intérieur
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, De grands programmes en C | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/linker.html#de-grands-programmes-en-c | français | cours | CC BY-SA
+ressource: Wikipedia, Opaque pointer | https://en.wikipedia.org/wiki/Opaque_pointer | anglais | article | CC BY-SA
+ressource: Wikipedia, Opaque data type | https://en.wikipedia.org/wiki/Opaque_data_type | anglais | article | CC BY-SA
+ressource: Wikipedia, Information hiding | https://en.wikipedia.org/wiki/Information_hiding | anglais | article | CC BY-SA
+ressource: Wikipedia, Abstract data type | https://en.wikipedia.org/wiki/Abstract_data_type | anglais | article | CC BY-SA
+ressource: cppreference, Struct declaration | https://en.cppreference.com/c/language/struct | anglais | référence | CC BY-SA
+ressource: cppreference, Declarations | https://en.cppreference.com/c/language/declarations | anglais | référence | CC BY-SA

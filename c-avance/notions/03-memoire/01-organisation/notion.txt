@@ -1,0 +1,11 @@
+titre: La mémoire d'un programme, zone par zone
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Organisation de la mémoire | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/malloc.html#organisation-de-la-memoire | français | cours | CC BY-SA
+ressource: Systèmes informatiques, UCLouvain, Le tas (ou heap) | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/malloc.html#le-tas-ou-heap | français | cours | CC BY-SA
+ressource: Wikipédia, Segment de données | https://fr.wikipedia.org/wiki/Segment_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Data segment | https://en.wikipedia.org/wiki/Data_segment | anglais | article | CC BY-SA
+ressource: Wikipedia, .bss | https://en.wikipedia.org/wiki/.bss | anglais | article | CC BY-SA
+ressource: Wikipedia, Code segment | https://en.wikipedia.org/wiki/Code_segment | anglais | article | CC BY-SA
+ressource: Wikipedia, Call stack | https://en.wikipedia.org/wiki/Call_stack | anglais | article | CC BY-SA
+ressource: cppreference, Storage-class specifiers | https://en.cppreference.com/c/language/storage_duration | anglais | référence | CC BY-SA

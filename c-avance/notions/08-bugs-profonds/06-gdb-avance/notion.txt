@@ -1,0 +1,12 @@
+titre: gdb : surveiller une case, remonter le temps
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Manipulation de la pile | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Assembleur/memory.html#manipulation-de-la-pile | français | cours | CC BY-SA
+ressource: Wikipedia, GNU Debugger | https://en.wikipedia.org/wiki/GNU_Debugger | anglais | article | CC BY-SA
+ressource: Wikipedia, Time travel debugging | https://en.wikipedia.org/wiki/Time_travel_debugging | anglais | article | CC BY-SA
+ressource: Wikipedia, Breakpoint | https://en.wikipedia.org/wiki/Breakpoint | anglais | article | CC BY-SA
+ressource: Manuel de GDB, Set Watchpoints (Debugging with GDB) | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Set-Watchpoints.html | anglais | référence | GNU FDL
+ressource: Manuel de GDB, Reverse Execution (Debugging with GDB) | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Reverse-Execution.html | anglais | référence | GNU FDL
+ressource: Manuel de GDB, Conditions (Debugging with GDB) | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Conditions.html | anglais | référence | GNU FDL
+ressource: Manuel de GDB, Python (Debugging with GDB) | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Python.html | anglais | référence | GNU FDL
+ressource: Rr, rejouer un programme à l'envers | https://github.com/rr-debugger/rr | anglais | outil | MIT

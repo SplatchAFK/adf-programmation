@@ -1,0 +1,15 @@
+id: c-avance
+genre: cursus
+nom: Le C avancé
+description: Tu sais déjà utiliser un sanitizer ? Voici la suite : la mémoire, les threads, la vitesse et les bugs qui se cachent.
+version: 0.1.0
+base: 0.1.0
+groupe: langage | Le langage en profondeur
+groupe: preprocesseur | Le préprocesseur
+groupe: memoire | Maîtriser la mémoire
+groupe: grand-programme | Construire un grand programme
+groupe: systeme | Parler au système
+groupe: fils | Plusieurs fils à la fois
+groupe: vitesse | Aller vite
+groupe: bugs-profonds | Les bugs que les tests ne voient pas
+groupe: atelier | Construire pour comprendre

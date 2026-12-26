@@ -1,0 +1,12 @@
+titre: Attendre mille connexions à la fois
+genre: liens
+
+ressource: Wikibooks, Networking in UNIX | https://en.wikibooks.org/wiki/C_programming/Networking_in_UNIX | anglais | cours | CC BY-SA
+ressource: Wikipedia, Epoll | https://en.wikipedia.org/wiki/Epoll | anglais | article | CC BY-SA
+ressource: Wikipedia, Select (Unix) | https://en.wikipedia.org/wiki/Select_(Unix) | anglais | article | CC BY-SA
+ressource: Wikipedia, Asynchronous I/O | https://en.wikipedia.org/wiki/Asynchronous_I/O | anglais | article | CC BY-SA
+ressource: Wikipedia, C10k problem | https://en.wikipedia.org/wiki/C10k_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Event loop | https://en.wikipedia.org/wiki/Event_loop | anglais | article | CC BY-SA
+ressource: Wikipedia, Reactor pattern | https://en.wikipedia.org/wiki/Reactor_pattern | anglais | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, The Architecture of Open Source Applications (Volume 2)nginx | https://aosabook.org/en/v2/nginx.html | anglais | article | CC BY
+ressource: Manuel d'OpenBSD, Poll(2) | https://man.openbsd.org/poll.2 | anglais | référence | BSD

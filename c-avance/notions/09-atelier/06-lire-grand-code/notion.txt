@@ -1,0 +1,11 @@
+titre: Lire le code d'un vrai projet
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, De grands programmes en C | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/linker.html#de-grands-programmes-en-c | français | cours | CC BY-SA
+ressource: Xv6, un petit système d'exploitation à lire | https://github.com/mit-pdos/xv6-riscv | anglais | exemples | MIT
+ressource: The Architecture of Open Source Applications, The Architecture of Open Source Applications (Volume 1)The Bourne-Again Shell | https://aosabook.org/en/v1/bash.html | anglais | article | CC BY
+ressource: The Architecture of Open Source Applications, The Architecture of Open Source Applications (Volume 2)Git | https://aosabook.org/en/v2/git.html | anglais | article | CC BY
+ressource: The Architecture of Open Source Applications, The Architecture of Open Source Applications (Volume 1)Sendmail | https://aosabook.org/en/v1/sendmail.html | anglais | article | CC BY
+ressource: Wikipedia, Code review | https://en.wikipedia.org/wiki/Code_review | anglais | article | CC BY-SA
+ressource: Noyau Linux, Linux kernel coding style | https://docs.kernel.org/process/coding-style.html | anglais | référence | GPL
+ressource: Documentation de SQLite, Architecture of SQLite | https://sqlite.org/arch.html | anglais | référence | domaine public

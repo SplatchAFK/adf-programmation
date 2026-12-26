@@ -1,0 +1,11 @@
+titre: Calculer sur plusieurs valeurs d'un coup
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Instructions arithmétiques et logiques | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Assembleur/memory.html#instructions-arithmetiques-et-logiques | français | cours | CC BY-SA
+ressource: Wikipédia, Single instruction multiple data | https://fr.wikipedia.org/wiki/Single_instruction_multiple_data | français | article | CC BY-SA
+ressource: Wikipedia, Single instruction, multiple data | https://en.wikipedia.org/wiki/Single_instruction,_multiple_data | anglais | article | CC BY-SA
+ressource: Wikipedia, Automatic vectorization | https://en.wikipedia.org/wiki/Automatic_vectorization | anglais | article | CC BY-SA
+ressource: Wikipedia, Advanced Vector Extensions | https://en.wikipedia.org/wiki/Advanced_Vector_Extensions | anglais | article | CC BY-SA
+ressource: Wikipedia, Streaming SIMD Extensions | https://en.wikipedia.org/wiki/Streaming_SIMD_Extensions | anglais | article | CC BY-SA
+ressource: Wikipedia, SWAR | https://en.wikipedia.org/wiki/SWAR | anglais | article | CC BY-SA
+ressource: Documentation de LLVM, Auto-Vectorization in LLVM# | https://llvm.org/docs/Vectorizers.html | anglais | référence | Apache 2.0

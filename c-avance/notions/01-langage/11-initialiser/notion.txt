@@ -1,0 +1,9 @@
+titre: Initialiseurs désignés et littéraux composés
+genre: liens
+
+ressource: Wikibooks, Advanced data types | https://en.wikibooks.org/wiki/C_programming/Advanced_data_types | anglais | cours | CC BY-SA
+ressource: Wikipedia, C99 | https://en.wikipedia.org/wiki/C99 | anglais | article | CC BY-SA
+ressource: cppreference, Struct and union initialization | https://en.cppreference.com/c/language/struct_initialization | anglais | référence | CC BY-SA
+ressource: cppreference, Array initialization | https://en.cppreference.com/c/language/array_initialization | anglais | référence | CC BY-SA
+ressource: cppreference, Compound literals (since C99) | https://en.cppreference.com/c/language/compound_literal | anglais | référence | CC BY-SA
+ressource: cppreference, Initialization | https://en.cppreference.com/c/language/initialization | anglais | référence | CC BY-SA

@@ -6,6 +6,7 @@ Une famille de modules de l'Atlas des fous : les langages, le web et les outils 
 |---|---|
 | `algorithmes` | Les algorithmes |
 | `mobile` | Applications mobiles |
+| `c-avance` | Le C avancé |
 | `projet-carnet` | Le carnet de bord |
 | `debogage` | Chasser les bugs |
 | `compilateurs` | Comment naît un langage |

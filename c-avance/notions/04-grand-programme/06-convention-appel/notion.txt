@@ -1,0 +1,10 @@
+titre: Ce que devient un appel de fonction
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Les fonctions et procédures | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Assembleur/memory.html#les-fonctions-et-procedures | français | cours | CC BY-SA
+ressource: Wikipédia, Convention d'appel | https://fr.wikipedia.org/wiki/Convention_d'appel | français | article | CC BY-SA
+ressource: Wikipedia, Calling convention | https://en.wikipedia.org/wiki/Calling_convention | anglais | article | CC BY-SA
+ressource: Wikipedia, X86 calling conventions | https://en.wikipedia.org/wiki/X86_calling_conventions | anglais | article | CC BY-SA
+ressource: Wikipedia, Application binary interface | https://en.wikipedia.org/wiki/Application_binary_interface | anglais | article | CC BY-SA
+ressource: Wikipedia, Call stack | https://en.wikipedia.org/wiki/Call_stack | anglais | article | CC BY-SA
+ressource: Wikipedia, Function prologue and epilogue | https://en.wikipedia.org/wiki/Function_prologue_and_epilogue | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: La liste intrusive du noyau Linux
+genre: liens
+
+ressource: Wikibooks, LinkedLists | https://en.wikibooks.org/wiki/Data_Structures/LinkedLists | anglais | cours | CC BY-SA
+ressource: Exercism, Liste chaînée | https://exercism.org/fr/tracks/c/exercises/linked-list | français | exercice | MIT
+ressource: Wikipedia, Linked list | https://en.wikipedia.org/wiki/Linked_list | anglais | article | CC BY-SA
+ressource: Wikipedia, Doubly linked list | https://en.wikipedia.org/wiki/Doubly_linked_list | anglais | article | CC BY-SA
+ressource: Wikipedia, Offsetof | https://en.wikipedia.org/wiki/Offsetof | anglais | article | CC BY-SA
+ressource: Noyau Linux, Linked Lists in Linux | https://docs.kernel.org/core-api/list.html | anglais | référence | GPL
+ressource: cppreference, Offsetof | https://en.cppreference.com/c/types/offsetof | anglais | référence | CC BY-SA
+ressource: Noyau Linux, The Linux Kernel API | https://docs.kernel.org/core-api/kernel-api.html | anglais | référence | GPL

@@ -1,0 +1,10 @@
+titre: L'interblocage, et comment l'éviter
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Le problème des philosophes | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Threads/threads2.html#le-probleme-des-philosophes | français | cours | CC BY-SA
+ressource: Rosetta Code, Dining philosophers | https://rosettacode.org/wiki/Dining_philosophers | anglais | exemples | GNU FDL
+ressource: Wikipédia, Interblocage | https://fr.wikipedia.org/wiki/Interblocage | français | article | CC BY-SA
+ressource: Wikipédia, Dîner des philosophes | https://fr.wikipedia.org/wiki/D%C3%AEner_des_philosophes | français | article | CC BY-SA
+ressource: Wikipedia, Deadlock (computer science) | https://en.wikipedia.org/wiki/Deadlock_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Dining philosophers problem | https://en.wikipedia.org/wiki/Dining_philosophers_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Priority inversion | https://en.wikipedia.org/wiki/Priority_inversion | anglais | article | CC BY-SA

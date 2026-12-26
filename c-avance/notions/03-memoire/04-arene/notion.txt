@@ -1,0 +1,11 @@
+titre: L'arène : tout libérer d'un coup
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Algorithmes | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/malloc_implementation.html#algorithmes | français | cours | CC BY-SA
+ressource: Wikipedia, Region-based memory management | https://en.wikipedia.org/wiki/Region-based_memory_management | anglais | article | CC BY-SA
+ressource: Wikipedia, Memory pool | https://en.wikipedia.org/wiki/Memory_pool | anglais | article | CC BY-SA
+ressource: Wikipedia, Object pool pattern | https://en.wikipedia.org/wiki/Object_pool_pattern | anglais | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, The Performance of Open Source SoftwareParsing XML at the Speed of Light | https://aosabook.org/en/posa/parsing-xml-at-the-speed-of-light.html | anglais | article | CC BY
+ressource: Wikipedia, Stack-based memory allocation | https://en.wikipedia.org/wiki/Stack-based_memory_allocation | anglais | article | CC BY-SA
+ressource: Wikipedia, Free list | https://en.wikipedia.org/wiki/Free_list | anglais | article | CC BY-SA
+ressource: cppreference, Objects and alignment | https://en.cppreference.com/c/language/object | anglais | référence | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Le modèle mémoire : qui voit quoi, et quand
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Utilisation d’instructions atomiques | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Threads/spinlocks.html#utilisation-d-instructions-atomiques | français | cours | CC BY-SA
+ressource: Wikipedia, Memory ordering | https://en.wikipedia.org/wiki/Memory_ordering | anglais | article | CC BY-SA
+ressource: Wikipedia, Memory barrier | https://en.wikipedia.org/wiki/Memory_barrier | anglais | article | CC BY-SA
+ressource: Wikipedia, Memory model (programming) | https://en.wikipedia.org/wiki/Memory_model_(programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Consistency model | https://en.wikipedia.org/wiki/Consistency_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Happened-before | https://en.wikipedia.org/wiki/Happened-before | anglais | article | CC BY-SA
+ressource: cppreference, Memory model | https://en.cppreference.com/c/language/memory_model | anglais | référence | CC BY-SA
+ressource: cppreference, Memory_order | https://en.cppreference.com/c/atomic/memory_order | anglais | référence | CC BY-SA
+ressource: Noyau Linux, Linux kernel memory barriers | https://docs.kernel.org/core-api/wrappers/memory-barriers.html | anglais | référence | GPL

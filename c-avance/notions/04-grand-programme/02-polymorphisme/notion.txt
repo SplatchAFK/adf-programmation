@@ -1,0 +1,11 @@
+titre: Des objets en C : la table de fonctions
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Pointeurs | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/linker.html#pointeurs | français | cours | CC BY-SA
+ressource: Rosetta Code, Higher-order functions | https://rosettacode.org/wiki/Higher-order_functions | anglais | exemples | GNU FDL
+ressource: Wikipedia, Opaque pointer | https://en.wikipedia.org/wiki/Opaque_pointer | anglais | article | CC BY-SA
+ressource: Wikipedia, Virtual method table | https://en.wikipedia.org/wiki/Virtual_method_table | anglais | article | CC BY-SA
+ressource: Wikipedia, Function pointer | https://en.wikipedia.org/wiki/Function_pointer | anglais | article | CC BY-SA
+ressource: Wikipedia, Dynamic dispatch | https://en.wikipedia.org/wiki/Dynamic_dispatch | anglais | article | CC BY-SA
+ressource: Wikipedia, Callback (computer programming) | https://en.wikipedia.org/wiki/Callback_(computer_programming) | anglais | article | CC BY-SA
+ressource: cppreference, Pointer declaration | https://en.cppreference.com/c/language/pointer | anglais | référence | CC BY-SA

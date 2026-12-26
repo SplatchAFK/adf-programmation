@@ -1,0 +1,12 @@
+titre: Construire vite et bien : make, Ninja, CMake
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, De grands programmes en C | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/linker.html#de-grands-programmes-en-c | français | cours | CC BY-SA
+ressource: Wikipédia, Make | https://fr.wikipedia.org/wiki/Make | français | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, The Architecture of Open Source Applications (Volume 1)CMake | https://aosabook.org/en/v1/cmake.html | anglais | article | CC BY
+ressource: The Architecture of Open Source Applications, The Performance of Open Source SoftwareNinja | https://aosabook.org/en/posa/ninja.html | anglais | article | CC BY
+ressource: Wikipedia, Make (software) | https://en.wikipedia.org/wiki/Make_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, CMake | https://en.wikipedia.org/wiki/CMake | anglais | article | CC BY-SA
+ressource: Wikipedia, Build automation | https://en.wikipedia.org/wiki/Build_automation | anglais | article | CC BY-SA
+ressource: Wikipedia, Incremental build model | https://en.wikipedia.org/wiki/Incremental_build_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Reproducible builds | https://en.wikipedia.org/wiki/Reproducible_builds | anglais | article | CC BY-SA

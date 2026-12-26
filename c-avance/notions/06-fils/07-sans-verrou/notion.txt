@@ -1,0 +1,10 @@
+titre: Travailler sans verrou
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Syllabus LEPL1503/LINFO1252 | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/Threads/spinlocks.html | français | cours | CC BY-SA
+ressource: Wikipedia, Non-blocking algorithm | https://en.wikipedia.org/wiki/Non-blocking_algorithm | anglais | article | CC BY-SA
+ressource: Wikipedia, ABA problem | https://en.wikipedia.org/wiki/ABA_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Read-copy-update | https://en.wikipedia.org/wiki/Read-copy-update | anglais | article | CC BY-SA
+ressource: Wikipedia, Hazard pointer | https://en.wikipedia.org/wiki/Hazard_pointer | anglais | article | CC BY-SA
+ressource: Wikipedia, Spinlock | https://en.wikipedia.org/wiki/Spinlock | anglais | article | CC BY-SA
+ressource: Noyau Linux, What is RCU? -- “Read, Copy, Update” | https://docs.kernel.org/RCU/whatisRCU.html | anglais | référence | GPL

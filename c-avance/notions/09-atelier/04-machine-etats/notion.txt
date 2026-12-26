@@ -1,0 +1,11 @@
+titre: Une machine à états en C
+genre: liens
+
+ressource: Wikibooks, AQA/Paper 1/Theory of computation/Finite state machines | https://en.wikibooks.org/wiki/A-level_Computing/AQA/Paper_1/Theory_of_computation/Finite_state_machines | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Finite state machine | https://rosettacode.org/wiki/Finite_state_machine | anglais | exemples | GNU FDL
+ressource: Wikipédia, Automate fini | https://fr.wikipedia.org/wiki/Automate_fini | français | article | CC BY-SA
+ressource: Wikipedia, Finite-state machine | https://en.wikipedia.org/wiki/Finite-state_machine | anglais | article | CC BY-SA
+ressource: Wikipedia, State-transition table | https://en.wikipedia.org/wiki/State-transition_table | anglais | article | CC BY-SA
+ressource: Wikipedia, State pattern | https://en.wikipedia.org/wiki/State_pattern | anglais | article | CC BY-SA
+ressource: Wikipedia, Event-driven finite-state machine | https://en.wikipedia.org/wiki/Event-driven_finite-state_machine | anglais | article | CC BY-SA
+ressource: Wikipedia, UML state machine | https://en.wikipedia.org/wiki/UML_state_machine | anglais | article | CC BY-SA

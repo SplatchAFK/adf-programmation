@@ -1,0 +1,10 @@
+titre: Compter les références à la main
+genre: liens
+
+ressource: Noyau Linux, Adding reference counters (krefs) to kernel objects | https://docs.kernel.org/core-api/kref.html | anglais | cours | GPL
+ressource: Wikipédia, Ramasse-miettes (informatique) | https://fr.wikipedia.org/wiki/Ramasse-miettes_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Reference counting | https://en.wikipedia.org/wiki/Reference_counting | anglais | article | CC BY-SA
+ressource: Wikipedia, Garbage collection (computer science) | https://en.wikipedia.org/wiki/Garbage_collection_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Resource acquisition is initialization | https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization | anglais | article | CC BY-SA
+ressource: Wikipedia, Dangling pointer | https://en.wikipedia.org/wiki/Dangling_pointer | anglais | article | CC BY-SA
+ressource: Wikipedia, Smart pointer | https://en.wikipedia.org/wiki/Smart_pointer | anglais | article | CC BY-SA

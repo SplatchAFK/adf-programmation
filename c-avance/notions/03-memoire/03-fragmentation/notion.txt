@@ -1,0 +1,9 @@
+titre: La fragmentation
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Contraintes | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/malloc_implementation.html#contraintes | français | cours | CC BY-SA
+ressource: Wikipédia, Fragmentation (informatique) | https://fr.wikipedia.org/wiki/Fragmentation_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Fragmentation (computing) | https://en.wikipedia.org/wiki/Fragmentation_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Memory pool | https://en.wikipedia.org/wiki/Memory_pool | anglais | article | CC BY-SA
+ressource: The Architecture of Open Source Applications, The Performance of Open Source SoftwareMemShrink | https://aosabook.org/en/posa/memshrink.html | anglais | article | CC BY
+ressource: Wikipedia, Buddy memory allocation | https://en.wikipedia.org/wiki/Buddy_memory_allocation | anglais | article | CC BY-SA

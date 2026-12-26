@@ -1,0 +1,10 @@
+titre: L'alignement et le rembourrage
+genre: liens
+
+ressource: Systèmes informatiques, UCLouvain, Les structures | https://sites.uclouvain.be/SystInfo/notes/Theorie/html/C/datatypes.html#les-structures | français | cours | CC BY-SA
+ressource: Wikipédia, Alignement en mémoire | https://fr.wikipedia.org/wiki/Alignement_en_m%C3%A9moire | français | article | CC BY-SA
+ressource: Wikipedia, Data structure alignment | https://en.wikipedia.org/wiki/Data_structure_alignment | anglais | article | CC BY-SA
+ressource: cppreference, Objects and alignment | https://en.cppreference.com/c/language/object | anglais | référence | CC BY-SA
+ressource: cppreference, _Alignas (since C11)(deprecated in C23), alignas (since C23) | https://en.cppreference.com/c/language/alignas | anglais | référence | CC BY-SA
+ressource: cppreference, Aligned_alloc | https://en.cppreference.com/c/memory/aligned_alloc | anglais | référence | CC BY-SA
+ressource: Noyau Linux, Unaligned Memory Accesses | https://docs.kernel.org/core-api/unaligned-memory-access.html | anglais | référence | GPL
